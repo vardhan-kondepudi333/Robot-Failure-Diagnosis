@@ -1,0 +1,20 @@
+{
+  "model_name": "Extra_Trees",
+  "dataset_name": "LP4",
+  "feature_set_name": "Exp_B_Statistical_90",
+  "feature_count": 90,
+  "classes": [
+    "collision",
+    "normal",
+    "obstruction"
+  ],
+  "metrics": {
+    "model_name": "Extra_Trees",
+    "feature_set": "Exp_B_Statistical_90",
+    "feature_file": "features_statistical.npy",
+    "f1_macro": 0.9602350820741625,
+    "balanced_acc": 0.9607936507936508,
+    "accuracy": 0.9659420289855072
+  },
+  "file_path": "models/saved\\lp4_exp_b_statistical_90_extra_trees.joblib"
+}

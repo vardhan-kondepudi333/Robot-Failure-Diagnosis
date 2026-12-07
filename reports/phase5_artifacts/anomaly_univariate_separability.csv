@@ -1,0 +1,5 @@
+Task,Features with separation AUC of at least 0.95,Strongest single feature,Its separation AUC,Normal records,Contiguous file blocks holding normal records
+LP1,45,Fx_rms,1.0,21,4
+LP2,29,lateral_force_mean,1.0,20,1
+LP4,43,Tx_std,0.9986559139784946,24,1
+LP5,11,Ty_std,0.9682203389830508,44,2

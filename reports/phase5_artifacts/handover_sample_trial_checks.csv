@@ -1,0 +1,3 @@
+trial,wrench_shape,wrench_non_finite_values,label_robot,label_task,label_outcome,task_info
+trial0000,"(1142, 6)",0,Kinova Gen3,human to robot handover,3,"{""robot"": ""Kinova Gen3"", ""task"": ""human to robot handover""}"
+trial0002,"(2327, 6)",0,Toyota HSR,robot to human handover,1,"{""robot"": ""Toyota HSR"", ""task"": ""robot to human handover""}"

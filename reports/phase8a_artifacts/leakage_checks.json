@@ -1,0 +1,21 @@
+{
+  "kuka_window_overlap": {
+    "consecutive_pairs_checked": 28638,
+    "pairs_sharing_an_exact_32_sample_sequence": 1,
+    "overlapping_pairs_crossing_partitions": 0
+  },
+  "test_rows_matching_a_training_row": {
+    "additional_dataset_02": 0,
+    "additional_dataset_03": 0,
+    "additional_dataset_04": 0,
+    "additional_dataset_05": 0
+  },
+  "imputer_fitted_on_training_rows_only": {
+    "additional_dataset_01/grip_lost": true,
+    "additional_dataset_01/protective_stop": true,
+    "additional_dataset_02/failure_diagnosis_unseen_settings": true,
+    "additional_dataset_02/failure_diagnosis_known_settings": true,
+    "additional_dataset_03/contact_classification": true,
+    "additional_dataset_04/screw_failure_diagnosis": true
+  }
+}

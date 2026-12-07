@@ -1,0 +1,11 @@
+task_a,task_b,records_a,records_b,unique_sequences_a,unique_sequences_b,shared_unique_sequences,all_a_sequences_in_b,all_b_sequences_in_a,identical_record_order
+LP1,LP2,88,47,88,46,0,False,False,False
+LP1,LP3,88,47,88,46,0,False,False,False
+LP1,LP4,88,117,88,116,0,False,False,False
+LP1,LP5,88,164,88,162,0,False,False,False
+LP2,LP3,47,47,46,46,46,True,True,True
+LP2,LP4,47,117,46,116,0,False,False,False
+LP2,LP5,47,164,46,162,45,False,False,False
+LP3,LP4,47,117,46,116,0,False,False,False
+LP3,LP5,47,164,46,162,45,False,False,False
+LP4,LP5,117,164,116,162,116,True,False,False

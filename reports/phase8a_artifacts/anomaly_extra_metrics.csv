@@ -1,0 +1,11 @@
+dataset_id,task,detector,specificity,pr_auc,anomaly_prevalence
+additional_dataset_01,abnormal_state,Isolation_Forest,0.9195136074116966,0.10942678654662408,0.08479067302596714
+additional_dataset_02,anomaly_detection,Isolation_Forest,0.6587112171837709,0.8203656906151032,0.6431005110732538
+additional_dataset_04,anomaly_detection,Isolation_Forest,0.9680365296803652,0.3963659268671392,0.27
+additional_dataset_05,official_task_1,Isolation_Forest,0.8,1.0,0.5555555555555556
+additional_dataset_05,official_task_2,Isolation_Forest,0.0,0.3691914663220856,0.5555555555555556
+additional_dataset_05,official_task_3,Isolation_Forest,0.95,0.6672553911235182,0.5555555555555556
+additional_dataset_05,official_task_4,Isolation_Forest,0.15,0.6535950476539547,0.5555555555555556
+additional_dataset_05,official_task_5,Isolation_Forest,0.0,0.5274050627155481,0.5555555555555556
+additional_dataset_05,official_task_6,Isolation_Forest,0.0,0.3905878430871468,0.5555555555555556
+additional_dataset_05,official_task_7,Isolation_Forest,1.0,0.8649169798075927,0.5555555555555556

@@ -1,0 +1,6 @@
+dataset_id,stage,seconds,peak_python_memory_mb,rows_saved,rows_rebuilt,features,features_reproduced
+additional_dataset_01,"load, clean and extract features",5.33544539999275,19.44651,7355,7355,39,True
+additional_dataset_02,load and extract features,27.204298700002255,97.793755,2122,2122,650,True
+additional_dataset_03,"load, deduplicate and extract features",160.019521299997,17.062187,28641,28641,56,True
+additional_dataset_04,"load, deduplicate and extract features",11.94635549999657,624.496225,1500,1500,105,True
+additional_dataset_05,"parse, clean and extract Task 1 (480 recordings)",5.574214399995981,55.432447,120,120,48,True

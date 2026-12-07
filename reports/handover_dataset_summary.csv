@@ -1,0 +1,4 @@
+Split,Total_Trials_With_Labels,Toyota_HSR_Trials,Kinova_Gen3_Trials,R2H_Task_Trials,H2R_Task_Trials,Outcome_Success,Outcome_No_Approach,Outcome_No_Grasp,Outcome_No_Release,Outcome_Drop,Sensor_Data_Archive_Available
+Training,337,276,61,168,169,90,69,34,45,99,Partial (2 samples in sample_training_set.tar.gz)
+Validation,101,72,29,51,50,25,26,13,12,25,Yes (val_set.tar.gz)
+Testing,151,97,54,78,73,41,36,19,17,38,Yes (test_set.tar.gz)

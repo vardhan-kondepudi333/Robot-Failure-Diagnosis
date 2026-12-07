@@ -1,0 +1,14 @@
+dataset_id,task,algorithm,params,val_macro_f1,val_balanced_accuracy
+additional_dataset_04,screw_failure_diagnosis,Logistic_Regression,"{""C"": 10.0}",0.5193791771146397,0.5543560606060606
+additional_dataset_04,screw_failure_diagnosis,Extra_Trees,"{""min_samples_leaf"": 5}",0.5037375560462214,0.5073863636363636
+additional_dataset_04,screw_failure_diagnosis,Gradient_Boosting,"{""learning_rate"": 0.05}",0.49749782230608186,0.5015151515151515
+additional_dataset_04,screw_failure_diagnosis,Gradient_Boosting,"{""learning_rate"": 0.1}",0.48968346599619683,0.4946969696969697
+additional_dataset_04,screw_failure_diagnosis,Random_Forest,"{""min_samples_leaf"": 5}",0.48338826668460405,0.5068181818181818
+additional_dataset_04,screw_failure_diagnosis,SVM_RBF,"{""C"": 10.0}",0.4830055210489993,0.5009469696969697
+additional_dataset_04,screw_failure_diagnosis,Logistic_Regression,"{""C"": 1.0}",0.48242744298384543,0.5089015151515152
+additional_dataset_04,screw_failure_diagnosis,Random_Forest,"{""min_samples_leaf"": 1}",0.46226879181424635,0.4965909090909091
+additional_dataset_04,screw_failure_diagnosis,Logistic_Regression,"{""C"": 0.1}",0.44888418221059745,0.47102272727272726
+additional_dataset_04,screw_failure_diagnosis,Extra_Trees,"{""min_samples_leaf"": 1}",0.4438550529155426,0.4653409090909091
+additional_dataset_04,screw_failure_diagnosis,KNN,"{""n_neighbors"": 5}",0.44004673133485595,0.4384469696969697
+additional_dataset_04,screw_failure_diagnosis,SVM_RBF,"{""C"": 1.0}",0.4318334316620285,0.42746212121212124
+additional_dataset_04,screw_failure_diagnosis,KNN,"{""n_neighbors"": 15}",0.42176963982237814,0.4329545454545455

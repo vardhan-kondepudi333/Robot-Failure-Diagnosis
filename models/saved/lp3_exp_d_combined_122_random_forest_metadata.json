@@ -1,0 +1,21 @@
+{
+  "model_name": "Random_Forest",
+  "dataset_name": "LP3",
+  "feature_set_name": "Exp_D_Combined_122",
+  "feature_count": 122,
+  "classes": [
+    "lost",
+    "moved",
+    "ok",
+    "slightly_moved"
+  ],
+  "metrics": {
+    "model_name": "Random_Forest",
+    "feature_set": "Exp_D_Combined_122",
+    "feature_file": "features_combined.npy",
+    "f1_macro": 0.7421031746031745,
+    "balanced_acc": 0.7833333333333333,
+    "accuracy": 0.8088888888888889
+  },
+  "file_path": "models/saved\\lp3_exp_d_combined_122_random_forest.joblib"
+}

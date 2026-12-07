@@ -1,0 +1,908 @@
+{
+  "version": "phase8a",
+  "rule": "Each model belongs to one dataset and task. Models are never combined across datasets.",
+  "status_values": [
+    "RESEARCHED",
+    "DOWNLOADED",
+    "EXTRACTED",
+    "VALIDATED",
+    "PREPROCESSED",
+    "TRAINED",
+    "EVALUATED",
+    "INTEGRATED",
+    "BLOCKED",
+    "REJECTED"
+  ],
+  "datasets": {
+    "uci_robot_execution_failures": {
+      "download_status": "DOWNLOADED",
+      "lifecycle": [
+        "RESEARCHED",
+        "DOWNLOADED",
+        "EXTRACTED",
+        "VALIDATED",
+        "PREPROCESSED",
+        "TRAINED",
+        "EVALUATED",
+        "INTEGRATED"
+      ],
+      "status": "INTEGRATED",
+      "dataset_id": "uci_robot_execution_failures",
+      "dataset_name": "UCI Robot Execution Failures",
+      "source": "https://archive.ics.uci.edu/dataset/138/robot+execution+failures",
+      "research_citation": "Camarinha-Matos, L. M., Lopes, L. S., and Barata, J. Robot Execution Failures. UCI Machine Learning Repository.",
+      "license": "Listed on the UCI repository page",
+      "robot_platform": "Not named in documentation",
+      "sensor_modalities": [
+        "wrist force and torque"
+      ],
+      "sensor_format": "15 time steps by 6 force and torque channels, uncalibrated counts",
+      "usable_observations": 461,
+      "failure_categories": "LP1 to LP5 categories",
+      "data_location": "data/raw/UCI_Robot_Failures",
+      "preprocessing_module": "preprocessing.phase5_dataset",
+      "feature_schema": "feature_engineering.corrected_features",
+      "evaluation_report": "reports/phase5_completion_summary.md",
+      "supported_tasks": {
+        "LP1": {
+          "task_type": "classification",
+          "interface": "unified_interface",
+          "model_path": "models/saved/phase5/lp1_final_bundle.joblib",
+          "model_sha256": "fb4de1d62a98916ca13c4cfcc991ed34d010c1162d2ae6da3a73d60c7ba2d5ce",
+          "model_id": "uci_robot_execution_failures:LP1",
+          "validation_method": "Repeated nested group-aware cross-validation",
+          "metrics": {
+            "macro_f1": 0.968
+          }
+        },
+        "LP2": {
+          "task_type": "classification",
+          "interface": "unified_interface",
+          "model_path": "models/saved/phase5/lp2_final_bundle.joblib",
+          "model_sha256": "154e69753eabf08c6c24371f406882cd3f0f98acae622eb99fda0c362e7a7a3d",
+          "model_id": "uci_robot_execution_failures:LP2",
+          "validation_method": "Repeated nested group-aware cross-validation",
+          "metrics": {
+            "macro_f1": 0.486
+          }
+        },
+        "LP3": {
+          "task_type": "classification",
+          "interface": "unified_interface",
+          "model_path": "models/saved/phase5/lp3_final_bundle.joblib",
+          "model_sha256": "e937af0ea64e922291c047f492fb93b9b1b763c961e186c0b825b96c9d972c1a",
+          "model_id": "uci_robot_execution_failures:LP3",
+          "validation_method": "Repeated nested group-aware cross-validation",
+          "metrics": {
+            "macro_f1": 0.667
+          }
+        },
+        "LP4": {
+          "task_type": "classification",
+          "interface": "unified_interface",
+          "model_path": "models/saved/phase5/lp4_final_bundle.joblib",
+          "model_sha256": "226c15bf5037aa592a92be2c867d158084b7c8b26b6a83e32b387fc2b746e674",
+          "model_id": "uci_robot_execution_failures:LP4",
+          "validation_method": "Repeated nested group-aware cross-validation",
+          "metrics": {
+            "macro_f1": 0.948
+          }
+        },
+        "LP5": {
+          "task_type": "classification",
+          "interface": "unified_interface",
+          "model_path": "models/saved/phase5/lp5_final_bundle.joblib",
+          "model_sha256": "974fe78e322b4261527ce150fc6c87eb150e2b1c0435d227460d0cd64f97a4e4",
+          "model_id": "uci_robot_execution_failures:LP5",
+          "validation_method": "Repeated nested group-aware cross-validation",
+          "metrics": {
+            "macro_f1": 0.733
+          }
+        }
+      },
+      "not_supported": {
+        "future_failure_prediction": "Windows are recorded after failure detection."
+      },
+      "limitations": [
+        "Small dataset.",
+        "Post-failure windows only.",
+        "Uncalibrated sensor counts."
+      ]
+    },
+    "handover_failure_detection": {
+      "download_status": "DOWNLOADED",
+      "lifecycle": [
+        "RESEARCHED",
+        "DOWNLOADED",
+        "EXTRACTED",
+        "VALIDATED",
+        "PREPROCESSED",
+        "TRAINED",
+        "EVALUATED",
+        "INTEGRATED"
+      ],
+      "status": "INTEGRATED",
+      "dataset_id": "handover_failure_detection",
+      "dataset_name": "Handover Failure Detection",
+      "source": "https://zenodo.org/records/10708763",
+      "research_citation": "Thoduka, Hochgeschwender, Gall and Ploeger, A Multimodal Handover Failure Detection Dataset and Baselines, ICRA 2024.",
+      "license": "CC BY 4.0",
+      "robot_platform": "Toyota HSR, Kinova Gen3",
+      "sensor_modalities": [
+        "wrist wrench"
+      ],
+      "sensor_format": "Six-channel wrist wrench with timestamps",
+      "usable_observations": 575,
+      "failure_categories": [
+        "no approach",
+        "no grasp or release",
+        "drop"
+      ],
+      "data_location": "training_set.tar.gz, val_set.tar.gz, test_set.tar.gz",
+      "preprocessing_module": "handover.feature_extraction",
+      "feature_schema": "handover.model_pipeline.MODEL_FEATURES",
+      "evaluation_report": "reports/phase7_completion_summary.md",
+      "supported_tasks": {
+        "outcome_classification": {
+          "task_type": "classification",
+          "interface": "unified_interface",
+          "model_path": "models/saved/phase7/handover_models.joblib",
+          "model_sha256": "58cd41e5aab9fae0d160e615f4e045543b1a0ad2daa5eb043de742549d56aa00",
+          "model_id": "HANDOVER-Hist_Gradient_Boosting-253249f9f5c0",
+          "algorithm": "Hist_Gradient_Boosting",
+          "validation_method": "Train on training partition, select on validation, one frozen test evaluation",
+          "metrics": {
+            "macro_f1": 0.4869955037752558,
+            "accuracy": 0.5,
+            "macro_f1_ci95_low": 0.4021797023295114,
+            "macro_f1_ci95_high": 0.5649396668147447
+          }
+        }
+      },
+      "not_supported": {
+        "cross_robot_generalisation": "Tested in Phase 7 and not demonstrated."
+      },
+      "limitations": [
+        "Wrench signals only.",
+        "Wrench units undocumented.",
+        "Weak performance across robots."
+      ]
+    },
+    "additional_dataset_01": {
+      "dataset_id": "additional_dataset_01",
+      "dataset_name": "UR3 CobotOps",
+      "source": "https://archive.ics.uci.edu/dataset/963/ur3+cobotops",
+      "research_citation": "Tyrovolas, M., Aliev, K., Antonelli, D., and Stylios, C. (2024). UR3 CobotOps [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5J891",
+      "license": "CC BY 4.0",
+      "download_status": "DOWNLOADED",
+      "integrity_status": "VERIFIED",
+      "dataset_version": "4fd5f34f266a",
+      "robot_platform": "Universal Robots UR3",
+      "sensor_modalities": [
+        "Joint current",
+        "joint speed",
+        "tool current and joint temperature rows at about 1 Hz"
+      ],
+      "sensor_format": "Joint current, joint speed, tool current and joint temperature rows at about 1 Hz",
+      "usable_observations": 7355,
+      "failure_categories": [
+        "grip_lost",
+        "protective_stop"
+      ],
+      "data_location": "data/raw/additional_dataset_01/original",
+      "preprocessing_module": "additional_datasets.ur3_cobotops",
+      "feature_schema": "Feature names are stored in each model bundle and in model_manifest.json",
+      "evaluation_report": "reports/phase8a_model_results.md",
+      "lifecycle": [
+        "RESEARCHED",
+        "DOWNLOADED",
+        "EXTRACTED",
+        "VALIDATED",
+        "PREPROCESSED",
+        "TRAINED",
+        "EVALUATED",
+        "INTEGRATED"
+      ],
+      "status": "INTEGRATED",
+      "supported_tasks": {
+        "grip_lost": {
+          "task_type": "classification",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_01_grip_lost.joblib",
+          "model_sha256": "48b4164f8c40a95bb777d572dd83969582d81b5352bcb5956d72db31883b1852",
+          "algorithm": "Random_Forest",
+          "feature_count": 39,
+          "classes": [
+            "0",
+            "1"
+          ],
+          "validation_method": "Chronological block split of whole cycles (60/20/20); selection on validation; one test evaluation",
+          "metrics": {
+            "macro_f1": 0.5971506646551479,
+            "weighted_f1": 0.961237293131196,
+            "accuracy": 0.9682034976152624,
+            "balanced_accuracy": 0.5691792377927749,
+            "macro_precision": 0.6778824069820855,
+            "macro_recall": 0.5691792377927749,
+            "roc_auc": 0.734840214370782,
+            "macro_f1_ci95_low": 0.5126790459283078,
+            "macro_f1_ci95_high": 0.6882038111782421
+          },
+          "model_id": "additional_dataset_01:grip_lost:48b4164f8c40",
+          "model_version": "48b4164f8c40",
+          "feature_schema_version": "2c7185910aa3",
+          "preprocessing_version": "4758c5599efd",
+          "trained_at": "2026-11-18 22:02:22",
+          "training_configuration": {
+            "algorithm": "Random_Forest",
+            "params": {
+              "min_samples_leaf": 5
+            }
+          }
+        },
+        "protective_stop": {
+          "task_type": "classification",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_01_protective_stop.joblib",
+          "model_sha256": "b5575a2e41da6422568d58d8a1ba3239ea47a53c74d06672c14ab681faa85ea4",
+          "algorithm": "Gradient_Boosting",
+          "feature_count": 39,
+          "classes": [
+            "0",
+            "1"
+          ],
+          "validation_method": "Chronological block split of whole cycles (60/20/20); selection on validation; one test evaluation",
+          "metrics": {
+            "macro_f1": 0.755642442698347,
+            "weighted_f1": 0.9489798965829688,
+            "accuracy": 0.9507154213036566,
+            "balanced_accuracy": 0.7390387858347387,
+            "macro_precision": 0.7752724134210811,
+            "macro_recall": 0.7390387858347387,
+            "roc_auc": 0.9290435742093976,
+            "macro_f1_ci95_low": 0.7110965404050238,
+            "macro_f1_ci95_high": 0.8015551896052548
+          },
+          "model_id": "additional_dataset_01:protective_stop:b5575a2e41da",
+          "model_version": "b5575a2e41da",
+          "feature_schema_version": "2c7185910aa3",
+          "preprocessing_version": "4758c5599efd",
+          "trained_at": "2026-11-18 22:02:45",
+          "training_configuration": {
+            "algorithm": "Gradient_Boosting",
+            "params": {
+              "learning_rate": 0.1
+            }
+          }
+        },
+        "abnormal_state": {
+          "task_type": "anomaly_detection",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_01_abnormal_state.joblib",
+          "model_sha256": "bc88f82351abb3ed28b4b5613b1c7d5545e4b9385cdc140d46195c8b3cbfabab",
+          "algorithm": "Isolation_Forest",
+          "validation_method": "Chronological block split of whole cycles (60/20/20); selection on validation; one test evaluation",
+          "metrics": {
+            "precision": 0.1089743589743589,
+            "recall": 0.10625,
+            "f1": 0.1075949367088607,
+            "false_positive_rate": 0.0804863925883034,
+            "false_negative_rate": 0.89375,
+            "roc_auc": 0.5833707295888825,
+            "specificity": 0.9195136074116966,
+            "pr_auc": 0.109426786546624
+          },
+          "model_id": "additional_dataset_01:abnormal_state:bc88f82351ab",
+          "model_version": "bc88f82351ab",
+          "feature_schema_version": "2c7185910aa3",
+          "preprocessing_version": "4758c5599efd",
+          "trained_at": "2026-11-18 22:02:47",
+          "training_configuration": {
+            "algorithm": "Isolation_Forest",
+            "params": {}
+          }
+        }
+      },
+      "not_supported": {
+        "multiclass_failure_diagnosis": "Not supported by the available labels or structure.",
+        "severity_assessment": "Not supported by the available labels or structure.",
+        "cross_platform_generalisation": "Not supported by the available labels or structure."
+      },
+      "limitations": [
+        "One robot and one session.",
+        "Labels are concurrent state flags, so the models detect events and do not predict them.",
+        "Sensor units are undocumented."
+      ]
+    },
+    "additional_dataset_02": {
+      "dataset_id": "additional_dataset_02",
+      "dataset_name": "voraus-AD",
+      "source": "https://github.com/vorausrobotik/voraus-ad-dataset",
+      "research_citation": "Brockmann, J. T., Rudolph, M., Rosenhahn, B., and Wandt, B. (2023). The voraus-AD Dataset for Anomaly Detection in Robot Applications. IEEE Transactions on Robotics.",
+      "license": "CC BY-NC-SA 4.0 (non-commercial use only)",
+      "download_status": "DOWNLOADED",
+      "integrity_status": "VERIFIED",
+      "dataset_version": "8493f96fb379",
+      "robot_platform": "Yu-Cobot 6-axis collaborative arm",
+      "sensor_modalities": [
+        "130 machine signals per time step at 100 Hz"
+      ],
+      "sensor_format": "130 machine signals per time step at 100 Hz",
+      "usable_observations": 2122,
+      "failure_categories": [
+        "axis_friction",
+        "axis_weight",
+        "collision_foam",
+        "collision_cable",
+        "collision_carton",
+        "miss_can",
+        "lose_can",
+        "can_weight",
+        "entangled",
+        "invalid_position",
+        "motor_commutation",
+        "wobbling_station"
+      ],
+      "data_location": "data/raw/additional_dataset_02/original",
+      "preprocessing_module": "additional_datasets.voraus_ad",
+      "feature_schema": "Feature names are stored in each model bundle and in model_manifest.json",
+      "evaluation_report": "reports/phase8a_model_results.md",
+      "lifecycle": [
+        "RESEARCHED",
+        "DOWNLOADED",
+        "EXTRACTED",
+        "VALIDATED",
+        "PREPROCESSED",
+        "TRAINED",
+        "EVALUATED",
+        "INTEGRATED"
+      ],
+      "status": "INTEGRATED",
+      "supported_tasks": {
+        "failure_diagnosis_unseen_settings": {
+          "task_type": "classification",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_02_failure_diagnosis_unseen_settings.joblib",
+          "model_sha256": "d1b64974e0bfeeaa13cf15fd021b0ac35d2cd56ca36ebe3206dc7d31c9392631",
+          "algorithm": "Random_Forest",
+          "feature_count": 650,
+          "classes": [
+            "axis_friction",
+            "axis_weight",
+            "can_weight",
+            "collision_cable",
+            "collision_carton",
+            "collision_foam",
+            "lose_can",
+            "motor_commutation",
+            "normal_operation",
+            "wobbling_station"
+          ],
+          "validation_method": "Whole recording settings held out per class; selection on validation; one test evaluation",
+          "metrics": {
+            "macro_f1": 0.3003827558420628,
+            "weighted_f1": 0.3798104245303024,
+            "accuracy": 0.3684210526315789,
+            "balanced_accuracy": 0.3058275058275058,
+            "macro_precision": 0.3188235294117647,
+            "macro_recall": 0.3058275058275058,
+            "roc_auc": 0.7587293213455368,
+            "macro_f1_ci95_low": 0.1186027204502814,
+            "macro_f1_ci95_high": 0.3370493059024309
+          },
+          "model_id": "additional_dataset_02:failure_diagnosis_unseen_settings:d1b64974e0bf",
+          "model_version": "d1b64974e0bf",
+          "feature_schema_version": "6e93759ccde6",
+          "preprocessing_version": "831c3925c7c7",
+          "trained_at": "2026-11-18 22:15:21",
+          "training_configuration": {
+            "algorithm": "Random_Forest",
+            "params": {
+              "min_samples_leaf": 1
+            }
+          }
+        },
+        "anomaly_detection": {
+          "task_type": "anomaly_detection",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_02_anomaly_detection.joblib",
+          "model_sha256": "fc3f71038921b36893a52b8b0fec7b1261aa7a808079c1ba448723f3db314b3a",
+          "algorithm": "Isolation_Forest",
+          "validation_method": "Official voraus-AD split: normal setting 72 trains (last 20% sets the threshold), all other samples test",
+          "metrics": {
+            "precision": 0.7806748466257669,
+            "recall": 0.6741721854304635,
+            "f1": 0.7235252309879174,
+            "false_positive_rate": 0.3412887828162291,
+            "false_negative_rate": 0.3258278145695364,
+            "roc_auc": 0.720444451469124,
+            "specificity": 0.6587112171837709,
+            "pr_auc": 0.8203656906151032
+          },
+          "model_id": "additional_dataset_02:anomaly_detection:fc3f71038921",
+          "model_version": "fc3f71038921",
+          "feature_schema_version": "6e93759ccde6",
+          "preprocessing_version": "831c3925c7c7",
+          "trained_at": "2026-11-18 22:12:30",
+          "training_configuration": {
+            "algorithm": "Isolation_Forest",
+            "params": {}
+          }
+        }
+      },
+      "not_supported": {
+        "severity_assessment": "Not supported by the available labels or structure.",
+        "temporal_anomaly_detection": "Not supported by the available labels or structure.",
+        "cross_platform_generalisation": "Not supported by the available labels or structure.",
+        "failure_diagnosis_known_settings": "Optimistic check only: the same recording settings appear in training and test."
+      },
+      "limitations": [
+        "One robot and one pick-and-place program.",
+        "Results drop sharply when recording settings are unseen, so session effects strongly influence diagnosis.",
+        "Three anomaly types were recorded under one setting each and cannot be tested on unseen settings.",
+        "The licence does not allow commercial use."
+      ]
+    },
+    "additional_dataset_03": {
+      "dataset_id": "additional_dataset_03",
+      "dataset_name": "KUKA LWR4+ Joint Torque Collisions",
+      "source": "https://zenodo.org/records/6461868",
+      "research_citation": "Zhang, Z. (2022). The Robot Joint Torque Measurements for Accidental Collisions and Intentional Contacts. Zenodo. https://doi.org/10.5281/zenodo.6461868. Related paper: Zhang, Qian, Schuller and Wollherr, IEEE TASE, 2020.",
+      "license": "CC BY 4.0",
+      "download_status": "DOWNLOADED",
+      "integrity_status": "VERIFIED",
+      "dataset_version": "42f0e794dee3",
+      "robot_platform": "KUKA LWR4+ 7-axis arm",
+      "sensor_modalities": [
+        "External joint torque windows",
+        "7 joints by 1024 samples"
+      ],
+      "sensor_format": "External joint torque windows, 7 joints by 1024 samples",
+      "usable_observations": 28641,
+      "failure_categories": [
+        "accidental_collision",
+        "intentional_contact"
+      ],
+      "data_location": "data/raw/additional_dataset_03/original",
+      "preprocessing_module": "additional_datasets.kuka_collisions",
+      "feature_schema": "Feature names are stored in each model bundle and in model_manifest.json",
+      "evaluation_report": "reports/phase8a_model_results.md",
+      "lifecycle": [
+        "RESEARCHED",
+        "DOWNLOADED",
+        "EXTRACTED",
+        "VALIDATED",
+        "PREPROCESSED",
+        "TRAINED",
+        "EVALUATED",
+        "INTEGRATED"
+      ],
+      "status": "INTEGRATED",
+      "supported_tasks": {
+        "contact_classification": {
+          "task_type": "classification",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_03_contact_classification.joblib",
+          "model_sha256": "026833cb01e9df506cddea946269bd839846b9290be910119ddfdc92c6a5b732",
+          "algorithm": "Random_Forest",
+          "feature_count": 56,
+          "classes": [
+            "accidental_collision",
+            "free_motion",
+            "intentional_contact"
+          ],
+          "validation_method": "File-order blocks of 50 windows (60/20/20 per class); selection on validation; one test evaluation",
+          "metrics": {
+            "macro_f1": 0.9888790200248336,
+            "weighted_f1": 0.9886924113507444,
+            "accuracy": 0.9886779306740986,
+            "balanced_accuracy": 0.9894849147139232,
+            "macro_precision": 0.9883767068130612,
+            "macro_recall": 0.9894849147139232,
+            "roc_auc": 0.9956329922766816,
+            "macro_f1_ci95_low": 0.983860606091237,
+            "macro_f1_ci95_high": 0.9927664509600492
+          },
+          "model_id": "additional_dataset_03:contact_classification:026833cb01e9",
+          "model_version": "026833cb01e9",
+          "feature_schema_version": "e031e7102aa5",
+          "preprocessing_version": "f7668a69a851",
+          "trained_at": "2026-11-18 23:30:11",
+          "training_configuration": {
+            "algorithm": "Random_Forest",
+            "params": {
+              "min_samples_leaf": 1
+            }
+          }
+        }
+      },
+      "not_supported": {
+        "binary_anomaly_detection": "Not supported by the available labels or structure.",
+        "severity_assessment": "Not supported by the available labels or structure.",
+        "temporal_anomaly_detection": "Not supported by the available labels or structure.",
+        "cross_platform_generalisation": "Not supported by the available labels or structure."
+      },
+      "limitations": [
+        "No session or sequence identifiers exist, so session leakage cannot be ruled out and the score may be optimistic.",
+        "Windows are pre-segmented around contact events, unlike continuous monitoring.",
+        "One robot."
+      ]
+    },
+    "additional_dataset_04": {
+      "dataset_id": "additional_dataset_04",
+      "dataset_name": "AURSAD",
+      "source": "https://doi.org/10.5281/zenodo.4559556",
+      "research_citation": "Leporowski, B., Tola, D., Hansen, C., and Iosifidis, A. (2021). AURSAD: Universal Robot Screwdriving Anomaly Detection Dataset. arXiv:2102.01409. Data: https://doi.org/10.5281/zenodo.4559556",
+      "license": "CC BY 4.0",
+      "download_status": "DOWNLOADED",
+      "integrity_status": "VERIFIED",
+      "dataset_version": "db5daec9def8",
+      "robot_platform": "Universal Robots UR3e with OnRobot Screwdriver",
+      "sensor_modalities": [
+        "134 robot and screwdriver columns at 100 Hz"
+      ],
+      "sensor_format": "134 robot and screwdriver columns at 100 Hz",
+      "usable_observations": 1500,
+      "failure_categories": [
+        "damaged_screw",
+        "extra_component",
+        "missing_screw"
+      ],
+      "data_location": "data/raw/additional_dataset_04/original",
+      "preprocessing_module": "additional_datasets.aursad",
+      "feature_schema": "Feature names are stored in each model bundle and in model_manifest.json",
+      "evaluation_report": "reports/phase8a_model_results.md",
+      "lifecycle": [
+        "RESEARCHED",
+        "DOWNLOADED",
+        "EXTRACTED",
+        "VALIDATED",
+        "PREPROCESSED",
+        "TRAINED",
+        "EVALUATED",
+        "INTEGRATED"
+      ],
+      "status": "INTEGRATED",
+      "supported_tasks": {
+        "screw_failure_diagnosis": {
+          "task_type": "classification",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_04_screw_failure_diagnosis.joblib",
+          "model_sha256": "10dacdb464e9455e1e550c89d70312c3eaa7d1dc71ffe831b82450f1a8b23cce",
+          "algorithm": "Logistic_Regression",
+          "feature_count": 105,
+          "classes": [
+            "damaged_screw",
+            "extra_component",
+            "missing_screw",
+            "normal"
+          ],
+          "validation_method": "Chronological blocks of 10 consecutive samples per class (60/20/20); selection on validation; one test evaluation",
+          "metrics": {
+            "macro_f1": 0.4943648780044379,
+            "weighted_f1": 0.6204954492108556,
+            "accuracy": 0.5666666666666667,
+            "balanced_accuracy": 0.5311129509759647,
+            "macro_precision": 0.4960724962087627,
+            "macro_recall": 0.5311129509759647,
+            "roc_auc": 0.7477633787798589,
+            "macro_f1_ci95_low": 0.3761387817891592,
+            "macro_f1_ci95_high": 0.5526494377246424
+          },
+          "model_id": "additional_dataset_04:screw_failure_diagnosis:10dacdb464e9",
+          "model_version": "10dacdb464e9",
+          "feature_schema_version": "609638243eb0",
+          "preprocessing_version": "c0656bf3304f",
+          "trained_at": "2026-11-18 23:34:02",
+          "training_configuration": {
+            "algorithm": "Logistic_Regression",
+            "params": {
+              "C": 10.0
+            }
+          }
+        },
+        "anomaly_detection": {
+          "task_type": "anomaly_detection",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_04_anomaly_detection.joblib",
+          "model_sha256": "53c5bf2c78d88ae84585e6b32833b655ba6ca77ff7887c9558e18c8412ca1c44",
+          "algorithm": "Isolation_Forest",
+          "validation_method": "Chronological blocks of 10 consecutive samples per class (60/20/20); selection on validation; one test evaluation",
+          "metrics": {
+            "precision": 0.3636363636363636,
+            "recall": 0.0493827160493827,
+            "f1": 0.0869565217391304,
+            "false_positive_rate": 0.0319634703196347,
+            "false_negative_rate": 0.9506172839506172,
+            "roc_auc": 0.660014656970517,
+            "specificity": 0.9680365296803652,
+            "pr_auc": 0.3963659268671392
+          },
+          "model_id": "additional_dataset_04:anomaly_detection:53c5bf2c78d8",
+          "model_version": "53c5bf2c78d8",
+          "feature_schema_version": "609638243eb0",
+          "preprocessing_version": "c0656bf3304f",
+          "trained_at": "2026-11-18 23:34:03",
+          "training_configuration": {
+            "algorithm": "Isolation_Forest",
+            "params": {}
+          }
+        }
+      },
+      "not_supported": {
+        "severity_assessment": "Not supported by the available labels or structure.",
+        "temporal_anomaly_detection": "Not supported by the available labels or structure.",
+        "cross_platform_generalisation": "Not supported by the available labels or structure."
+      },
+      "limitations": [
+        "The source file contains exact duplicate recordings, including pairs with conflicting labels, which were removed.",
+        "Damaged plate thread has only 3 samples and is not modelled.",
+        "One robot and one screwdriving setup."
+      ]
+    },
+    "additional_dataset_05": {
+      "dataset_id": "additional_dataset_05",
+      "dataset_name": "ME-AD",
+      "source": "https://doi.org/10.5281/zenodo.20817531",
+      "research_citation": "Giacomuzzo, G., Dalla Libera, A., Arimizu, D., Hachiya, Y., Tsuruta, S., Wakimoto, K., Kuriyama, T., and Romeres, D. (2026). ME-AD: Progressive Robotics Anomaly Detection Dataset. Zenodo. https://doi.org/10.5281/zenodo.20817531",
+      "license": "CC BY-SA 4.0 according to the Zenodo record. The README licence section inside the archive is an unfilled placeholder.",
+      "download_status": "DOWNLOADED",
+      "integrity_status": "VERIFIED",
+      "dataset_version": "985b5b189bd3",
+      "robot_platform": "Mitsubishi Electric RV-7FM-D1-S15 6-axis arm",
+      "sensor_modalities": [
+        "Joint position",
+        "velocity",
+        "acceleration and motor torque per cycle at about 281 Hz"
+      ],
+      "sensor_format": "Joint position, velocity, acceleration and motor torque per cycle at about 281 Hz",
+      "usable_observations": 120,
+      "failure_categories": [
+        "joint_3_lubricant_loss (faulty cycles)"
+      ],
+      "data_location": "data/raw/additional_dataset_05/original",
+      "preprocessing_module": "additional_datasets.me_ad",
+      "feature_schema": "Feature names are stored in each model bundle and in model_manifest.json",
+      "evaluation_report": "reports/phase8a_me_ad_evaluation.md",
+      "lifecycle": [
+        "RESEARCHED",
+        "DOWNLOADED",
+        "EXTRACTED",
+        "VALIDATED",
+        "PREPROCESSED",
+        "TRAINED",
+        "EVALUATED",
+        "INTEGRATED"
+      ],
+      "status": "INTEGRATED",
+      "supported_tasks": {
+        "official_task_1": {
+          "task_type": "anomaly_detection",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_05_official_task_1.joblib",
+          "model_sha256": "f60dc4a2287567f35c9b90f2153839d725469a3e3e1bf85962554d1a20c2871a",
+          "algorithm": "Isolation_Forest",
+          "validation_method": "Official task operations and labels: train on cycles 1-20, threshold on cycles 21-30 of training operations, test on healthy cycles 31-70 and the last 50 faulty cycles",
+          "metrics": {
+            "precision": 0.8620689655172413,
+            "recall": 1.0,
+            "f1": 0.925925925925926,
+            "false_positive_rate": 0.2,
+            "false_negative_rate": 0.0,
+            "roc_auc": 1.0,
+            "specificity": 0.8,
+            "pr_auc": 1.0
+          },
+          "model_id": "additional_dataset_05:official_task_1:f60dc4a22875",
+          "model_version": "f60dc4a22875",
+          "feature_schema_version": "ea324013d7d1",
+          "preprocessing_version": "32338b869e5b",
+          "trained_at": "2026-11-19 01:04:45",
+          "training_configuration": {
+            "algorithm": "Isolation_Forest",
+            "params": {}
+          }
+        },
+        "official_task_3": {
+          "task_type": "anomaly_detection",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_05_official_task_3.joblib",
+          "model_sha256": "dbbaa50223fb336e359fa0428279e21d756c6736c044dfe55228cf9ff95ef838",
+          "algorithm": "Isolation_Forest",
+          "validation_method": "Official task operations and labels: train on cycles 1-20, threshold on cycles 21-30 of training operations, test on healthy cycles 31-70 and the last 50 faulty cycles",
+          "metrics": {
+            "precision": 0.3333333333333333,
+            "recall": 0.02,
+            "f1": 0.0377358490566037,
+            "false_positive_rate": 0.05,
+            "false_negative_rate": 0.98,
+            "roc_auc": 0.7194999999999999,
+            "specificity": 0.95,
+            "pr_auc": 0.6672553911235182
+          },
+          "model_id": "additional_dataset_05:official_task_3:dbbaa50223fb",
+          "model_version": "dbbaa50223fb",
+          "feature_schema_version": "ea324013d7d1",
+          "preprocessing_version": "32338b869e5b",
+          "trained_at": "2026-11-19 01:04:57",
+          "training_configuration": {
+            "algorithm": "Isolation_Forest",
+            "params": {}
+          }
+        },
+        "official_task_7": {
+          "task_type": "anomaly_detection",
+          "interface": "registry_model",
+          "model_path": "models/saved/phase8a/additional_dataset_05_official_task_7.joblib",
+          "model_sha256": "b7631af6754e36d596302d44f605fec46e980419a5c1b0d1826890b1546aaf2d",
+          "algorithm": "Isolation_Forest",
+          "validation_method": "Official task operations and labels: train on cycles 1-20, threshold on cycles 21-30 of training operations, test on healthy cycles 31-70 and the last 50 faulty cycles",
+          "metrics": {
+            "precision": 1.0,
+            "recall": 0.22,
+            "f1": 0.360655737704918,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.78,
+            "roc_auc": 0.8220000000000001,
+            "specificity": 1.0,
+            "pr_auc": 0.8649169798075927
+          },
+          "model_id": "additional_dataset_05:official_task_7:b7631af6754e",
+          "model_version": "b7631af6754e",
+          "feature_schema_version": "ea324013d7d1",
+          "preprocessing_version": "32338b869e5b",
+          "trained_at": "2026-11-19 01:05:13",
+          "training_configuration": {
+            "algorithm": "Isolation_Forest",
+            "params": {}
+          }
+        }
+      },
+      "not_supported": {
+        "supervised_classification": "Not supported by the available labels or structure.",
+        "multiclass_failure_diagnosis": "Not supported by the available labels or structure.",
+        "severity_assessment": "Not supported by the available labels or structure.",
+        "cross_platform_generalisation": "Not supported by the available labels or structure.",
+        "official_task_2": "Not served: the detector did not work reliably on operations unseen in training.",
+        "official_task_4": "Not served: the detector did not work reliably on operations unseen in training.",
+        "official_task_5": "Not served: the detector did not work reliably on operations unseen in training.",
+        "official_task_6": "Not served: the detector did not work reliably on operations unseen in training."
+      },
+      "limitations": [
+        "Healthy cycles always come first and faulty cycles last, so fault effects cannot be fully separated from time drift.",
+        "Task 1 scores perfectly on joints unrelated to the fault, so its score is not proof of joint 3 fault detection.",
+        "Detectors failed on operations not seen in training.",
+        "One robot and one induced fault.",
+        "Remaining useful life and severity are not supported by the labels."
+      ]
+    }
+  },
+  "candidates": {
+    "C01": {
+      "dataset_name": "voraus-AD",
+      "official_source": "https://github.com/vorausrobotik/voraus-ad-dataset",
+      "priority": "HIGH PRIORITY",
+      "decision": "SELECTED",
+      "reason": "Real machine signals, official train and test protocol, and many anomaly types",
+      "status": "INTEGRATED",
+      "registry_dataset_id": "additional_dataset_02"
+    },
+    "C02": {
+      "dataset_name": "AURSAD",
+      "official_source": "https://doi.org/10.5281/zenodo.4559556",
+      "priority": "HIGH PRIORITY",
+      "decision": "SELECTED",
+      "reason": "Directly supports multiclass failure diagnosis with force and torque signals",
+      "status": "INTEGRATED",
+      "registry_dataset_id": "additional_dataset_04"
+    },
+    "C03": {
+      "dataset_name": "Robot Joint Torque Measurements for Accidental Collisions and Intentional Contacts",
+      "official_source": "https://doi.org/10.5281/zenodo.6461868",
+      "priority": "HIGH PRIORITY",
+      "decision": "SELECTED",
+      "reason": "Large labelled set from a third robot platform",
+      "status": "INTEGRATED",
+      "registry_dataset_id": "additional_dataset_03"
+    },
+    "C04": {
+      "dataset_name": "UR3 CobotOps",
+      "official_source": "https://doi.org/10.24432/C5J891",
+      "priority": "HIGH PRIORITY",
+      "decision": "SELECTED",
+      "reason": "Small, open and directly relevant to operational fault detection",
+      "status": "INTEGRATED",
+      "registry_dataset_id": "additional_dataset_01"
+    },
+    "C05": {
+      "dataset_name": "ME-AD: Progressive Robotics Anomaly Detection Dataset",
+      "official_source": "https://doi.org/10.5281/zenodo.20817531",
+      "priority": "HIGH PRIORITY",
+      "decision": "SELECTED",
+      "reason": "A real progressive actuator fault on a fourth robot manufacturer, processed safely from raw CSV files",
+      "status": "INTEGRATED",
+      "registry_dataset_id": "additional_dataset_05"
+    },
+    "C06": {
+      "dataset_name": "Physical Human-Robot Contact Detection",
+      "official_source": "https://doi.org/10.17632/ctw2256phb.2",
+      "priority": "MEDIUM PRIORITY",
+      "decision": "MANUAL DOWNLOAD",
+      "reason": "The repository page returned HTTP 500 during verification, so licence and size could not be confirmed",
+      "status": "BLOCKED",
+      "registry_dataset_id": null
+    },
+    "C07": {
+      "dataset_name": "RoAD: Robotic Arm Dataset",
+      "official_source": "https://iris.polito.it/handle/11583/2982400",
+      "priority": "MEDIUM PRIORITY",
+      "decision": "MANUAL DOWNLOAD",
+      "reason": "The paper says the data is released, but no official download link could be verified",
+      "status": "BLOCKED",
+      "registry_dataset_id": null
+    },
+    "C08": {
+      "dataset_name": "IMAD-DS (RoboticArm subset)",
+      "official_source": "https://doi.org/10.5281/zenodo.12665499",
+      "priority": "MEDIUM PRIORITY",
+      "decision": "NOT SELECTED",
+      "reason": "Scaled rig and audio or vibration signals do not match the project sensor focus",
+      "status": "RESEARCHED",
+      "registry_dataset_id": null
+    },
+    "C09": {
+      "dataset_name": "REASSEMBLE",
+      "official_source": "https://doi.org/10.48436/0ewrv-8cb44",
+      "priority": "MEDIUM PRIORITY",
+      "decision": "NOT SELECTED",
+      "reason": "A 54.8 GiB archive with no failure categories",
+      "status": "RESEARCHED",
+      "registry_dataset_id": null
+    },
+    "C10": {
+      "dataset_name": "Degradation Measurement of Robot Arm Position Accuracy",
+      "official_source": "https://doi.org/10.18434/M31962",
+      "priority": "LOW PRIORITY",
+      "decision": "NOT SELECTED",
+      "reason": "No failure or anomaly labels exist",
+      "status": "RESEARCHED",
+      "registry_dataset_id": null
+    },
+    "C11": {
+      "dataset_name": "FAILURE (FINO-Net)",
+      "official_source": "https://air.cs.itu.edu.tr/projects/finonet.html",
+      "priority": "LOW PRIORITY",
+      "decision": "REJECTED",
+      "reason": "No stated licence, unencrypted IP-address host, and no force or torque data",
+      "status": "REJECTED",
+      "registry_dataset_id": null
+    },
+    "C12": {
+      "dataset_name": "ALFA",
+      "official_source": "https://doi.org/10.1184/R1/12707963",
+      "priority": "LOW PRIORITY",
+      "decision": "REJECTED",
+      "reason": "Different robot domain with no compatible sensors",
+      "status": "REJECTED",
+      "registry_dataset_id": null
+    },
+    "C13": {
+      "dataset_name": "NIST two-robot workcell process and robot data",
+      "official_source": "https://doi.org/10.18434/mds2-2361",
+      "priority": "NOT SUITABLE",
+      "decision": "REJECTED",
+      "reason": "The source reports no known degradations, so no failure labels exist",
+      "status": "REJECTED",
+      "registry_dataset_id": null
+    },
+    "C14": {
+      "dataset_name": "Motor-Current Dataset for Cycle-Level Payload Estimation on Two KUKA KR3 Robots",
+      "official_source": "https://zenodo.org/records/21456277",
+      "priority": "NOT SUITABLE",
+      "decision": "REJECTED",
+      "reason": "The dataset targets payload estimation rather than failures",
+      "status": "REJECTED",
+      "registry_dataset_id": null
+    }
+  }
+}

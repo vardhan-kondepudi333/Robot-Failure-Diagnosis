@@ -1,0 +1,17 @@
+{
+  "dataset_name": "LP3",
+  "original_records": 47,
+  "clean_records": 47,
+  "quarantined_records_count": 0,
+  "missing_values": 0,
+  "infinite_values": 0,
+  "constant_features_count": 0,
+  "constant_feature_indices": [],
+  "unique_classes": 4,
+  "classes": [
+    "lost",
+    "moved",
+    "ok",
+    "slightly_moved"
+  ]
+}

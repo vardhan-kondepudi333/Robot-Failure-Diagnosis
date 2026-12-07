@@ -1,0 +1,4 @@
+split_a,split_b,shared_trial_ids,shared_ids_with_different_metadata
+training,val,101,96
+training,test,151,136
+val,test,101,99

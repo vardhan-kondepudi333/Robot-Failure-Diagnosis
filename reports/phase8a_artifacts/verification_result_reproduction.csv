@@ -1,0 +1,17 @@
+dataset_id,task,kind,reported_macro_f1,recomputed_macro_f1,reproduced,refit_predictions_identical,reported_roc_auc,recomputed_roc_auc
+additional_dataset_01,grip_lost,classification,0.5971506646551479,0.5971506646551479,True,True,,
+additional_dataset_01,protective_stop,classification,0.755642442698347,0.755642442698347,True,True,,
+additional_dataset_02,failure_diagnosis_unseen_settings,classification,0.3003827558420628,0.30038275584206287,True,True,,
+additional_dataset_02,failure_diagnosis_known_settings,classification,0.9746882061190826,0.9746882061190826,True,True,,
+additional_dataset_03,contact_classification,classification,0.9888790200248336,0.9888790200248337,True,True,,
+additional_dataset_04,screw_failure_diagnosis,classification,0.4943648780044379,0.49436487800443796,True,True,,
+additional_dataset_01,abnormal_state,anomaly_detection,,,True,,0.5833707295888825,0.5833707295888825
+additional_dataset_02,anomaly_detection,anomaly_detection,,,True,,0.720444451469124,0.720444451469124
+additional_dataset_04,anomaly_detection,anomaly_detection,,,True,,0.660014656970517,0.660014656970517
+additional_dataset_05,official_task_1,anomaly_detection,,,True,,1.0,1.0
+additional_dataset_05,official_task_2,anomaly_detection,,,True,,0.067,0.067
+additional_dataset_05,official_task_3,anomaly_detection,,,True,,0.7194999999999999,0.7194999999999999
+additional_dataset_05,official_task_4,anomaly_detection,,,True,,0.612,0.612
+additional_dataset_05,official_task_5,anomaly_detection,,,True,,0.433,0.433
+additional_dataset_05,official_task_6,anomaly_detection,,,True,,0.1615,0.1615
+additional_dataset_05,official_task_7,anomaly_detection,,,True,,0.8220000000000001,0.8220000000000001

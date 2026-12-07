@@ -1,0 +1,20 @@
+[server]
+headless = false
+address = "localhost"
+maxUploadSize = 25
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[client]
+showSidebarNavigation = true
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#F5A524"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EDF3"

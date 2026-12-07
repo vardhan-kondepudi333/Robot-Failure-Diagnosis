@@ -1,0 +1,200 @@
+% Research paper: leakage-aware, uncertainty-aware evaluation of robot failure diagnosis.
+% Uses the official IEEE conference class when IEEEtran.cls is available (e.g. on Overleaf), otherwise a two-column article fallback.
+\IfFileExists{IEEEtran.cls}{\documentclass[conference]{IEEEtran}\def\usingieee{1}}{\documentclass[10pt,twocolumn,a4paper]{article}\usepackage[margin=0.7in,columnsep=0.25in]{geometry}}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\ifdefined\usingieee\else\usepackage{lmodern}\fi
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+\graphicspath{{figures/}}
+\ifdefined\usingieee\else
+  \makeatletter\renewcommand\section{\@startsection{section}{1}{\z@}{-2.2ex plus -1ex minus -.2ex}{1.0ex}{\normalfont\large\bfseries}}
+  \renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-1.6ex plus -.5ex minus -.2ex}{0.6ex}{\normalfont\normalsize\bfseries}}\makeatother
+  \renewcommand{\thesection}{\Roman{section}}\renewcommand{\thesubsection}{\Alph{subsection}}
+\fi
+\newcommand{\RQ}[1]{\textbf{RQ#1}}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.07}\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dbltopfraction}{0.9}\renewcommand{\dblfloatpagefraction}{0.75}\setcounter{topnumber}{3}\setcounter{dbltopnumber}{2}\setcounter{totalnumber}{5}
+
+\begin{document}
+\title{Evaluation Design Matters More Than the Algorithm:\\ A Leakage-Aware, Uncertainty-Aware Study of Robot Failure Diagnosis on Seven Public Datasets}
+\ifdefined\usingieee
+\author{\IEEEauthorblockN{K. Rakshith}\IEEEauthorblockA{\textit{Dept. of Mechanical Engineering}\\\textit{Amrita Vishwa Vidyapeetham}\\Bengaluru, India\\bl.en.u4rae24027@bl.students.amrita.edu}
+\and\IEEEauthorblockN{K. Vardhan}\IEEEauthorblockA{\textit{Dept. of Mechanical Engineering}\\\textit{Amrita Vishwa Vidyapeetham}\\Bengaluru, India\\bl.en.u4rae24034@bl.students.amrita.edu}
+\and\IEEEauthorblockN{Mr. Prakash Marimuthu}\IEEEauthorblockA{\textit{Faculty Advisor}\\\textit{Amrita Vishwa Vidyapeetham}\\Bengaluru, India\\k\_prakash@blr.amrita.edu}}
+\else
+\author{K. Rakshith, K. Vardhan (Dept. of Mechanical Engineering), Mr. Prakash Marimuthu (Faculty Advisor)\\ \small Amrita Vishwa Vidyapeetham, Bengaluru, India}
+\date{}
+\fi
+\maketitle
+
+\begin{abstract}
+Machine-learning studies of robot execution failures are usually reported on one dataset at a time, each under its own protocol, so it is unclear how far their scores transfer. We evaluate classical models for \emph{diagnosing failures in recorded robot executions} on seven public datasets covering eight robot platforms (11 classification and 6 anomaly-detection tasks) under one leakage-aware protocol: group-aware nested cross-validation, locked test partitions, held-out recording settings and operations, and removal of 964 duplicated recordings. Served classifiers reach macro F1 0.300--0.989, and the evaluation design changes conclusions more than the algorithm does: diagnosis on voraus-AD falls from 0.975 to 0.300 when recording settings are held out. We then test five pre-declared research questions with 27 paired bootstrap tests and Holm correction. A few labelled trials from a new robot recover most of the cross-robot loss (HSR$\rightarrow$Kinova: $+0.358$ macro F1 with 32 trials, $p_{\text{Holm}}=0.011$); random-convolution time-series models do not outperform physics-informed features; temperature scaling significantly reduces calibration error for four of six classifiers; standard conformal sets cover rare failure classes only 3--6\% of the time while class-conditional sets restore 67--83\%; and a small commissioning sample from a new setting or operation significantly repairs the remaining shift failures (voraus-AD $+0.466$ macro F1 with 50 samples; ME-AD detectors $+0.36$ to $+0.97$ ROC-AUC with ten unlabelled healthy cycles, three of four tasks). Secondary analyses find no significant gain from 81 additional features or from ensembles (0 of 16 tests after Holm) and show that one served model degrades sharply under simulated input noise. Code, frozen models with SHA-256 checksums, model cards, an interactive dashboard and automated tests are released.
+\end{abstract}
+
+\section{Introduction}
+Robot execution failures such as collisions, obstructions, lost grasps, failed handovers and screwdriving faults are recorded by force/torque, joint-torque, current and controller signals. Public datasets now make these recordings available \cite{r1,r3,r4,r5,r7,r8,r9}, and many studies report high accuracy on them \cite{r7,r10,r11}. Two problems limit what such numbers mean. First, evaluation choices such as repeated recording settings, duplicated samples or model selection on test data can inflate scores \cite{r24,r25,r26,r27}. Second, models are rarely tested under the conditions they will meet in use: a new setting, a new operation or a new robot.
+
+This paper studies \emph{diagnosis} of failures in recorded data. It does not attempt prognosis, live monitoring or damage estimation. We ask five primary research questions and, as secondary analyses, two more:
+\begin{itemize}
+\item \RQ{1} How well do classical models diagnose failures across heterogeneous robot datasets under one leakage-aware protocol, and how much does the protocol change the conclusions?
+\item \RQ{2} How many labelled trials from a new robot are needed to recover cross-robot performance, and does unsupervised alignment (CORAL) help?
+\item \RQ{3} Do raw-signal random-convolution models outperform physics-informed features?
+\item \RQ{4} Can the confidence of frozen classifiers be made trustworthy, including for rare failure classes?
+\item \RQ{5} Does a small commissioning sample from a new setting or operation repair the remaining shift failures?
+\item \RQ{6} Do additional hand-crafted feature families (spectral, second-difference, cross-channel coupling, waveform shape) or soft-voting ensembles improve on the selected models?
+\item \RQ{7} How robust are the frozen served classifiers to simulated input noise and to the loss of one sensor signal?
+\end{itemize}
+
+\textbf{Contributions.} (C1) A single leakage-aware evaluation of 17 tasks on seven datasets, with data-quality findings such as 964 AURSAD recordings in exact-duplicate pairs. (C2) Quantified costs of shift across settings, operations and robots. (C3) Learning curves for cross-robot adaptation and for commissioning data. (C4) Evidence that class-conditional conformal prediction is needed for rare robot failures. (C5) A released, checksum-verified artefact: code, frozen models, model and dataset cards, a 15-page dashboard and tests. Claims for \RQ{2}--\RQ{5} are tested in one pre-declared family of 27 hypothesis tests with Holm correction, and \RQ{6} in a second family of 16. (C6) Negative results: neither 81 extra features nor ensembles gave a significant gain, and a robustness stress test exposes tasks whose served models fall to the majority-class baseline under moderate input noise.
+
+\section{Related Work}
+\textbf{Robot failure datasets and detectors.} The UCI robot execution failures data \cite{r1,r2} introduced force/torque windows for failure diagnosis. Recent datasets cover handovers \cite{r3}, pick-and-place anomalies \cite{r4}, screwdriving \cite{r5,r6}, collisions \cite{r7}, cobot operations \cite{r8} and progressive hardware degradation \cite{r9}. Detectors range from deep multimodal fusion \cite{r10} and LSTM-VAEs \cite{r11} to normalising flows \cite{r4} and autoencoders \cite{r13}. Collision handling is surveyed in \cite{r12}, and diagnostics and prognostics more broadly in \cite{r14,r15,r16}.
+
+\textbf{Evaluation validity.} Leakage \cite{r24,r27} and selection bias from reusing data for tuning and testing \cite{r25,r26} are well documented. Domain shift is a known failure mode of learned models \cite{r28,r30}.
+
+\textbf{Uncertainty.} Temperature scaling \cite{r33} and conformal prediction \cite{r34,r35} provide calibrated confidences and distribution-free prediction sets. We are not aware of their application to the robot failure datasets above.
+
+Table~\ref{tab:related} positions this work against prior results on the same data or problem.
+\input{tables/related}
+
+\section{Data and Protocol}
+\subsection{Datasets}
+Table~\ref{tab:datasets} lists the seven datasets. Each keeps its own reader, preprocessing and features, because robots, sensors, units and labels differ and no failure category is shared across datasets.
+\input{tables/datasets}
+
+\subsection{Leakage-aware protocol}
+\begin{itemize}
+\item \textbf{Splitting.} Splits are made before any fitting, by overlap group (UCI), official trial partition (Handover), chronological cycle block (UR3), whole recording setting (voraus-AD), file block (KUKA, AURSAD), or official cycle range and operation (ME-AD).
+\item \textbf{Fitting and selection.} Imputation and scaling are fitted on training rows only. UCI uses 5 repeats of 5-fold group-aware nested cross-validation; the other tasks choose the model on validation macro F1.
+\item \textbf{Freezing and testing.} Each selected model is frozen with a SHA-256 checksum and evaluated once on test data.
+\item \textbf{Anomaly detection.} Isolation Forests \cite{r17} are trained on normal data, with the threshold at the 95th percentile of normal validation scores.
+\item \textbf{Data cleaning.} 964 AURSAD recordings in exact-duplicate pairs (60 with conflicting labels) are removed before splitting.
+\end{itemize}
+
+\subsection{Statistical analysis}
+The main metric is macro F1, the unweighted mean of per-class F1, so that rare failure classes count fully. For detectors we use ROC-AUC, and for calibration the expected calibration error (ECE, 15 bins). Confidence intervals are percentile bootstraps over the independent evaluation units: trials, record groups, rows or class-stratified cycles.
+
+The Phase~11 questions (\RQ{2}--\RQ{5}) are tested as one pre-declared family of 27 \emph{paired} comparisons. Both systems are scored on identical units, the units are resampled 5000 times, and the two-sided bootstrap $p$-value is $p=\min\{1,\,2\min(\hat P(d^*\le 0),\hat P(d^*\ge 0))\}$, with the $+1$ correction. Holm--Bonferroni adjustment is applied across the whole family at $\alpha=0.05$ (Table~\ref{tab:tests}). Every comparison was fixed in code before scoring, and none is omitted.
+
+\section{Methods for RQ2--RQ5}
+\textbf{Cross-robot adaptation (\RQ{2}).} On Handover, the source robot contributes all its training trials, and $k\in\{1,2,4,8\}$ labelled target trials per outcome class (or all of them) are added, with 10 stratified seeds. Classifier settings are fixed to the frozen Phase~7 source models. We compare four methods:
+\begin{itemize}
+\item target only;
+\item pooled training with shared scaling;
+\item per-robot scaling with unlabelled target statistics;
+\item CORAL \cite{r30}, which re-colours the source covariance $C_s$ to the target covariance $C_t$ via $X_s C_s^{-1/2} C_t^{1/2}$ with ridge $\lambda=1$, followed by pooling.
+\end{itemize}
+
+\textbf{Raw-signal models (\RQ{3}).} MiniRocket \cite{r31} and MultiRocket \cite{r32} transform the raw $15\times 6$ UCI windows, followed by a ridge classifier tuned inside each outer-training set. They use the identical outer folds of the feature-based nested cross-validation.
+
+\textbf{Calibration and prediction sets (\RQ{4}).} A temperature $T$ is fitted on validation log-probabilities: $\hat p_c \propto \exp(\log p_c / T)$. Split-conformal sets \cite{r34,r35} with score $s=1-\hat p_y$ include class $c$ when $1-\hat p_c\le \hat q$, where $\hat q$ is the $\lceil (n+1)(1-\alpha)\rceil/n$ quantile of validation scores and $\alpha=0.1$. The class-conditional (Mondrian) variant uses one $\hat q_c$ per class, computed from validation rows of that class. Frozen models are never refitted.
+
+\textbf{Commissioning data (\RQ{5}).}
+\begin{itemize}
+\item \emph{voraus-AD:} $k$ labelled samples per class from the held-out settings are added to the training data, the frozen configuration is refit, and the model is scored on the remaining samples.
+\item \emph{ME-AD:} the frozen Isolation Forest's inputs are re-standardised with the first $k$ healthy cycles of the unseen operation, using no fault labels, and the model is scored on the remaining cycles.
+\end{itemize}
+
+\textbf{Event-level replay.} Recorded UR3 cycles are replayed row by row at about 1\,Hz through the frozen models. We report event recall, latency and false alarms per hour. This is replay, not live monitoring.
+
+\section{Results}
+\subsection{RQ1: leakage-aware baseline}
+Table~\ref{tab:baseline} lists the served classifiers. Macro F1 ranges from 0.300 (voraus-AD, unseen settings) to 0.989 (KUKA contact). UCI LP1 and LP4 exceed 0.94, whereas LP2 reaches 0.486 with only 47 records. Handover scores 0.487 (95\% CI 0.402--0.565) on 148 test trials, against a majority baseline of 0.102. Detectors reach ROC-AUC 0.984--1.000 on UCI (out of fold), 0.583--0.720 on UR3, AURSAD and voraus-AD, and 0.719--1.000 on seen ME-AD operations.
+
+The protocol matters more than the model. Repeating recording settings between training and test raises voraus-AD diagnosis from 0.300 to 0.975. Removing duplicates lowers AURSAD from 0.538 to 0.494. ME-AD detectors that are perfect on a seen operation fall to 0.067--0.612 on unseen operations.
+\input{tables/baseline}
+
+\subsection{RQ2: cross-robot adaptation}
+Table~\ref{tab:adaptation} and Fig.~\ref{fig:a} show the learning curves.
+\begin{itemize}
+\item \textbf{HSR$\rightarrow$Kinova:} adding 32 labelled Kinova trials to pooled training raises macro F1 from 0.134 to 0.492, a significant gain (test A1: $+0.358$, 95\% CI $[0.249, 0.452]$, $p_{\text{Holm}}=0.011$). The result is statistically indistinguishable from the within-Kinova model trained on 61 trials (A5: $-0.037$, $p_{\text{Holm}}=1$). With all Kinova trials, pooling scores 0.572, which is not better than within-Kinova (A4: $+0.043$, $p_{\text{Holm}}=1$).
+\item \textbf{Zero labels:} CORAL is the best option (0.237 vs 0.134; A3: $p=0.020$), but the gain does not survive correction ($p_{\text{Holm}}=0.25$).
+\item \textbf{Kinova$\rightarrow$HSR:} eight labelled HSR trials with per-robot scaling give $+0.087$ (A2: $p=0.033$, $p_{\text{Holm}}=0.30$).
+\end{itemize}
+Zero-label cross-robot generalisation is therefore not demonstrated, but a few dozen labelled trials are enough to recover it.
+\input{tables/adaptation}
+\begin{figure*}[!t]\centering\includegraphics[width=0.92\textwidth]{fig15_cross_robot_learning_curve.png}\caption{RQ2: Handover test macro F1 vs labelled target-robot trials (mean of 10 samples, 95\% CI). The dashed line marks the Phase~7 within-robot model.}\label{fig:a}\end{figure*}
+
+\subsection{RQ3: raw-signal models}
+MiniRocket and MultiRocket did not outperform the features on any task (Fig.~\ref{fig:b}). Eight of ten point estimates favour the features. Six differences have uncorrected 95\% CIs below zero, but only LP3 with MultiRocket remains significant after Holm correction ($-0.216$, $p_{\text{Holm}}=0.011$). The only positive estimate, LP2 with MiniRocket, is $+0.053$ ($p=0.35$). With windows of 15 time steps and 47--162 records, compact physics-informed statistics are sufficient. We therefore report \emph{no evidence of benefit}, not a general superiority of features.
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig16_rocket_vs_features.png}\caption{RQ3: random-convolution models minus feature-based nested-CV models on UCI (paired 95\% CI over record groups).}\label{fig:b}\end{figure}
+
+\subsection{RQ4: calibration and prediction sets}
+Temperature scaling never changes the predicted class. It lowers ECE significantly for four of six classifiers after correction: Handover $0.242\rightarrow0.090$, protective stop, KUKA $0.083\rightarrow0.014$, and AURSAD $0.261\rightarrow0.076$ (Table~\ref{tab:calibration}, Fig.~\ref{fig:c}). Grip lost improves without surviving correction. voraus-AD with unseen settings worsens, because the validation settings do not represent the test settings.
+
+For the five models without strong shift, standard conformal sets reach 0.81--0.90 coverage overall, yet contain the true class for only 5.5\% of grip-lost rows and 2.8\% of protective-stop rows: the common normal class supplies almost all of the coverage. Class-conditional sets raise the worst-class coverage to 0.673 and 0.833. Under shift (voraus-AD), standard sets grow to 8.6 of 10 classes, which correctly signals ignorance.
+\input{tables/calibration}
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig17_calibration_conformal.png}\caption{RQ4: calibration error before and after temperature scaling (left), and worst-class coverage of 90\% sets (right).}\label{fig:c}\end{figure}
+
+\subsection{RQ5: commissioning data}
+\textbf{voraus-AD.} Ten labelled samples from the new settings (one per class) already help significantly (F-k1: $+0.082$, $p_{\text{Holm}}=0.011$). Fifty samples raise macro F1 from 0.300 to 0.763 (F-k5: $+0.466$ on identical samples, $p_{\text{Holm}}=0.011$; Table~\ref{tab:commissioning}, Fig.~\ref{fig:d}).
+
+\textbf{ME-AD.} Re-standardising the frozen detector with ten healthy cycles of the unseen operation, without fault labels, significantly improves ROC-AUC on three of four tasks: task~2 $+0.975$, task~5 $+0.358$ and task~6 $+0.599$, all $p_{\text{Holm}}\le0.015$. Task~4 improves by $+0.104$, which is not significant. ME-AD faults are the last cycles of a degradation sequence, so part of this separation may reflect drift along the sequence (Section~\ref{sec:threats}).
+\input{tables/commissioning}
+\begin{figure*}[!t]\centering\includegraphics[width=0.92\textwidth]{fig19_fewshot_shift.png}\caption{RQ5: a small commissioning sample from the new condition. Left: voraus-AD macro F1 (10 seeds, min--max). Right: ME-AD ROC-AUC of the frozen detector re-standardised with $k$ healthy cycles.}\label{fig:d}\end{figure*}
+
+\subsection{Event-level replay}
+On chronologically later UR3 test cycles (Fig.~\ref{fig:e}):
+\begin{itemize}
+\item 72.5\% of protective-stop events are detected in the row they begin, with 5.7 false alarms per hour;
+\item only 25\% of grip-loss events are detected, against 88\% on validation cycles, a degradation hidden by the row-level macro F1 of 0.597;
+\item the unsupervised abnormal-state detector catches 20\% of events at 67 false alarms per hour, so it is not usable as an alarm.
+\end{itemize}
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig18_ur3_replay_events.png}\caption{Event-level replay of recorded UR3 cycles: event recall and false alarms per hour.}\label{fig:e}\end{figure}
+
+\input{tables/tests}
+
+\subsection{RQ6--RQ7: secondary analyses}
+\textbf{More features.} On UCI we added four families computed from the same 15$\times$6 windows (81 features: rFFT band fractions, spectral centroid and entropy; first- and second-difference statistics of the sensor counts; the 15 pairwise channel correlations; peak position, crest factor and late-window energy fraction) and compared them with combined\_122 using a fixed random forest and a fixed gradient-boosting model on the Phase~5 outer folds. Single families changed pooled macro F1 by $-0.044$ to $+0.057$, and no extended\_203 versus base\_122 comparison was significant after Holm (Table~\ref{tab:tests13}, Fig.~\ref{fig:h}). With its default minimum leaf size of 20, the fixed gradient-boosting model predicted only the majority class on LP2 and LP3 (47 records), so those two comparisons are uninformative; they are kept in the family rather than re-tuned after the fact.
+
+\textbf{Ensembles.} Averaging the probabilities of the three best Phase~8A validation candidates changed test macro F1 by $-0.029$ to $+0.043$; none of the six differences was significant after Holm. The served models stay unchanged.
+
+\textbf{Robustness.} Adding Gaussian noise with 0.25 training standard deviations to every input reduced test macro F1 by 2--16\%, except for the UR3 protective-stop model, which lost 24\% already at 0.1 standard deviations and is close to the majority-class baseline at 0.5 (0.496 vs 0.485). Replacing one sensor signal with its training median cost at most 0.272 macro F1 (AURSAD, TCP force axis 2) with a median drop per task of at most 0.014 (Fig.~\ref{fig:ij}). This is a simulated stress test, not a measurement of real sensor faults.
+\input{tables/tests13}
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig20_feature_families.png}\caption{RQ6: change in pooled UCI macro F1 when each new feature family is added to combined\_122 (fixed classifiers; black bars: 95\% CI for all four families).}\label{fig:h}\end{figure}
+\begin{figure}[!t]\centering\includegraphics[width=\columnwidth]{fig21_ensembles_robustness.png}\caption{Left, RQ6: soft-voting ensemble minus served model (test macro F1, 95\% CI). Right, RQ7: fraction of clean test macro F1 retained under simulated input noise (10 seeds).}\label{fig:ij}\end{figure}
+
+\section{Discussion}
+Three practical recommendations follow for anyone building robot failure diagnosis on recorded data.
+\begin{enumerate}
+\item \textbf{Report the shift your users will face.} Hold out the setting, operation or robot explicitly. A single in-distribution score can overstate usefulness by a factor of three (0.975 vs 0.300).
+\item \textbf{Budget for commissioning.} A few dozen labelled trials on a new robot, about fifty labelled samples on new settings, or a handful of unlabelled healthy cycles on a new operation were worth more than any algorithmic change we tested, including CORAL and random-convolution models.
+\item \textbf{Stop adding features once the protocol is fixed.} Neither 81 extra features nor ensembles produced a significant gain; the remaining errors are caused by shift, not by model capacity.
+\item \textbf{Report class-conditional uncertainty and event-level metrics.} Marginal coverage and row-level scores hid the two most safety-relevant weaknesses: rare failure classes outside the prediction set, and missed grip-loss events.
+\end{enumerate}
+
+\section{Threats to Validity}\label{sec:threats}
+\textbf{Internal validity.} The Phase~11 analyses (\RQ{2}--\RQ{5}) score test partitions that had already been used once. All choices were fixed in code before scoring, every comparison is reported, and the earlier locked results are unchanged. These are nevertheless secondary analyses. The validation data used for calibration had also been used for model selection, which makes calibration mildly optimistic. For \RQ{5}, the commissioning samples come from the same new settings or operations as the evaluation samples. This mirrors deployment, but it is not generalisation to conditions that remain unseen.
+
+\textbf{Construct validity.} UR3 labels are concurrent state flags, so the models detect events rather than predict them. ME-AD faults coincide with late cycles, which confounds fault and drift. The UCI severity index is uncalibrated, and we replace it with a rank against held-out normal data.
+
+\textbf{External validity.} The study covers seven datasets and eight robots, but only one dataset has two robots with shared labels, and it has only 54 Kinova test trials. Everything is offline, and no dataset contains run-to-failure histories, so prognosis cannot be studied.
+
+\textbf{Statistical conclusion validity.} Samples are small (UCI LP2: 47 records), so many confidence intervals are wide. We correct for 27 comparisons (and separately for the 16 Phase~13 comparisons) with Holm's method. Bootstrap $p$-values with 5000 draws are bounded below by about $4\times10^{-4}$. KUKA has no session identifiers, so its 0.989 may be optimistic.
+
+\section{Reproducibility}
+The artefact contains:
+\begin{itemize}
+\item all pipeline code;
+\item 22 frozen models with SHA-256 checksums verified by the test suite;
+\item a dataset registry, model cards and dataset cards;
+\item calibrators and anomaly-score references stored separately from the frozen models;
+\item single commands that regenerate every Phase~11 and Phase~13 analysis, table and figure (\texttt{python -m phase11.run\_all}, \texttt{python -m phase13.run\_all});
+\item scripts that build the paper tables from the result files;
+\item an automated test suite that re-checks the locked headline results.
+\end{itemize}
+Raw data are not redistributed. They are downloaded from the public sources and verified against a checksum manifest.
+
+\section{Conclusion}
+Across seven public robot datasets, how the data were split and checked changed the conclusions more than which algorithm was used. Practical gains came from simple, well-evaluated steps rather than from more complex models: a few labelled trials on a new robot, a short commissioning sample on new settings or operations, class-conditional prediction sets, and event-level evaluation. Zero-label cross-robot generalisation and failure prognosis remain open problems that need shared multi-robot taxonomies and run-to-failure data.
+
+\input{references}
+\end{document}

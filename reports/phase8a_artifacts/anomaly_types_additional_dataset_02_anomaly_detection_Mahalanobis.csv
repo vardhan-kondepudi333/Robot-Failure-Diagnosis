@@ -1,0 +1,13 @@
+anomaly_type,roc_auc
+axis_friction,0.9789512065765049
+axis_weight,0.9674744507680069
+can_weight,0.8124105011933174
+collision_cable,0.9547533810660302
+collision_carton,0.9873074419613799
+collision_foam,0.9477923627684964
+entangled,1.0
+invalid_position,1.0
+lose_can,0.9482680771463587
+miss_can,1.0
+motor_commutation,0.9998391032688853
+wobbling_station,0.9587821711926724

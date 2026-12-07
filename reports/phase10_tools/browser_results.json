@@ -1,0 +1,200 @@
+[
+ {
+  "workflow": "0",
+  "test": "Dashboard opens",
+  "status": "PASS",
+  "evidence": "home loaded in 2.5 s, exceptions=0"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: System Overview",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=2410"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Dataset & Robot Selection",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=748"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Failure Classification",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=908"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Health Monitoring",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=911"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Anomaly Detection",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=1387"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Severity Assessment",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=1552"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Explainable AI",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=1391"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Model Performance",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=1392"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Cross-Robot Analysis",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=2668"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Dataset Explorer",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=1378"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Sensor Visualisation",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=1023"
+ },
+ {
+  "workflow": "0",
+  "test": "Page loads: Prediction History",
+  "status": "PASS",
+  "evidence": "exceptions=0, text chars=389"
+ },
+ {
+  "workflow": "A",
+  "test": "UCI LP1 demonstration sample LP1_000 classified",
+  "status": "PASS",
+  "evidence": "output: MONITORING STATUS | NORMAL | Classifier and validated anomaly detector agree that the window is normal. | PREDICTED CATEGORY | normal"
+ },
+ {
+  "workflow": "D",
+  "test": "Prediction report export CSV",
+  "status": "PASS",
+  "evidence": "prediction_uci_robot_execution_failures_LP1_99f21229b2.csv, 2458 bytes"
+ },
+ {
+  "workflow": "D",
+  "test": "Prediction report export TXT",
+  "status": "PASS",
+  "evidence": "prediction_uci_robot_execution_failures_LP1_99f21229b2.txt, 2516 bytes, mentions limitation/disclaimer: True"
+ },
+ {
+  "workflow": "D",
+  "test": "Prediction report export PDF",
+  "status": "PASS",
+  "evidence": "prediction_uci_robot_execution_failures_LP1_99f21229b2.pdf, 3924 bytes"
+ },
+ {
+  "workflow": "A",
+  "test": "UCI LP1 valid CSV upload (15 x 6) classified",
+  "status": "PASS",
+  "evidence": "exceptions=0, PREDICTED CATEGORY shown=True"
+ },
+ {
+  "workflow": "E",
+  "test": "Invalid input: Empty file",
+  "status": "PASS",
+  "evidence": "exceptions=0; message: UNSUPPORTED INPUT | The uploaded file is empty."
+ },
+ {
+  "workflow": "E",
+  "test": "Invalid input: Missing columns (Fx,Fy,Fz only)",
+  "status": "PASS",
+  "evidence": "exceptions=0; message: UNSUPPORTED INPUT | Expected channels Fx, Fy, Fz, Tx, Ty, Tz; found Fx, Fy, Fz."
+ },
+ {
+  "workflow": "E",
+  "test": "Invalid input: Wrong feature count (14 rows instead of 15)",
+  "status": "PASS",
+  "evidence": "exceptions=0; message: UNSUPPORTED INPUT | Expected 15 rows x 6 channels or 1 row of 90 values; received 14 x 6."
+ },
+ {
+  "workflow": "E",
+  "test": "Invalid input: Invalid number (\"abc\" in Fz)",
+  "status": "PASS",
+  "evidence": "exceptions=0; message: UNSUPPORTED INPUT | UCI window: column 'Fz' contains non-numeric text (for example 'abc')."
+ },
+ {
+  "workflow": "A",
+  "test": "KUKA contact classification demonstration sample",
+  "status": "PASS",
+  "evidence": "exceptions=0"
+ },
+ {
+  "workflow": "A",
+  "test": "Handover demonstration trial classified",
+  "status": "PASS",
+  "evidence": "exceptions=0"
+ },
+ {
+  "workflow": "B",
+  "test": "Anomaly detector run (default detector, demonstration sample)",
+  "status": "PASS",
+  "evidence": "exceptions=0, NORMAL/ABNORMAL shown=True"
+ },
+ {
+  "workflow": "B",
+  "test": "Health monitoring run",
+  "status": "PASS",
+  "evidence": "exceptions=0"
+ },
+ {
+  "workflow": "B",
+  "test": "Experimental severity index (UCI only) calculated and labelled experimental",
+  "status": "PASS",
+  "evidence": "exceptions=0, \"experimental\" wording=True"
+ },
+ {
+  "workflow": "C",
+  "test": "Explainable AI page, UCI global importance",
+  "status": "PASS",
+  "evidence": "exceptions=0"
+ },
+ {
+  "workflow": "C",
+  "test": "Handover: unavailable explanations labelled NOT EVALUATED",
+  "status": "PASS",
+  "evidence": "NOT EVALUATED count=2"
+ },
+ {
+  "workflow": "D",
+  "test": "Prediction history CSV export",
+  "status": "PASS",
+  "evidence": "7 history rows exported (rejected inputs included)"
+ },
+ {
+  "workflow": "E",
+  "test": "Unsupported dataset cannot be selected in the UI (only registered datasets offered)",
+  "status": "PASS",
+  "evidence": "7 dataset options offered (registry has 7)"
+ },
+ {
+  "workflow": "E",
+  "test": "Model selector offers only the one registered model per task (no fallback)",
+  "status": "PASS",
+  "evidence": "model selector shows the registered model only"
+ },
+ {
+  "workflow": "0",
+  "test": "Browser JavaScript errors during the run",
+  "status": "PASS",
+  "evidence": "0 page errors []"
+ }
+]

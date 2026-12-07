@@ -1,0 +1,27 @@
+mapping,label_a,label_b,records
+LP2 to LP3,back_col,lost,1
+LP2 to LP3,back_col,moved,4
+LP2 to LP3,back_col,slightly_moved,2
+LP2 to LP3,front_col,lost,2
+LP2 to LP3,front_col,moved,4
+LP2 to LP3,left_col,moved,4
+LP2 to LP3,left_col,slightly_moved,5
+LP2 to LP3,normal,ok,20
+LP2 to LP3,right_col,moved,3
+LP2 to LP3,right_col,slightly_moved,2
+LP4 to LP5,collision,bottom_collision,26
+LP4 to LP5,collision,collision_in_part,33
+LP4 to LP5,collision,collision_in_tool,13
+LP4 to LP5,normal,normal,24
+LP4 to LP5,obstruction,bottom_obstruction,21
+LP2 to LP5,back_col,(sequence absent),1
+LP2 to LP5,back_col,collision_in_part,3
+LP2 to LP5,back_col,collision_in_part | collision_in_tool,2
+LP2 to LP5,back_col,collision_in_tool,1
+LP2 to LP5,front_col,collision_in_part,5
+LP2 to LP5,front_col,collision_in_tool,1
+LP2 to LP5,left_col,collision_in_part,2
+LP2 to LP5,left_col,collision_in_tool,7
+LP2 to LP5,normal,normal,20
+LP2 to LP5,right_col,collision_in_part,2
+LP2 to LP5,right_col,collision_in_tool,3

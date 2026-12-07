@@ -1,0 +1,702 @@
+........................................................................ [ 12%]
+........................................................................ [ 24%]
+........................................................................ [ 37%]
+........................................................................ [ 49%]
+........................................................................ [ 62%]
+........................................................................ [ 74%]
+........................................................................ [ 87%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+=============================== warnings summary ===============================
+tests/test_leakage_and_splits.py::test_leakage_free_splitter
+  /sessions/rcw-018ptg7oe1xwp7alyckv7tma/venv/lib/python3.12/site-packages/sklearn/model_selection/_split.py:1036: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=5.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+___________________ test_app_starts_and_builds_twelve_pages ____________________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:06.500 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_____________ test_every_page_renders_without_exception[overview] ______________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:07.549 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_every_page_renders_without_exception[dataset_selection] _________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:07.687 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+________ test_every_page_renders_without_exception[failure_prediction] _________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:07.883 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_every_page_renders_without_exception[health_monitoring] _________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:07.982 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_every_page_renders_without_exception[anomaly_detection] _________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:08.092 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+________ test_every_page_renders_without_exception[severity_assessment] ________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:08.906 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________ test_every_page_renders_without_exception[explainability] ___________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:09.014 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_every_page_renders_without_exception[model_performance] _________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:09.233 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______ test_every_page_renders_without_exception[cross_robot_analysis] ________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:09.626 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_every_page_renders_without_exception[dataset_explorer] __________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:09.808 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______ test_every_page_renders_without_exception[sensor_visualisation] ________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:10.177 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+________ test_every_page_renders_without_exception[prediction_history] _________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:10.316 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_____ test_ui_failure_classification_run[uci_robot_execution_failures-LP1] _____
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:20.577 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-21 18:16:20.577 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_ui_failure_classification_run[handover_failure_detection-outcome_classification] _
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:20.854 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-21 18:16:20.855 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_ test_ui_failure_classification_run[additional_dataset_02-failure_diagnosis_unseen_settings] _
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:21.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-21 18:16:21.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______________ test_ui_health_monitoring_scores_companion_tasks _______________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:24.538 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-21 18:16:24.538 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+___________________ test_ui_anomaly_and_severity_and_history ___________________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:24.900 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-21 18:16:25.280 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-21 18:16:25.559 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-21 18:16:25.559 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+________________ test_ui_rejected_upload_is_shown_not_predicted ________________
+----------------------------- Captured stderr call -----------------------------
+2026-11-21 18:16:25.694 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:522 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+=========================== short test summary info ============================
+PASSED tests/test_anomaly_severity.py::test_anomaly_detectors
+PASSED tests/test_anomaly_severity.py::test_physical_severity_index
+PASSED tests/test_data_loader.py::test_uci_loader_lp1
+PASSED tests/test_data_loader.py::test_uci_loader_all
+PASSED tests/test_data_loader.py::test_handover_loader_metadata
+PASSED tests/test_data_loader.py::test_handover_loader_labels
+PASSED tests/test_feature_engineering.py::test_feature_extraction_dimensions
+PASSED tests/test_feature_engineering.py::test_feature_dictionary
+PASSED tests/test_leakage_and_splits.py::test_leakage_free_splitter
+PASSED tests/test_me_ad.py::test_pipeline_source_never_loads_pickles_or_runs_archive_scripts
+PASSED tests/test_me_ad.py::test_only_raw_csv_members_are_listed
+PASSED tests/test_me_ad.py::test_csv_parser_accepts_the_real_column_count
+PASSED tests/test_me_ad.py::test_csv_parser_rejects_the_wrong_column_count
+PASSED tests/test_me_ad.py::test_real_archive_has_all_documented_operations
+PASSED tests/test_me_ad.py::test_cleaning_trims_recording_edges
+PASSED tests/test_me_ad.py::test_cleaning_removes_a_window_around_read_errors
+PASSED tests/test_me_ad.py::test_cleaning_counts_missing_rows
+PASSED tests/test_me_ad.py::test_cleaning_rejects_a_recording_with_no_usable_samples
+PASSED tests/test_me_ad.py::test_motor_direction_matches_the_source_convention
+PASSED tests/test_me_ad.py::test_feature_names_cover_every_joint_equally
+PASSED tests/test_me_ad.py::test_features_match_hand_calculation
+PASSED tests/test_me_ad.py::test_tasks_match_the_dataset_readme
+PASSED tests/test_me_ad.py::test_cycle_ranges_do_not_overlap_and_stay_within_healthy_cycles
+PASSED tests/test_me_ad.py::test_saved_task_partitions_are_separate_and_correctly_sized[official_task_1]
+PASSED tests/test_me_ad.py::test_saved_task_partitions_are_separate_and_correctly_sized[official_task_2]
+PASSED tests/test_me_ad.py::test_saved_task_partitions_are_separate_and_correctly_sized[official_task_3]
+PASSED tests/test_me_ad.py::test_saved_task_partitions_are_separate_and_correctly_sized[official_task_4]
+PASSED tests/test_me_ad.py::test_saved_task_partitions_are_separate_and_correctly_sized[official_task_5]
+PASSED tests/test_me_ad.py::test_saved_task_partitions_are_separate_and_correctly_sized[official_task_6]
+PASSED tests/test_me_ad.py::test_saved_task_partitions_are_separate_and_correctly_sized[official_task_7]
+PASSED tests/test_me_ad.py::test_unlabelled_intermediate_cycles_are_never_used_for_evaluation
+PASSED tests/test_me_ad.py::test_labels_follow_the_readme_rule
+PASSED tests/test_me_ad.py::test_degradation_trend_uses_only_unlabelled_cycles
+PASSED tests/test_me_ad.py::test_all_detectors_are_reported_for_all_tasks
+PASSED tests/test_me_ad.py::test_control_results_cover_every_task_and_joint
+PASSED tests/test_me_ad.py::test_registry_serves_only_in_distribution_tasks
+PASSED tests/test_me_ad.py::test_registry_refuses_unreliable_unseen_operation_tasks[2]
+PASSED tests/test_me_ad.py::test_registry_refuses_unreliable_unseen_operation_tasks[4]
+PASSED tests/test_me_ad.py::test_registry_refuses_unreliable_unseen_operation_tasks[5]
+PASSED tests/test_me_ad.py::test_registry_refuses_unreliable_unseen_operation_tasks[6]
+PASSED tests/test_me_ad.py::test_registry_declares_unsupported_experiments
+PASSED tests/test_model_pipeline.py::test_model_instantiation
+PASSED tests/test_model_pipeline.py::test_model_persistence
+PASSED tests/test_model_pipeline.py::test_metrics_calculation
+PASSED tests/test_phase5_anomaly_severity.py::test_binary_metrics_hand_calculation
+PASSED tests/test_phase5_anomaly_severity.py::test_threshold_is_reproducible[Isolation_Forest]
+PASSED tests/test_phase5_anomaly_severity.py::test_threshold_is_reproducible[One_Class_SVM]
+PASSED tests/test_phase5_anomaly_severity.py::test_threshold_requires_two_normal_groups
+PASSED tests/test_phase5_anomaly_severity.py::test_threshold_signature_has_no_label_input
+PASSED tests/test_phase5_anomaly_severity.py::test_detectors_are_trained_on_normal_records_only
+PASSED tests/test_phase5_anomaly_severity.py::test_saved_anomaly_rates_are_internally_consistent
+PASSED tests/test_phase5_anomaly_severity.py::test_one_deployment_config_per_task_was_prespecified
+PASSED tests/test_phase5_anomaly_severity.py::test_legacy_results_were_actually_reproduced
+PASSED tests/test_phase5_anomaly_severity.py::test_severity_formula_hand_calculation
+PASSED tests/test_phase5_anomaly_severity.py::test_new_index_matches_original_formula_on_real_records
+PASSED tests/test_phase5_anomaly_severity.py::test_severity_components_sum_to_index
+PASSED tests/test_phase5_anomaly_severity.py::test_zero_window_scores_zero
+PASSED tests/test_phase5_anomaly_severity.py::test_severity_rejects_invalid_input[bad0]
+PASSED tests/test_phase5_anomaly_severity.py::test_severity_rejects_invalid_input[bad1]
+PASSED tests/test_phase5_anomaly_severity.py::test_reference_percentile_and_description
+PASSED tests/test_phase5_anomaly_severity.py::test_saved_lp3_class_means_match_raw_recalculation
+PASSED tests/test_phase5_anomaly_severity.py::test_lost_mean_below_moved_mean_is_reported_not_hidden
+PASSED tests/test_phase5_anomaly_severity.py::test_jonckheere_statistic_hand_calculation
+PASSED tests/test_phase5_anomaly_severity.py::test_cliffs_delta_hand_calculation
+PASSED tests/test_phase5_engine.py::test_dataset_loading_matches_raw_files[LP1]
+PASSED tests/test_phase5_engine.py::test_dataset_loading_matches_raw_files[LP2]
+PASSED tests/test_phase5_engine.py::test_dataset_loading_matches_raw_files[LP3]
+PASSED tests/test_phase5_engine.py::test_dataset_loading_matches_raw_files[LP4]
+PASSED tests/test_phase5_engine.py::test_dataset_loading_matches_raw_files[LP5]
+PASSED tests/test_phase5_engine.py::test_raw_uci_files_are_unchanged
+PASSED tests/test_phase5_engine.py::test_model_bundle_loads_and_predicts_known_classes[LP1]
+PASSED tests/test_phase5_engine.py::test_model_bundle_loads_and_predicts_known_classes[LP2]
+PASSED tests/test_phase5_engine.py::test_model_bundle_loads_and_predicts_known_classes[LP3]
+PASSED tests/test_phase5_engine.py::test_model_bundle_loads_and_predicts_known_classes[LP4]
+PASSED tests/test_phase5_engine.py::test_model_bundle_loads_and_predicts_known_classes[LP5]
+PASSED tests/test_phase5_engine.py::test_report_contains_every_required_output[LP1]
+PASSED tests/test_phase5_engine.py::test_report_contains_every_required_output[LP2]
+PASSED tests/test_phase5_engine.py::test_report_contains_every_required_output[LP3]
+PASSED tests/test_phase5_engine.py::test_report_contains_every_required_output[LP4]
+PASSED tests/test_phase5_engine.py::test_report_contains_every_required_output[LP5]
+PASSED tests/test_phase5_engine.py::test_status_follows_classifier_and_detector_agreement
+PASSED tests/test_phase5_engine.py::test_flat_and_matrix_inputs_give_identical_results
+PASSED tests/test_phase5_engine.py::test_engine_is_reproducible_across_instances
+PASSED tests/test_phase5_engine.py::test_lowercase_task_is_accepted
+PASSED tests/test_phase5_engine.py::test_invalid_dimensions_are_rejected_without_prediction[values0]
+PASSED tests/test_phase5_engine.py::test_invalid_dimensions_are_rejected_without_prediction[values1]
+PASSED tests/test_phase5_engine.py::test_invalid_dimensions_are_rejected_without_prediction[values2]
+PASSED tests/test_phase5_engine.py::test_invalid_dimensions_are_rejected_without_prediction[values3]
+PASSED tests/test_phase5_engine.py::test_invalid_dimensions_are_rejected_without_prediction[values4]
+PASSED tests/test_phase5_engine.py::test_missing_or_invalid_values_are_rejected[None]
+PASSED tests/test_phase5_engine.py::test_missing_or_invalid_values_are_rejected[nan]
+PASSED tests/test_phase5_engine.py::test_missing_or_invalid_values_are_rejected[inf]
+PASSED tests/test_phase5_engine.py::test_missing_or_invalid_values_are_rejected[abc]
+PASSED tests/test_phase5_engine.py::test_missing_or_invalid_values_are_rejected[True]
+PASSED tests/test_phase5_engine.py::test_missing_sensor_payload_is_rejected
+PASSED tests/test_phase5_engine.py::test_unknown_task_is_rejected[LP9]
+PASSED tests/test_phase5_engine.py::test_unknown_task_is_rejected[]
+PASSED tests/test_phase5_engine.py::test_unknown_task_is_rejected[None]
+PASSED tests/test_phase5_engine.py::test_unknown_task_is_rejected[3]
+PASSED tests/test_phase5_engine.py::test_unsupported_failure_category_is_rejected
+PASSED tests/test_phase5_engine.py::test_invalid_metadata_is_rejected
+PASSED tests/test_phase5_engine.py::test_out_of_range_input_is_scored_with_a_warning
+PASSED tests/test_phase5_engine.py::test_parse_rejects_wrong_shape_with_clear_message
+PASSED tests/test_phase5_engine.py::test_text_report_avoids_unsupported_claims
+PASSED tests/test_phase5_engine.py::test_rejected_report_renders_the_error
+PASSED tests/test_phase5_engine.py::test_training_code_never_references_handover_archives[models/final_model_selection.py]
+PASSED tests/test_phase5_engine.py::test_training_code_never_references_handover_archives[evaluation/nested_cross_validation.py]
+PASSED tests/test_phase5_engine.py::test_training_code_never_references_handover_archives[anomaly_detection/validated_anomaly.py]
+PASSED tests/test_phase5_engine.py::test_handover_inventory_records_the_missing_training_archive
+PASSED tests/test_phase5_features.py::test_resultant_force_formula
+PASSED tests/test_phase5_features.py::test_resultant_torque_formula
+PASSED tests/test_phase5_features.py::test_sum_of_squares_formula
+PASSED tests/test_phase5_features.py::test_temporal_slope_recovers_a_known_line
+PASSED tests/test_phase5_features.py::test_resultant_slope_recovers_a_known_line
+PASSED tests/test_phase5_features.py::test_cross_channel_coupling_formula
+PASSED tests/test_phase5_features.py::test_step_change_formula
+PASSED tests/test_phase5_features.py::test_statistical_moments_match_scipy
+PASSED tests/test_phase5_features.py::test_constant_signal_has_defined_moments
+PASSED tests/test_phase5_features.py::test_all_zero_window_has_finite_features
+PASSED tests/test_phase5_features.py::test_sign_change_counting[signal0-3]
+PASSED tests/test_phase5_features.py::test_sign_change_counting[signal1-1]
+PASSED tests/test_phase5_features.py::test_sign_change_counting[signal2-0]
+PASSED tests/test_phase5_features.py::test_sign_change_counting[signal3-0]
+PASSED tests/test_phase5_features.py::test_sign_change_counting[signal4-0]
+PASSED tests/test_phase5_features.py::test_legacy_zero_crossing_bug_is_fixed
+PASSED tests/test_phase5_features.py::test_force_and_torque_fractions_are_bounded
+PASSED tests/test_phase5_features.py::test_feature_dimensions_and_names_align[raw_90-90]
+PASSED tests/test_phase5_features.py::test_feature_dimensions_and_names_align[statistical_90-90]
+PASSED tests/test_phase5_features.py::test_feature_dimensions_and_names_align[physics_13-13]
+PASSED tests/test_phase5_features.py::test_feature_dimensions_and_names_align[combined_122-122]
+PASSED tests/test_phase5_features.py::test_raw_feature_order_is_time_then_channel
+PASSED tests/test_phase5_features.py::test_feature_order_is_stable
+PASSED tests/test_phase5_features.py::test_no_feature_name_implies_calibrated_physics
+PASSED tests/test_phase5_features.py::test_invalid_dimensions_are_rejected[shape0]
+PASSED tests/test_phase5_features.py::test_invalid_dimensions_are_rejected[shape1]
+PASSED tests/test_phase5_features.py::test_invalid_dimensions_are_rejected[shape2]
+PASSED tests/test_phase5_features.py::test_non_finite_values_are_rejected[nan]
+PASSED tests/test_phase5_features.py::test_non_finite_values_are_rejected[inf]
+PASSED tests/test_phase5_features.py::test_unknown_representation_is_rejected
+PASSED tests/test_phase5_features.py::test_saved_audit_verified_all_122_features
+PASSED tests/test_phase5_features.py::test_feature_extraction_is_deterministic
+PASSED tests/test_phase5_leakage.py::test_longest_common_run_finds_time_shift
+PASSED tests/test_phase5_leakage.py::test_time_shifted_windows_share_a_group
+PASSED tests/test_phase5_leakage.py::test_row_reordered_copy_shares_a_group
+PASSED tests/test_phase5_leakage.py::test_exact_duplicates_share_a_group
+PASSED tests/test_phase5_leakage.py::test_grouping_links_transitively
+PASSED tests/test_phase5_leakage.py::test_exact_duplicates_never_split_across_groups[LP1]
+PASSED tests/test_phase5_leakage.py::test_exact_duplicates_never_split_across_groups[LP2]
+PASSED tests/test_phase5_leakage.py::test_exact_duplicates_never_split_across_groups[LP3]
+PASSED tests/test_phase5_leakage.py::test_exact_duplicates_never_split_across_groups[LP4]
+PASSED tests/test_phase5_leakage.py::test_exact_duplicates_never_split_across_groups[LP5]
+PASSED tests/test_phase5_leakage.py::test_no_exact_conflicting_labels_remain[LP1]
+PASSED tests/test_phase5_leakage.py::test_no_exact_conflicting_labels_remain[LP2]
+PASSED tests/test_phase5_leakage.py::test_no_exact_conflicting_labels_remain[LP3]
+PASSED tests/test_phase5_leakage.py::test_no_exact_conflicting_labels_remain[LP4]
+PASSED tests/test_phase5_leakage.py::test_no_exact_conflicting_labels_remain[LP5]
+PASSED tests/test_phase5_leakage.py::test_quarantined_lp5_conflict_was_not_reintroduced
+PASSED tests/test_phase5_leakage.py::test_lp2_and_lp3_contain_identical_sensor_records_in_order
+PASSED tests/test_phase5_leakage.py::test_lp4_sequences_are_all_inside_lp5
+PASSED tests/test_phase5_leakage.py::test_shared_sequences_keep_one_group_across_tasks
+PASSED tests/test_phase5_leakage.py::test_every_outer_and_inner_fold_is_leak_free[LP1]
+PASSED tests/test_phase5_leakage.py::test_every_outer_and_inner_fold_is_leak_free[LP2]
+PASSED tests/test_phase5_leakage.py::test_every_outer_and_inner_fold_is_leak_free[LP3]
+PASSED tests/test_phase5_leakage.py::test_every_outer_and_inner_fold_is_leak_free[LP4]
+PASSED tests/test_phase5_leakage.py::test_every_outer_and_inner_fold_is_leak_free[LP5]
+PASSED tests/test_phase5_leakage.py::test_hash_only_grouping_would_leak_overlapping_windows
+PASSED tests/test_phase5_leakage.py::test_saved_fold_audit_is_clean_for_corrected_grouping
+PASSED tests/test_phase5_leakage.py::test_grouped_splits_cover_every_record_once
+PASSED tests/test_phase5_nested.py::test_grid_covers_all_required_algorithms_and_representations
+PASSED tests/test_phase5_nested.py::test_dummy_is_not_a_selectable_candidate
+PASSED tests/test_phase5_nested.py::test_best_candidate_prefers_macro_f1_then_balanced_accuracy
+PASSED tests/test_phase5_nested.py::test_best_candidate_breaks_exact_ties_by_listed_order
+PASSED tests/test_phase5_nested.py::test_outer_test_labels_cannot_change_model_selection
+PASSED tests/test_phase5_nested.py::test_preprocessing_is_learned_from_training_records_only[all]
+PASSED tests/test_phase5_nested.py::test_preprocessing_is_learned_from_training_records_only[30]
+PASSED tests/test_phase5_nested.py::test_absent_classes_do_not_lower_fold_macro_f1
+PASSED tests/test_phase5_nested.py::test_macro_auc_matches_a_hand_calculation
+PASSED tests/test_phase5_nested.py::test_inner_scoring_is_reproducible
+PASSED tests/test_phase5_nested.py::test_nested_results_contain_every_outer_fold
+PASSED tests/test_phase5_nested.py::test_nested_results_report_selection_separately_from_evaluation
+PASSED tests/test_phase5_nested.py::test_nested_results_are_valid_probabilities
+PASSED tests/test_phase5_nested.py::test_nested_summary_matches_fold_results
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[independent_validation_audit.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[nested_cv_results.csv]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[validated_anomaly_results.csv]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[severity_reanalysis.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[feature_formula_audit.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[final_model_recommendations.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[phase5_project_audit.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[independent_validation_results.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[leakage_audit.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[final_model_comparison.csv]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[final_model_selection.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[handover_dataset_readiness.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[final_system_architecture.md]
+PASSED tests/test_phase5_reports.py::test_required_report_exists_and_is_not_empty[phase5_completion_summary.md]
+PASSED tests/test_phase5_reports.py::test_original_reports_are_preserved_unchanged[baseline_model_results.md]
+PASSED tests/test_phase5_reports.py::test_original_reports_are_preserved_unchanged[anomaly_detection_results.md]
+PASSED tests/test_phase5_reports.py::test_original_reports_are_preserved_unchanged[severity_estimation_feasibility.md]
+PASSED tests/test_phase5_reports.py::test_original_reports_are_preserved_unchanged[model_comparison.csv]
+PASSED tests/test_phase5_reports.py::test_original_reports_are_preserved_unchanged[cross_validation_results.csv]
+PASSED tests/test_phase5_reports.py::test_original_reports_are_preserved_unchanged[handover_preprocessing_readiness.md]
+PASSED tests/test_phase5_reports.py::test_reported_macro_f1_matches_result_file[independent_validation_results.md]
+PASSED tests/test_phase5_reports.py::test_reported_macro_f1_matches_result_file[phase5_completion_summary.md]
+PASSED tests/test_phase5_reports.py::test_reported_macro_f1_matches_result_file[final_model_recommendations.md]
+PASSED tests/test_phase5_reports.py::test_every_task_has_an_unbiased_comparison_row
+PASSED tests/test_phase5_reports.py::test_severity_report_withdraws_the_monotonic_claim
+PASSED tests/test_phase5_reports.py::test_handover_report_states_training_is_blocked
+PASSED tests/test_phase5_reports.py::test_summary_does_not_claim_prognosis_capabilities
+PASSED tests/test_phase5_reports.py::test_overnight_summary_keeps_original_text_below_notice
+PASSED tests/test_phase6_handover.py::test_valid_label_is_parsed
+PASSED tests/test_phase6_handover.py::test_outcome_names_depend_on_handover_task
+PASSED tests/test_phase6_handover.py::test_invalid_label_values_are_rejected[change0]
+PASSED tests/test_phase6_handover.py::test_invalid_label_values_are_rejected[change1]
+PASSED tests/test_phase6_handover.py::test_invalid_label_values_are_rejected[change2]
+PASSED tests/test_phase6_handover.py::test_invalid_label_values_are_rejected[change3]
+PASSED tests/test_phase6_handover.py::test_invalid_label_values_are_rejected[change4]
+PASSED tests/test_phase6_handover.py::test_invalid_label_values_are_rejected[change5]
+PASSED tests/test_phase6_handover.py::test_missing_label_field_is_rejected
+PASSED tests/test_phase6_handover.py::test_invalid_global_keys_are_rejected[train-trial0001]
+PASSED tests/test_phase6_handover.py::test_invalid_global_keys_are_rejected[val-run1]
+PASSED tests/test_phase6_handover.py::test_duplicate_label_files_are_detected
+PASSED tests/test_phase6_handover.py::test_real_label_counts_match_the_dataset
+PASSED tests/test_phase6_handover.py::test_real_labels_match_datasheet_table
+PASSED tests/test_phase6_handover.py::test_npy_header_is_read_without_loading_data
+PASSED tests/test_phase6_handover.py::test_corrupted_npy_is_rejected[<lambda>]
+PASSED tests/test_phase6_handover.py::test_corrupted_npy_is_rejected[parse_npy_bytes]
+PASSED tests/test_phase6_handover.py::test_pickled_npy_is_refused
+PASSED tests/test_phase6_handover.py::test_backward_timestamps_are_errors
+PASSED tests/test_phase6_handover.py::test_repeated_timestamps_are_warnings
+PASSED tests/test_phase6_handover.py::test_dimension_mismatch_is_reported
+PASSED tests/test_phase6_handover.py::test_missing_measurements_are_reported
+PASSED tests/test_phase6_handover.py::test_flatlined_wrench_is_an_error
+PASSED tests/test_phase6_handover.py::test_single_constant_channel_is_only_a_warning
+PASSED tests/test_phase6_handover.py::test_saved_flatlined_recordings_are_not_counted_as_valid
+PASSED tests/test_phase6_handover.py::test_invalid_activity_class_is_reported
+PASSED tests/test_phase6_handover.py::test_valid_archive_scans_clean
+PASSED tests/test_phase6_handover.py::test_missing_stream_is_detected
+PASSED tests/test_phase6_handover.py::test_training_only_stream_is_required_for_training
+PASSED tests/test_phase6_handover.py::test_truncated_archive_is_reported_as_corrupt
+PASSED tests/test_phase6_handover.py::test_missing_archive_is_reported
+PASSED tests/test_phase6_handover.py::test_missing_training_archive_assessment
+PASSED tests/test_phase6_handover.py::test_partial_training_archive_is_incomplete
+PASSED tests/test_phase6_handover.py::test_complete_training_archive_is_accepted
+PASSED tests/test_phase6_handover.py::test_training_is_blocked_when_the_archive_is_missing
+PASSED tests/test_phase6_handover.py::test_trial_matching_finds_missing_recordings_and_labels
+PASSED tests/test_phase6_handover.py::test_duplicate_recordings_are_detected_across_partitions
+PASSED tests/test_phase6_handover.py::test_reused_trial_numbers_get_distinct_keys
+PASSED tests/test_phase6_handover.py::test_key_under_wrong_partition_is_rejected
+PASSED tests/test_phase6_handover.py::test_dataset_has_no_method_that_merges_partitions
+PASSED tests/test_phase6_handover.py::test_held_out_access_requires_a_permitted_purpose[val]
+PASSED tests/test_phase6_handover.py::test_held_out_access_requires_a_permitted_purpose[test]
+PASSED tests/test_phase6_handover.py::test_saved_integrity_keys_are_globally_unique
+PASSED tests/test_phase6_handover.py::test_saved_integrity_counts_agree_with_trial_rows
+PASSED tests/test_phase6_handover.py::test_feature_dimension_and_names
+PASSED tests/test_phase6_handover.py::test_sine_statistics_match_theory
+PASSED tests/test_phase6_handover.py::test_ramp_slope_uses_seconds
+PASSED tests/test_phase6_handover.py::test_mean_crossing_ignores_a_constant_offset
+PASSED tests/test_phase6_handover.py::test_force_and_torque_magnitudes
+PASSED tests/test_phase6_handover.py::test_time_windows_separate_early_and_late_signal
+PASSED tests/test_phase6_handover.py::test_irregular_sampling_gives_time_correct_features
+PASSED tests/test_phase6_handover.py::test_repeated_timestamps_are_handled
+PASSED tests/test_phase6_handover.py::test_invalid_recordings_are_rejected[wrench0-timestamps0]
+PASSED tests/test_phase6_handover.py::test_invalid_recordings_are_rejected[wrench1-timestamps1]
+PASSED tests/test_phase6_handover.py::test_invalid_recordings_are_rejected[wrench2-timestamps2]
+PASSED tests/test_phase6_handover.py::test_invalid_recordings_are_rejected[wrench3-timestamps3]
+PASSED tests/test_phase6_handover.py::test_invalid_recordings_are_rejected[wrench4-timestamps4]
+PASSED tests/test_phase6_handover.py::test_invalid_recordings_are_rejected[bad-input]
+PASSED tests/test_phase6_handover.py::test_feature_names_do_not_claim_physical_units_or_energy
+PASSED tests/test_phase6_handover.py::test_sample_trial_features_were_independently_verified
+PASSED tests/test_phase6_handover.py::test_uci_prediction_matches_existing_engine
+PASSED tests/test_phase6_handover.py::test_uci_accepts_the_correct_model_identifier
+PASSED tests/test_phase6_handover.py::test_uci_rejects_an_unknown_model_identifier
+PASSED tests/test_phase6_handover.py::test_uci_rejects_invalid_input_and_unknown_task
+PASSED tests/test_phase6_handover.py::test_uci_rejects_an_unsupported_platform
+PASSED tests/test_phase6_handover.py::test_unsupported_dataset_is_rejected[OTHER]
+PASSED tests/test_phase6_handover.py::test_unsupported_dataset_is_rejected[None]
+PASSED tests/test_phase6_handover.py::test_unsupported_dataset_is_rejected[3]
+PASSED tests/test_phase6_handover.py::test_handover_valid_input_returns_blocked_without_a_frozen_model
+PASSED tests/test_phase6_handover.py::test_handover_rejects_unsupported_platform[UR5]
+PASSED tests/test_phase6_handover.py::test_handover_rejects_unsupported_platform[None]
+PASSED tests/test_phase6_handover.py::test_handover_rejects_flatlined_recording
+PASSED tests/test_phase6_handover.py::test_handover_rejects_unknown_task
+PASSED tests/test_phase6_handover.py::test_handover_rejects_invalid_observation[None]
+PASSED tests/test_phase6_handover.py::test_handover_rejects_invalid_observation[observation1]
+PASSED tests/test_phase6_handover.py::test_handover_rejects_invalid_observation[observation2]
+PASSED tests/test_phase6_handover.py::test_required_streams_cover_the_wrench_files
+PASSED tests/test_phase6_handover.py::test_phase5_reports_were_not_modified
+PASSED tests/test_phase7_handover.py::test_flat_recording_rule
+PASSED tests/test_phase7_handover.py::test_one_constant_channel_is_not_a_flat_recording
+PASSED tests/test_phase7_handover.py::test_gate_accepts_flat_recordings_as_explicit_exclusions
+PASSED tests/test_phase7_handover.py::test_gate_stays_blocked_for_other_invalid_trials
+PASSED tests/test_phase7_handover.py::test_gate_stays_blocked_when_a_trial_is_missing
+PASSED tests/test_phase7_handover.py::test_clean_archive_keeps_complete_status
+PASSED tests/test_phase7_handover.py::test_require_training_data_rejects_incomplete_archive
+PASSED tests/test_phase7_handover.py::test_real_training_gate_records_the_ten_exclusions
+PASSED tests/test_phase7_handover.py::test_full_training_archive_is_preferred
+PASSED tests/test_phase7_handover.py::test_flat_error_text_is_shared
+PASSED tests/test_phase7_handover.py::test_wrong_feature_purpose_is_refused[training-model_selection]
+PASSED tests/test_phase7_handover.py::test_wrong_feature_purpose_is_refused[val-model_training]
+PASSED tests/test_phase7_handover.py::test_wrong_feature_purpose_is_refused[val-None]
+PASSED tests/test_phase7_handover.py::test_wrong_feature_purpose_is_refused[test-model_selection]
+PASSED tests/test_phase7_handover.py::test_wrong_feature_purpose_is_refused[other-model_training]
+PASSED tests/test_phase7_handover.py::test_test_features_are_locked_until_models_are_frozen
+PASSED tests/test_phase7_handover.py::test_wrench_streaming_returns_each_trial
+PASSED tests/test_phase7_handover.py::test_extraction_excludes_flat_recordings_without_using_outcome
+PASSED tests/test_phase7_handover.py::test_extraction_fails_when_a_labelled_trial_has_no_sensors
+PASSED tests/test_phase7_handover.py::test_model_features_exclude_duration_proxies_and_leaky_streams
+PASSED tests/test_phase7_handover.py::test_candidate_grid_size_is_fixed
+PASSED tests/test_phase7_handover.py::test_preprocessor_statistics_come_only_from_fitted_rows
+PASSED tests/test_phase7_handover.py::test_per_robot_scaling_centres_each_robot
+PASSED tests/test_phase7_handover.py::test_per_robot_scaling_rejects_an_unseen_robot
+PASSED tests/test_phase7_handover.py::test_models_refuse_to_fit_on_held_out_rows[val]
+PASSED tests/test_phase7_handover.py::test_models_refuse_to_fit_on_held_out_rows[test]
+PASSED tests/test_phase7_handover.py::test_model_learns_a_separable_problem
+PASSED tests/test_phase7_handover.py::test_shuffled_labels_do_not_generalise
+PASSED tests/test_phase7_handover.py::test_selection_never_uses_rows_outside_training_and_validation
+PASSED tests/test_phase7_handover.py::test_signal_explanation_reports_ranked_signals
+PASSED tests/test_phase7_handover.py::test_explanation_requires_one_recording
+PASSED tests/test_phase7_handover.py::test_baselines_predict_valid_classes[majority]
+PASSED tests/test_phase7_handover.py::test_baselines_predict_valid_classes[metadata]
+PASSED tests/test_phase7_handover.py::test_baselines_predict_valid_classes[duration]
+PASSED tests/test_phase7_handover.py::test_unknown_baseline_is_refused
+PASSED tests/test_phase7_handover.py::test_metrics_for_a_perfect_prediction
+PASSED tests/test_phase7_handover.py::test_macro_f1_matches_a_hand_calculation
+PASSED tests/test_phase7_handover.py::test_failure_detection_treats_all_failures_as_one_class
+PASSED tests/test_phase7_handover.py::test_bootstrap_is_reproducible_and_bounded
+PASSED tests/test_phase7_handover.py::test_paired_difference_is_zero_for_identical_models
+PASSED tests/test_phase7_handover.py::test_result_tables_have_every_class
+PASSED tests/test_phase7_handover.py::test_frozen_bundle_matches_its_manifest
+PASSED tests/test_phase7_handover.py::test_saved_partitions_are_disjoint_and_have_expected_sizes
+PASSED tests/test_phase7_handover.py::test_excluded_recordings_are_never_scored
+PASSED tests/test_phase7_handover.py::test_saved_predictions_can_be_reproduced_from_the_frozen_bundle
+PASSED tests/test_phase7_handover.py::test_saved_metrics_agree_with_saved_predictions
+PASSED tests/test_phase7_handover.py::test_cross_robot_experiments_score_only_the_other_robot
+PASSED tests/test_phase7_handover.py::test_source_models_were_fitted_on_one_robot_without_a_robot_indicator
+PASSED tests/test_phase7_handover.py::test_coverage_counts_all_labelled_test_trials
+PASSED tests/test_phase7_handover.py::test_models_cannot_be_selected_again_after_test_evaluation
+PASSED tests/test_phase7_handover.py::test_main_model_is_scored_on_every_usable_test_trial
+PASSED tests/test_phase7_handover.py::test_handover_prediction_completes_with_the_frozen_model
+PASSED tests/test_phase7_handover.py::test_handover_outcome_names_follow_the_task
+PASSED tests/test_phase7_handover.py::test_handover_does_not_claim_anomaly_or_severity_scores
+PASSED tests/test_phase7_handover.py::test_handover_rejects_an_unknown_model_identifier
+PASSED tests/test_phase7_handover.py::test_tampered_model_bundle_is_not_used
+PASSED tests/test_phase7_handover.py::test_uci_predictions_still_work_after_phase7
+PASSED tests/test_phase8a_datasets.py::test_registry_lists_every_dataset
+PASSED tests/test_phase8a_datasets.py::test_raw_dataset_folder_has_required_documents[additional_dataset_01]
+PASSED tests/test_phase8a_datasets.py::test_raw_dataset_folder_has_required_documents[additional_dataset_02]
+PASSED tests/test_phase8a_datasets.py::test_raw_dataset_folder_has_required_documents[additional_dataset_03]
+PASSED tests/test_phase8a_datasets.py::test_raw_dataset_folder_has_required_documents[additional_dataset_04]
+PASSED tests/test_phase8a_datasets.py::test_raw_dataset_folder_has_required_documents[additional_dataset_05]
+PASSED tests/test_phase8a_datasets.py::test_download_status_records_every_verified_file
+PASSED tests/test_phase8a_datasets.py::test_small_raw_file_matches_recorded_hash
+PASSED tests/test_phase8a_datasets.py::test_catalog_has_enough_candidates_with_decisions
+PASSED tests/test_phase8a_datasets.py::test_profiles_declare_every_capability[additional_dataset_01]
+PASSED tests/test_phase8a_datasets.py::test_profiles_declare_every_capability[additional_dataset_02]
+PASSED tests/test_phase8a_datasets.py::test_profiles_declare_every_capability[additional_dataset_03]
+PASSED tests/test_phase8a_datasets.py::test_profiles_declare_every_capability[additional_dataset_04]
+PASSED tests/test_phase8a_datasets.py::test_profiles_declare_every_capability[additional_dataset_05]
+PASSED tests/test_phase8a_datasets.py::test_ur3_real_file_loads_with_expected_shape
+PASSED tests/test_phase8a_datasets.py::test_ur3_rejects_a_wrong_schema
+PASSED tests/test_phase8a_datasets.py::test_voraus_real_schema_has_130_signals
+PASSED tests/test_phase8a_datasets.py::test_voraus_rejects_a_wrong_schema
+PASSED tests/test_phase8a_datasets.py::test_kuka_parser_reads_comma_separated_values
+PASSED tests/test_phase8a_datasets.py::test_kuka_rejects_a_wrong_window_length
+PASSED tests/test_phase8a_datasets.py::test_aursad_real_file_has_the_documented_columns
+PASSED tests/test_phase8a_datasets.py::test_voraus_category_map_has_twelve_anomalies_and_normal
+PASSED tests/test_phase8a_datasets.py::test_aursad_labels_exclude_unsupported_classes
+PASSED tests/test_phase8a_datasets.py::test_kuka_expected_class_counts_match_the_source
+PASSED tests/test_phase8a_datasets.py::test_saved_label_counts_match_the_sources
+PASSED tests/test_phase8a_datasets.py::test_ur3_cleaning_removes_rows_with_missing_values
+PASSED tests/test_phase8a_datasets.py::test_kuka_rejects_non_finite_windows
+PASSED tests/test_phase8a_datasets.py::test_processed_features_have_no_missing_values[additional_dataset_02]
+PASSED tests/test_phase8a_datasets.py::test_processed_features_have_no_missing_values[additional_dataset_03]
+PASSED tests/test_phase8a_datasets.py::test_processed_features_have_no_missing_values[additional_dataset_04]
+PASSED tests/test_phase8a_datasets.py::test_processed_features_have_no_missing_values[additional_dataset_05]
+PASSED tests/test_phase8a_datasets.py::test_aursad_duplicate_rule_removes_conflicts_and_copies
+PASSED tests/test_phase8a_datasets.py::test_aursad_saved_audit_records_duplicate_removal
+PASSED tests/test_phase8a_datasets.py::test_aursad_saved_features_have_unique_recordings
+PASSED tests/test_phase8a_datasets.py::test_kuka_saved_windows_have_unique_content
+PASSED tests/test_phase8a_datasets.py::test_ur3_rolling_features_never_use_future_rows
+PASSED tests/test_phase8a_datasets.py::test_kuka_features_match_hand_calculation
+PASSED tests/test_phase8a_datasets.py::test_kuka_features_ignore_contact_position
+PASSED tests/test_phase8a_datasets.py::test_kuka_feature_names_match_feature_vector_length
+PASSED tests/test_phase8a_datasets.py::test_voraus_sample_statistics_match_hand_calculation
+PASSED tests/test_phase8a_datasets.py::test_aursad_summary_matches_hand_calculation
+PASSED tests/test_phase8a_datasets.py::test_excluded_inputs_are_not_model_features
+PASSED tests/test_phase8a_datasets.py::test_partition_check_rejects_shared_groups
+PASSED tests/test_phase8a_datasets.py::test_partition_check_rejects_a_missing_partition
+PASSED tests/test_phase8a_datasets.py::test_partition_check_rejects_a_missing_class
+PASSED tests/test_phase8a_datasets.py::test_ur3_partitions_are_chronological
+PASSED tests/test_phase8a_datasets.py::test_kuka_blocks_stay_in_one_partition
+PASSED tests/test_phase8a_datasets.py::test_aursad_partitions_follow_time_within_each_class
+PASSED tests/test_phase8a_datasets.py::test_saved_groups_never_cross_partitions[additional_dataset_01]
+PASSED tests/test_phase8a_datasets.py::test_saved_groups_never_cross_partitions[additional_dataset_02]
+PASSED tests/test_phase8a_datasets.py::test_saved_groups_never_cross_partitions[additional_dataset_03]
+PASSED tests/test_phase8a_datasets.py::test_saved_groups_never_cross_partitions[additional_dataset_04]
+PASSED tests/test_phase8a_datasets.py::test_saved_groups_never_cross_partitions[additional_dataset_05]
+PASSED tests/test_phase8a_datasets.py::test_voraus_training_partition_contains_only_normal_official_samples
+PASSED tests/test_phase8a_datasets.py::test_voraus_unseen_setting_split_holds_out_whole_settings
+PASSED tests/test_phase8a_datasets.py::test_anomaly_metrics_match_hand_calculation
+PASSED tests/test_phase8a_datasets.py::test_classification_metrics_for_perfect_prediction
+PASSED tests/test_phase8a_datasets.py::test_group_bootstrap_is_reproducible
+PASSED tests/test_phase8a_datasets.py::test_unknown_algorithm_is_refused
+PASSED tests/test_phase8a_datasets.py::test_registry_models_exist_and_match_hashes
+PASSED tests/test_phase8a_datasets.py::test_registry_records_required_fields
+PASSED tests/test_phase8a_datasets.py::test_registry_metrics_match_saved_results
+PASSED tests/test_phase8a_datasets.py::test_optimistic_voraus_task_is_not_served
+PASSED tests/test_phase8a_datasets.py::test_phase7_handover_metrics_are_preserved_in_registry
+PASSED tests/test_phase8a_datasets.py::test_classification_prediction_returns_a_registered_class[additional_dataset_01-protective_stop]
+PASSED tests/test_phase8a_datasets.py::test_classification_prediction_returns_a_registered_class[additional_dataset_02-failure_diagnosis_unseen_settings]
+PASSED tests/test_phase8a_datasets.py::test_classification_prediction_returns_a_registered_class[additional_dataset_03-contact_classification]
+PASSED tests/test_phase8a_datasets.py::test_classification_prediction_returns_a_registered_class[additional_dataset_04-screw_failure_diagnosis]
+PASSED tests/test_phase8a_datasets.py::test_anomaly_prediction_returns_score_and_decision[additional_dataset_01-abnormal_state]
+PASSED tests/test_phase8a_datasets.py::test_anomaly_prediction_returns_score_and_decision[additional_dataset_02-anomaly_detection]
+PASSED tests/test_phase8a_datasets.py::test_anomaly_prediction_returns_score_and_decision[additional_dataset_04-anomaly_detection]
+PASSED tests/test_phase8a_datasets.py::test_anomaly_prediction_returns_score_and_decision[additional_dataset_05-official_task_1]
+PASSED tests/test_phase8a_datasets.py::test_unsupported_dataset_is_rejected
+PASSED tests/test_phase8a_datasets.py::test_unsupported_task_is_rejected
+PASSED tests/test_phase8a_datasets.py::test_existing_pipelines_are_not_served_by_the_feature_interface
+PASSED tests/test_phase8a_datasets.py::test_invalid_observations_are_rejected[missing]
+PASSED tests/test_phase8a_datasets.py::test_invalid_observations_are_rejected[extra]
+PASSED tests/test_phase8a_datasets.py::test_invalid_observations_are_rejected[nan]
+PASSED tests/test_phase8a_datasets.py::test_invalid_observations_are_rejected[text]
+PASSED tests/test_phase8a_datasets.py::test_invalid_observations_are_rejected[bool]
+PASSED tests/test_phase8a_datasets.py::test_non_dictionary_observation_is_rejected
+PASSED tests/test_phase8a_datasets.py::test_tampered_model_is_rejected
+PASSED tests/test_phase8a_datasets.py::test_failure_transfer_experiments_are_marked_not_supported
+PASSED tests/test_phase8a_datasets.py::test_no_cross_dataset_model_was_saved
+PASSED tests/test_phase8a_datasets.py::test_shift_analysis_covers_six_joint_currents_from_normal_rows
+PASSED tests/test_phase8a_datasets.py::test_domain_separability_is_group_aware_and_recorded
+PASSED tests/test_phase8a_datasets.py::test_every_dataset_has_a_compatibility_profile
+PASSED tests/test_phase8a_datasets.py::test_phase7_frozen_files_are_unchanged
+PASSED tests/test_phase8a_extended.py::test_metadata_files_exist
+PASSED tests/test_phase8a_extended.py::test_every_raw_file_checksum_is_verified
+PASSED tests/test_phase8a_extended.py::test_zip_archives_passed_crc_tests
+PASSED tests/test_phase8a_extended.py::test_download_manifest_covers_every_additional_dataset
+PASSED tests/test_phase8a_extended.py::test_legacy_registry_copy_was_removed
+PASSED tests/test_phase8a_extended.py::test_integrated_datasets_have_completed_every_stage
+PASSED tests/test_phase8a_extended.py::test_candidates_carry_valid_statuses
+PASSED tests/test_phase8a_extended.py::test_downloaded_is_not_the_same_as_integrated
+PASSED tests/test_phase8a_extended.py::test_registry_entries_have_required_fields
+PASSED tests/test_phase8a_extended.py::test_additional_datasets_report_verified_integrity
+PASSED tests/test_phase8a_extended.py::test_usable_observation_counts_match_processed_data
+PASSED tests/test_phase8a_extended.py::test_failure_categories_come_from_profiles
+PASSED tests/test_phase8a_extended.py::test_manifest_matches_registry_and_model_files
+PASSED tests/test_phase8a_extended.py::test_feature_schema_version_tracks_ordered_feature_names
+PASSED tests/test_phase8a_extended.py::test_catalogue_has_every_requested_field
+PASSED tests/test_phase8a_extended.py::test_comparison_csv_matches_catalogue
+PASSED tests/test_phase8a_extended.py::test_every_reported_result_was_reproduced
+PASSED tests/test_phase8a_extended.py::test_saved_features_were_rebuilt_from_raw_data
+PASSED tests/test_phase8a_extended.py::test_no_test_row_duplicates_a_training_row
+PASSED tests/test_phase8a_extended.py::test_preprocessing_was_fitted_on_training_rows_only
+PASSED tests/test_phase8a_extended.py::test_extra_anomaly_metrics_are_bounded
+PASSED tests/test_phase8a_extended.py::test_explanations_were_computed_on_validation_data_for_served_models
+PASSED tests/test_phase8a_extended.py::test_signal_grouping[additional_dataset_01-Current_J1_roll_mean-Current_J1]
+PASSED tests/test_phase8a_extended.py::test_signal_grouping[additional_dataset_02-motor_torque_6_rms-motor_torque]
+PASSED tests/test_phase8a_extended.py::test_signal_grouping[additional_dataset_03-joint4_diff_std-joint4]
+PASSED tests/test_phase8a_extended.py::test_signal_grouping[additional_dataset_04-actual_TCP_force_2_max-actual_TCP_force]
+PASSED tests/test_phase8a_extended.py::test_signal_grouping[additional_dataset_05-joint3_tau_mean-joint3]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_01-abnormal_state]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_01-grip_lost]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_01-protective_stop]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_02-anomaly_detection]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_02-failure_diagnosis_unseen_settings]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_03-contact_classification]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_04-anomaly_detection]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_04-screw_failure_diagnosis]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_05-official_task_1]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_05-official_task_3]
+PASSED tests/test_phase8a_extended.py::test_every_served_task_returns_a_complete_response[additional_dataset_05-official_task_7]
+PASSED tests/test_phase8a_extended.py::test_probability_models_return_local_explanations
+PASSED tests/test_phase8a_extended.py::test_wrong_model_identifier_is_rejected
+PASSED tests/test_phase8a_extended.py::test_wrong_robot_platform_is_rejected
+PASSED tests/test_phase8a_extended.py::test_unsupported_requests_are_rejected_without_crashing[unknown-task]
+PASSED tests/test_phase8a_extended.py::test_unsupported_requests_are_rejected_without_crashing[additional_dataset_03-anomaly_detection]
+PASSED tests/test_phase8a_extended.py::test_unsupported_requests_are_rejected_without_crashing[additional_dataset_05-official_task_2]
+PASSED tests/test_phase8a_extended.py::test_invalid_observation_is_rejected
+PASSED tests/test_phase8a_extended.py::test_uci_requests_are_routed_to_the_existing_engine
+PASSED tests/test_phase8a_extended.py::test_handover_requests_are_routed_to_the_frozen_model
+PASSED tests/test_phase8a_extended.py::test_handover_request_without_task_is_rejected
+PASSED tests/test_phase8b_dashboard.py::test_app_starts_and_builds_twelve_pages
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[overview]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[dataset_selection]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[failure_prediction]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[health_monitoring]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[anomaly_detection]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[severity_assessment]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[explainability]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[model_performance]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[cross_robot_analysis]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[dataset_explorer]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[sensor_visualisation]
+PASSED tests/test_phase8b_dashboard.py::test_every_page_renders_without_exception[prediction_history]
+PASSED tests/test_phase8b_dashboard.py::test_registry_lists_only_integrated_datasets
+PASSED tests/test_phase8b_dashboard.py::test_unserved_models_are_not_offered
+PASSED tests/test_phase8b_dashboard.py::test_platforms_come_from_registry
+PASSED tests/test_phase8b_dashboard.py::test_wrong_platform_is_rejected
+PASSED tests/test_phase8b_dashboard.py::test_unknown_dataset_and_task_are_rejected
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[uci_robot_execution_failures:LP1]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[uci_robot_execution_failures:LP2]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[uci_robot_execution_failures:LP3]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[uci_robot_execution_failures:LP4]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[uci_robot_execution_failures:LP5]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[handover_failure_detection:outcome_classification]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_01:grip_lost]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_01:protective_stop]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_01:abnormal_state]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_02:failure_diagnosis_unseen_settings]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_02:anomaly_detection]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_03:contact_classification]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_04:screw_failure_diagnosis]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_04:anomaly_detection]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_05:official_task_1]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_05:official_task_3]
+PASSED tests/test_phase8b_dashboard.py::test_every_registered_model_passes_integrity_and_loads[additional_dataset_05:official_task_7]
+PASSED tests/test_phase8b_dashboard.py::test_integrity_failure_blocks_model
+PASSED tests/test_phase8b_dashboard.py::test_missing_model_gives_model_unavailable
+PASSED tests/test_phase8b_dashboard.py::test_feature_schemas_are_dataset_specific
+PASSED tests/test_phase8b_dashboard.py::test_features_of_one_dataset_are_rejected_by_another
+PASSED tests/test_phase8b_dashboard.py::test_validation_scores_reproduce_through_dashboard_path
+PASSED tests/test_phase8b_dashboard.py::test_kuka_raw_window_uses_kuka_preprocessing
+PASSED tests/test_phase8b_dashboard.py::test_ur3_raw_rows_use_ur3_preprocessing
+PASSED tests/test_phase8b_dashboard.py::test_uci_csv_upload_with_and_without_header
+PASSED tests/test_phase8b_dashboard.py::test_feature_csv_upload_batch
+PASSED tests/test_phase8b_dashboard.py::test_handover_csv_upload
+PASSED tests/test_phase8b_dashboard.py::test_manual_uci_entry
+PASSED tests/test_phase8b_dashboard.py::test_manual_feature_entry_and_handover_refusal
+PASSED tests/test_phase8b_dashboard.py::test_uci_wrong_dimensions_rejected
+PASSED tests/test_phase8b_dashboard.py::test_missing_values_rejected
+PASSED tests/test_phase8b_dashboard.py::test_non_numeric_rejected
+PASSED tests/test_phase8b_dashboard.py::test_headerless_feature_rows_rejected_and_reordering_reported
+PASSED tests/test_phase8b_dashboard.py::test_file_type_size_and_binary_checks
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[uci_robot_execution_failures-LP1]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[uci_robot_execution_failures-LP2]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[uci_robot_execution_failures-LP3]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[uci_robot_execution_failures-LP4]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[uci_robot_execution_failures-LP5]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[handover_failure_detection-outcome_classification]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[additional_dataset_01-grip_lost]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[additional_dataset_01-protective_stop]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[additional_dataset_02-failure_diagnosis_unseen_settings]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[additional_dataset_03-contact_classification]
+PASSED tests/test_phase8b_dashboard.py::test_classification_on_demo_samples[additional_dataset_04-screw_failure_diagnosis]
+PASSED tests/test_phase8b_dashboard.py::test_anomaly_detection_on_demo_samples[additional_dataset_01-abnormal_state]
+PASSED tests/test_phase8b_dashboard.py::test_anomaly_detection_on_demo_samples[additional_dataset_02-anomaly_detection]
+PASSED tests/test_phase8b_dashboard.py::test_anomaly_detection_on_demo_samples[additional_dataset_04-anomaly_detection]
+PASSED tests/test_phase8b_dashboard.py::test_anomaly_detection_on_demo_samples[additional_dataset_05-official_task_1]
+PASSED tests/test_phase8b_dashboard.py::test_anomaly_detection_on_demo_samples[additional_dataset_05-official_task_3]
+PASSED tests/test_phase8b_dashboard.py::test_anomaly_detection_on_demo_samples[additional_dataset_05-official_task_7]
+PASSED tests/test_phase8b_dashboard.py::test_uci_lp3_anomaly_is_not_evaluated
+PASSED tests/test_phase8b_dashboard.py::test_severity_only_for_uci
+PASSED tests/test_phase8b_dashboard.py::test_explainability_sources_exist
+PASSED tests/test_phase8b_dashboard.py::test_preserved_headline_results
+PASSED tests/test_phase8b_dashboard.py::test_confusion_chart_builds
+PASSED tests/test_phase8b_dashboard.py::test_cross_robot_results_are_all_negative
+PASSED tests/test_phase8b_dashboard.py::test_sensor_plot_for_each_dataset[uci_robot_execution_failures]
+PASSED tests/test_phase8b_dashboard.py::test_sensor_plot_for_each_dataset[handover_failure_detection]
+PASSED tests/test_phase8b_dashboard.py::test_sensor_plot_for_each_dataset[additional_dataset_01]
+PASSED tests/test_phase8b_dashboard.py::test_sensor_plot_for_each_dataset[additional_dataset_02]
+PASSED tests/test_phase8b_dashboard.py::test_sensor_plot_for_each_dataset[additional_dataset_03]
+PASSED tests/test_phase8b_dashboard.py::test_sensor_plot_for_each_dataset[additional_dataset_04]
+PASSED tests/test_phase8b_dashboard.py::test_sensor_plot_for_each_dataset[additional_dataset_05]
+PASSED tests/test_phase8b_dashboard.py::test_cache_holds_no_test_partition
+PASSED tests/test_phase8b_dashboard.py::test_demo_records_never_come_from_test
+PASSED tests/test_phase8b_dashboard.py::test_history_filter_and_csv_export
+PASSED tests/test_phase8b_dashboard.py::test_individual_reports_have_thirteen_sections
+PASSED tests/test_phase8b_dashboard.py::test_rejected_record_has_unsupported_input_status
+PASSED tests/test_phase8b_dashboard.py::test_prediction_failure_is_reported_not_substituted
+PASSED tests/test_phase8b_dashboard.py::test_model_version_mismatch_is_rejected
+PASSED tests/test_phase8b_dashboard.py::test_frozen_files_unchanged_by_dashboard
+PASSED tests/test_phase8b_dashboard.py::test_ui_failure_classification_run[uci_robot_execution_failures-LP1]
+PASSED tests/test_phase8b_dashboard.py::test_ui_failure_classification_run[handover_failure_detection-outcome_classification]
+PASSED tests/test_phase8b_dashboard.py::test_ui_failure_classification_run[additional_dataset_02-failure_diagnosis_unseen_settings]
+PASSED tests/test_phase8b_dashboard.py::test_ui_health_monitoring_scores_companion_tasks
+PASSED tests/test_phase8b_dashboard.py::test_ui_anomaly_and_severity_and_history
+PASSED tests/test_phase8b_dashboard.py::test_ui_rejected_upload_is_shown_not_predicted
+577 passed, 1 warning in 46.39s

@@ -1,0 +1,14 @@
+dataset_id,task,algorithm,params,val_macro_f1,val_balanced_accuracy
+additional_dataset_01,protective_stop,Gradient_Boosting,"{""learning_rate"": 0.1}",0.7824297043979812,0.7770987182751888
+additional_dataset_01,protective_stop,Gradient_Boosting,"{""learning_rate"": 0.05}",0.7524664858529599,0.7644087938205586
+additional_dataset_01,protective_stop,Random_Forest,"{""min_samples_leaf"": 5}",0.7332891422510938,0.7179144385026738
+additional_dataset_01,protective_stop,SVM_RBF,"{""C"": 10.0}",0.7224029847919546,0.7077497665732959
+additional_dataset_01,protective_stop,SVM_RBF,"{""C"": 1.0}",0.7119905348091445,0.7321110262286733
+additional_dataset_01,protective_stop,Extra_Trees,"{""min_samples_leaf"": 5}",0.6631294345638108,0.6478439860792802
+additional_dataset_01,protective_stop,KNN,"{""n_neighbors"": 5}",0.652836435218325,0.6216789746201511
+additional_dataset_01,protective_stop,Random_Forest,"{""min_samples_leaf"": 1}",0.5950369279360235,0.565380697733639
+additional_dataset_01,protective_stop,KNN,"{""n_neighbors"": 15}",0.5861665904355339,0.5566590272472626
+additional_dataset_01,protective_stop,Logistic_Regression,"{""C"": 10.0}",0.5496092347243706,0.712588065529242
+additional_dataset_01,protective_stop,Logistic_Regression,"{""C"": 1.0}",0.547008786987346,0.703144894321365
+additional_dataset_01,protective_stop,Logistic_Regression,"{""C"": 0.1}",0.5443830198292804,0.7089805619217384
+additional_dataset_01,protective_stop,Extra_Trees,"{""min_samples_leaf"": 1}",0.5098285767792767,0.5094431712078771

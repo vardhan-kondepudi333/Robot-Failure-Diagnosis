@@ -1,0 +1,14 @@
+dataset_id,task,algorithm,params,val_macro_f1,val_balanced_accuracy
+additional_dataset_03,contact_classification,Random_Forest,"{""min_samples_leaf"": 1}",0.9921173492122733,0.9932619047619049
+additional_dataset_03,contact_classification,Random_Forest,"{""min_samples_leaf"": 5}",0.9912610939999648,0.9925634920634921
+additional_dataset_03,contact_classification,Extra_Trees,"{""min_samples_leaf"": 1}",0.9906890658348165,0.991404761904762
+additional_dataset_03,contact_classification,Extra_Trees,"{""min_samples_leaf"": 5}",0.9900595030048162,0.990468253968254
+additional_dataset_03,contact_classification,SVM_RBF,"{""C"": 1.0}",0.9881277377158493,0.9874920634920635
+additional_dataset_03,contact_classification,Logistic_Regression,"{""C"": 0.1}",0.987826034900614,0.9878650793650795
+additional_dataset_03,contact_classification,Logistic_Regression,"{""C"": 1.0}",0.9876029254826021,0.9884285714285714
+additional_dataset_03,contact_classification,Logistic_Regression,"{""C"": 10.0}",0.9867389193538528,0.9878492063492064
+additional_dataset_03,contact_classification,SVM_RBF,"{""C"": 10.0}",0.9837051986549334,0.9858809523809523
+additional_dataset_03,contact_classification,Gradient_Boosting,"{""learning_rate"": 0.05}",0.9816973903272999,0.9860000000000001
+additional_dataset_03,contact_classification,Gradient_Boosting,"{""learning_rate"": 0.1}",0.9797530998492308,0.9845714285714285
+additional_dataset_03,contact_classification,KNN,"{""n_neighbors"": 5}",0.9732621252520196,0.967920634920635
+additional_dataset_03,contact_classification,KNN,"{""n_neighbors"": 15}",0.9719054967008907,0.9653174603174604

@@ -1,0 +1,4 @@
+anomaly_type,roc_auc
+damaged_screw,0.646294344924482
+extra_component,0.37237442922374436
+missing_screw,0.8345727332028702

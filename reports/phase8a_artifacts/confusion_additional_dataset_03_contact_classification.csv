@@ -1,0 +1,4 @@
+,predicted: accidental_collision,predicted: free_motion,predicted: intentional_contact
+true: accidental_collision,1342,18,0
+true: free_motion,2,2807,39
+true: intentional_contact,0,6,1527

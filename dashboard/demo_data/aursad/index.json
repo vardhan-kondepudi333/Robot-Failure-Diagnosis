@@ -1,0 +1,62 @@
+{
+  "dataset_id": "additional_dataset_04",
+  "source": "AURSAD.h5, training partition recordings (all recorded phases)",
+  "time_column": "time_s",
+  "time_unit": "s from recording start (row index / 100 Hz documented rate)",
+  "channels": [
+    "actual_current_0",
+    "actual_current_1",
+    "actual_current_2",
+    "actual_current_3",
+    "actual_current_4",
+    "actual_current_5",
+    "actual_TCP_force_0",
+    "actual_TCP_force_1",
+    "actual_TCP_force_2",
+    "actual_TCP_force_3",
+    "actual_TCP_force_4",
+    "actual_TCP_force_5",
+    "actual_qd_0",
+    "actual_qd_1",
+    "actual_qd_2",
+    "actual_qd_3",
+    "actual_qd_4",
+    "actual_qd_5",
+    "actual_tool_accelerometer_0",
+    "actual_tool_accelerometer_1",
+    "actual_tool_accelerometer_2"
+  ],
+  "units": "Not stated in the dataset report; values are source units.",
+  "samples": [
+    {
+      "sample_id": 2,
+      "partition": "train",
+      "label": "normal",
+      "rows": 1355
+    },
+    {
+      "sample_id": 4,
+      "partition": "train",
+      "label": "normal",
+      "rows": 1249
+    },
+    {
+      "sample_id": 133,
+      "partition": "train",
+      "label": "damaged_screw",
+      "rows": 1688
+    },
+    {
+      "sample_id": 135,
+      "partition": "train",
+      "label": "extra_component",
+      "rows": 1451
+    },
+    {
+      "sample_id": 249,
+      "partition": "train",
+      "label": "missing_screw",
+      "rows": 1509
+    }
+  ]
+}

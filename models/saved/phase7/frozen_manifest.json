@@ -1,0 +1,52 @@
+{
+  "bundle": "handover_models.joblib",
+  "bundle_sha256": "58cd41e5aab9fae0d160e615f4e045543b1a0ad2daa5eb043de742549d56aa00",
+  "model_id": "HANDOVER-Hist_Gradient_Boosting-253249f9f5c0",
+  "selected_candidate": {
+    "algorithm": "Hist_Gradient_Boosting",
+    "params": {
+      "learning_rate": 0.03,
+      "max_depth": 3
+    },
+    "scaling": "per_robot",
+    "name": "Hist_Gradient_Boosting|per_robot|learning_rate=0.03,max_depth=3"
+  },
+  "source_candidates": {
+    "Toyota HSR": {
+      "algorithm": "Hist_Gradient_Boosting",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 2
+      },
+      "scaling": "global",
+      "name": "Hist_Gradient_Boosting|global|learning_rate=0.1,max_depth=2"
+    },
+    "Kinova Gen3": {
+      "algorithm": "Random_Forest",
+      "params": {
+        "min_samples_leaf": 3
+      },
+      "scaling": "global",
+      "name": "Random_Forest|global|min_samples_leaf=3"
+    }
+  },
+  "candidates_compared": 34,
+  "feature_count": 130,
+  "training_trials": 327,
+  "validation_trials": 100,
+  "training_gate_status": "COMPLETE_WITH_EXCLUSIONS",
+  "excluded_training_trials": [
+    "trial0008",
+    "trial0019",
+    "trial0041",
+    "trial0050",
+    "trial0052",
+    "trial0069",
+    "trial0114",
+    "trial0231",
+    "trial0247",
+    "trial0319"
+  ],
+  "selection_metric": "validation macro F1, then balanced accuracy, then grid order",
+  "fitted_on": "training partition only"
+}

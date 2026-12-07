@@ -1,0 +1,5 @@
+experiment,compared_with,macro_f1_difference,ci95_low,ci95_high
+cross_HSR_to_Kinova_no_adaptation,within_Kinova,-0.5309974747474747,-0.6733005071264343,-0.3487855743290527
+cross_HSR_to_Kinova_target_normalised,within_Kinova,-0.26736111111111105,-0.4081662109735959,-0.10171287974992214
+cross_Kinova_to_HSR_no_adaptation,within_HSR,-0.24282731760992626,-0.3623072705675395,-0.11969249260559088
+cross_Kinova_to_HSR_target_normalised,within_HSR,-0.23353320894081764,-0.35445776316109573,-0.1132507236884621

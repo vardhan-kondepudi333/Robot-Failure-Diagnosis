@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE_WITH_EXCLUSIONS",
+  "path": "training_set.tar.gz",
+  "expected_trials": 337,
+  "valid_trials": 327,
+  "unexpected_trials": [],
+  "invalid_trials": [
+    "trial0008",
+    "trial0019",
+    "trial0041",
+    "trial0050",
+    "trial0052",
+    "trial0069",
+    "trial0114",
+    "trial0231",
+    "trial0247",
+    "trial0319"
+  ],
+  "excluded_flat_trials": [
+    "trial0008",
+    "trial0019",
+    "trial0041",
+    "trial0050",
+    "trial0052",
+    "trial0069",
+    "trial0114",
+    "trial0231",
+    "trial0247",
+    "trial0319"
+  ],
+  "message": "All 337 labelled training trials are present. 10 flat recordings are excluded by the fixed flat-recording rule.",
+  "missing_trial_count": 0
+}

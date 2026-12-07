@@ -1,0 +1,462 @@
+psi_score,severity_tier,peak_force,force_energy,peak_torque,dataset,label
+0.8422,Tier 0: Nominal Execution,64.02,58705.0,3.16,LP1,normal
+1.0405,Tier 0: Nominal Execution,70.07,58291.0,11.18,LP1,normal
+0.9458,Tier 0: Nominal Execution,68.04,56431.0,7.68,LP1,normal
+1.1193,Tier 0: Nominal Execution,70.01,58329.0,15.13,LP1,normal
+1.0735,Tier 0: Nominal Execution,73.01,55500.0,12.69,LP1,normal
+1.0239,Tier 0: Nominal Execution,64.04,53073.0,13.93,LP1,normal
+1.0257,Tier 0: Nominal Execution,70.03,52322.0,12.25,LP1,normal
+1.0555,Tier 0: Nominal Execution,69.03,52787.0,13.93,LP1,normal
+1.1587,Tier 0: Nominal Execution,69.04,51954.0,19.34,LP1,normal
+0.8482,Tier 0: Nominal Execution,64.02,59696.0,3.16,LP1,normal
+1.0019,Tier 0: Nominal Execution,70.06,59134.0,9.0,LP1,normal
+1.0342,Tier 0: Nominal Execution,70.01,57309.0,11.18,LP1,normal
+1.0557,Tier 0: Nominal Execution,69.01,57113.0,12.65,LP1,normal
+1.0192,Tier 0: Nominal Execution,66.02,54615.0,12.57,LP1,normal
+1.0888,Tier 0: Nominal Execution,72.01,57994.0,13.04,LP1,normal
+1.0443,Tier 0: Nominal Execution,67.03,51723.0,14.35,LP1,normal
+0.9832,Tier 0: Nominal Execution,64.04,50952.0,12.53,LP1,normal
+1.083,Tier 0: Nominal Execution,68.04,51048.0,16.16,LP1,normal
+5.6197,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),98.11,68327.0,227.78,LP1,collision
+10.6021,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),243.26,112620.0,415.23,LP1,collision
+8.5254,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),188.36,92274.0,335.8,LP1,collision
+7.3524,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),150.62,77154.0,294.27,LP1,collision
+4.4325,Tier 2: Moderate Abnormality (Binding / Displacement),102.4,67578.0,167.22,LP1,collision
+5.6176,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),180.08,122090.0,184.23,LP1,collision
+5.7292,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),113.21,61394.0,230.31,LP1,collision
+4.1411,Tier 2: Moderate Abnormality (Binding / Displacement),138.45,73473.0,138.86,LP1,collision
+1.3316,Tier 1: Low Abnormality (Minor Contact Friction),66.19,52881.0,28.65,LP1,collision
+6.6948,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),158.75,78912.0,258.15,LP1,collision
+2.3487,Tier 1: Low Abnormality (Minor Contact Friction),68.01,54403.0,78.45,LP1,collision
+1.1913,Tier 0: Nominal Execution,66.14,51585.0,22.05,LP1,collision
+1.5307,Tier 1: Low Abnormality (Minor Contact Friction),65.65,45307.0,41.06,LP1,collision
+1.6375,Tier 1: Low Abnormality (Minor Contact Friction),70.09,55116.0,41.98,LP1,collision
+3.2114,Tier 2: Moderate Abnormality (Binding / Displacement),72.06,59110.0,118.82,LP1,collision
+18.401,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),122.62,75962.0,856.39,LP1,collision
+5.3425,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),144.31,80877.0,194.76,LP1,collision
+36.7275,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1243.16,2189351.0,765.18,LP1,obstruction
+32.8924,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1238.03,2849347.0,377.14,LP1,obstruction
+34.1855,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1364.3,3384816.0,239.06,LP1,obstruction
+25.5318,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1357.6,2063828.0,204.9,LP1,obstruction
+31.8301,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1307.59,2877769.0,292.31,LP1,obstruction
+1.1421,Tier 0: Nominal Execution,68.0,55069.0,17.92,LP1,normal
+28.5552,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1354.38,2722809.0,159.46,LP1,obstruction
+1.0699,Tier 0: Nominal Execution,66.04,58393.0,13.96,LP1,normal
+32.2919,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1396.07,3052237.0,233.57,LP1,obstruction
+34.9222,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1149.02,2794827.0,524.66,LP1,obstruction
+37.6035,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1277.91,3026030.0,546.39,LP1,obstruction
+70.7891,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1300.75,8324089.0,608.65,LP1,obstruction
+71.4555,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1292.12,7713252.0,828.09,LP1,obstruction
+73.6426,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1292.12,8077780.0,828.09,LP1,obstruction
+27.3385,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1341.17,2449408.0,185.05,LP1,obstruction
+35.9136,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1147.98,2552724.0,647.2,LP1,obstruction
+38.9308,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1207.28,4014434.0,339.79,LP1,obstruction
+14.1714,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),402.97,963253.0,285.27,LP1,fr_collision
+100.0952,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1496.27,13492296.0,458.32,LP1,obstruction
+1.1599,Tier 0: Nominal Execution,41.96,11653.0,40.51,LP1,fr_collision
+1.3607,Tier 1: Low Abnormality (Minor Contact Friction),40.57,9457.0,51.67,LP1,fr_collision
+3.3466,Tier 2: Moderate Abnormality (Binding / Displacement),176.17,154437.0,62.27,LP1,fr_collision
+76.4011,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1440.2,10491828.0,192.44,LP1,obstruction
+3.6554,Tier 2: Moderate Abnormality (Binding / Displacement),95.98,39881.0,138.81,LP1,fr_collision
+13.8361,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),436.75,1127974.0,207.83,LP1,obstruction
+88.244,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1541.52,11806413.0,356.43,LP1,obstruction
+172.035,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1466.85,25925797.0,335.06,LP1,obstruction
+2.0551,Tier 1: Low Abnormality (Minor Contact Friction),50.0,17767.0,80.76,LP1,fr_collision
+29.3946,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),875.59,2424180.0,450.61,LP1,obstruction
+74.9641,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1448.97,9382012.0,450.61,LP1,obstruction
+30.8129,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1326.39,2590915.0,321.24,LP1,obstruction
+50.9143,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1547.04,6066722.0,210.02,LP1,obstruction
+1.0808,Tier 0: Nominal Execution,58.03,44932.0,21.21,LP1,normal
+2.384,Tier 1: Low Abnormality (Minor Contact Friction),42.74,16933.0,99.87,LP1,fr_collision
+6.2115,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),113.6,53557.0,256.64,LP1,fr_collision
+76.0669,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1270.58,8307499.0,887.57,LP1,obstruction
+1.3413,Tier 1: Low Abnormality (Minor Contact Friction),46.17,15966.0,46.88,LP1,fr_collision
+10.5297,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),318.02,259771.0,342.55,LP1,obstruction
+24.2346,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),443.95,1964140.0,474.5,LP1,obstruction
+1.4507,Tier 1: Low Abnormality (Minor Contact Friction),43.01,8280.0,55.71,LP1,fr_collision
+5.6053,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),126.59,142926.0,195.19,LP1,obstruction
+0.9185,Tier 0: Nominal Execution,46.11,9234.0,27.78,LP1,fr_collision
+20.1465,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),560.16,1681856.0,316.05,LP1,obstruction
+27.1768,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),493.05,3010578.0,291.32,LP1,obstruction
+0.7362,Tier 0: Nominal Execution,48.3,12663.0,16.91,LP1,fr_collision
+9.0425,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),306.38,589501.0,173.15,LP1,obstruction
+1.7082,Tier 1: Low Abnormality (Minor Contact Friction),58.03,22059.0,59.45,LP1,fr_collision
+5.4446,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),183.61,128173.0,172.57,LP1,fr_collision
+69.4507,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1027.28,9009818.0,427.16,LP1,obstruction
+1.4183,Tier 1: Low Abnormality (Minor Contact Friction),50.52,18289.0,48.59,LP1,fr_collision
+11.1363,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),442.25,653081.0,213.47,LP1,obstruction
+111.8692,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1204.79,15667916.0,491.49,LP1,obstruction
+1.3196,Tier 1: Low Abnormality (Minor Contact Friction),53.61,27234.0,39.94,LP1,fr_collision
+1.214,Tier 1: Low Abnormality (Minor Contact Friction),81.03,94975.0,5.2,LP2,normal
+2.2811,Tier 1: Low Abnormality (Minor Contact Friction),94.63,97306.0,53.32,LP2,normal
+1.6335,Tier 1: Low Abnormality (Minor Contact Friction),87.47,93827.0,24.37,LP2,normal
+1.9042,Tier 1: Low Abnormality (Minor Contact Friction),92.44,99706.0,34.48,LP2,normal
+1.8183,Tier 1: Low Abnormality (Minor Contact Friction),90.69,94119.0,32.45,LP2,normal
+1.8509,Tier 1: Low Abnormality (Minor Contact Friction),86.27,93827.0,35.64,LP2,normal
+1.8834,Tier 1: Low Abnormality (Minor Contact Friction),84.47,94383.0,37.7,LP2,normal
+1.9954,Tier 1: Low Abnormality (Minor Contact Friction),81.36,92761.0,44.82,LP2,normal
+1.9555,Tier 1: Low Abnormality (Minor Contact Friction),84.06,94835.0,41.3,LP2,normal
+1.9505,Tier 1: Low Abnormality (Minor Contact Friction),85.5,97203.0,39.86,LP2,normal
+2.9454,Tier 2: Moderate Abnormality (Binding / Displacement),94.51,99360.0,85.96,LP2,normal
+1.6029,Tier 1: Low Abnormality (Minor Contact Friction),87.14,97903.0,21.73,LP2,normal
+1.747,Tier 1: Low Abnormality (Minor Contact Friction),87.1,92949.0,30.43,LP2,normal
+1.8275,Tier 1: Low Abnormality (Minor Contact Friction),91.95,97110.0,31.59,LP2,normal
+1.829,Tier 1: Low Abnormality (Minor Contact Friction),89.77,93691.0,33.42,LP2,normal
+1.8576,Tier 1: Low Abnormality (Minor Contact Friction),85.36,93052.0,36.51,LP2,normal
+1.994,Tier 1: Low Abnormality (Minor Contact Friction),85.59,94211.0,42.91,LP2,normal
+1.9892,Tier 1: Low Abnormality (Minor Contact Friction),82.12,94797.0,43.65,LP2,normal
+2.1149,Tier 1: Low Abnormality (Minor Contact Friction),82.1,94893.0,49.91,LP2,normal
+2.05,Tier 1: Low Abnormality (Minor Contact Friction),90.12,94949.0,43.98,LP2,normal
+8.1704,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),205.47,193252.0,282.06,LP2,back_col
+21.4305,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),372.21,242036.0,874.84,LP2,front_col
+9.6454,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),209.78,146631.0,368.36,LP2,right_col
+9.347,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),178.15,143919.0,364.79,LP2,left_col
+5.8358,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),143.55,126005.0,206.14,LP2,left_col
+2.157,Tier 1: Low Abnormality (Minor Contact Friction),94.85,105253.0,44.65,LP2,left_col
+3.4567,Tier 2: Moderate Abnormality (Binding / Displacement),87.97,103304.0,112.52,LP2,right_col
+2.3981,Tier 1: Low Abnormality (Minor Contact Friction),89.72,101952.0,59.41,LP2,left_col
+3.0799,Tier 2: Moderate Abnormality (Binding / Displacement),97.45,106516.0,89.56,LP2,left_col
+2.9365,Tier 2: Moderate Abnormality (Binding / Displacement),98.05,103607.0,83.06,LP2,left_col
+3.9835,Tier 2: Moderate Abnormality (Binding / Displacement),102.4,109298.0,132.25,LP2,left_col
+4.5338,Tier 2: Moderate Abnormality (Binding / Displacement),99.53,112898.0,159.64,LP2,left_col
+4.5338,Tier 2: Moderate Abnormality (Binding / Displacement),99.53,112898.0,159.64,LP2,left_col
+14.5275,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),149.8,157124.0,629.3,LP2,right_col
+14.5275,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),149.8,157124.0,629.3,LP2,right_col
+5.612,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),123.79,91583.0,211.86,LP2,front_col
+2.4461,Tier 1: Low Abnormality (Minor Contact Friction),97.09,108344.0,57.44,LP2,back_col
+3.7566,Tier 2: Moderate Abnormality (Binding / Displacement),97.09,109252.0,122.69,LP2,right_col
+3.9439,Tier 2: Moderate Abnormality (Binding / Displacement),94.94,111796.0,132.01,LP2,front_col
+6.6075,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),179.83,137396.0,229.21,LP2,front_col
+8.2724,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),199.66,208269.0,284.59,LP2,back_col
+8.8003,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),186.03,133277.0,338.02,LP2,back_col
+3.1938,Tier 2: Moderate Abnormality (Binding / Displacement),94.24,104451.0,96.94,LP2,front_col
+7.9854,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),195.8,134643.0,293.61,LP2,front_col
+2.4695,Tier 1: Low Abnormality (Minor Contact Friction),111.47,104342.0,55.02,LP2,back_col
+2.4695,Tier 1: Low Abnormality (Minor Contact Friction),111.47,104342.0,55.02,LP2,back_col
+7.5098,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),144.81,119910.0,291.25,LP2,back_col
+1.214,Tier 1: Low Abnormality (Minor Contact Friction),81.03,94975.0,5.2,LP3,ok
+2.2811,Tier 1: Low Abnormality (Minor Contact Friction),94.63,97306.0,53.32,LP3,ok
+1.6335,Tier 1: Low Abnormality (Minor Contact Friction),87.47,93827.0,24.37,LP3,ok
+1.9042,Tier 1: Low Abnormality (Minor Contact Friction),92.44,99706.0,34.48,LP3,ok
+1.8183,Tier 1: Low Abnormality (Minor Contact Friction),90.69,94119.0,32.45,LP3,ok
+1.8509,Tier 1: Low Abnormality (Minor Contact Friction),86.27,93827.0,35.64,LP3,ok
+1.8834,Tier 1: Low Abnormality (Minor Contact Friction),84.47,94383.0,37.7,LP3,ok
+1.9954,Tier 1: Low Abnormality (Minor Contact Friction),81.36,92761.0,44.82,LP3,ok
+1.9555,Tier 1: Low Abnormality (Minor Contact Friction),84.06,94835.0,41.3,LP3,ok
+1.9505,Tier 1: Low Abnormality (Minor Contact Friction),85.5,97203.0,39.86,LP3,ok
+2.9454,Tier 2: Moderate Abnormality (Binding / Displacement),94.51,99360.0,85.96,LP3,ok
+1.6029,Tier 1: Low Abnormality (Minor Contact Friction),87.14,97903.0,21.73,LP3,ok
+1.747,Tier 1: Low Abnormality (Minor Contact Friction),87.1,92949.0,30.43,LP3,ok
+1.8275,Tier 1: Low Abnormality (Minor Contact Friction),91.95,97110.0,31.59,LP3,ok
+1.829,Tier 1: Low Abnormality (Minor Contact Friction),89.77,93691.0,33.42,LP3,ok
+1.8576,Tier 1: Low Abnormality (Minor Contact Friction),85.36,93052.0,36.51,LP3,ok
+1.994,Tier 1: Low Abnormality (Minor Contact Friction),85.59,94211.0,42.91,LP3,ok
+1.9892,Tier 1: Low Abnormality (Minor Contact Friction),82.12,94797.0,43.65,LP3,ok
+2.1149,Tier 1: Low Abnormality (Minor Contact Friction),82.1,94893.0,49.91,LP3,ok
+2.05,Tier 1: Low Abnormality (Minor Contact Friction),90.12,94949.0,43.98,LP3,ok
+8.1704,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),205.47,193252.0,282.06,LP3,moved
+21.4305,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),372.21,242036.0,874.84,LP3,moved
+9.6454,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),209.78,146631.0,368.36,LP3,slightly_moved
+9.347,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),178.15,143919.0,364.79,LP3,moved
+5.8358,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),143.55,126005.0,206.14,LP3,slightly_moved
+2.157,Tier 1: Low Abnormality (Minor Contact Friction),94.85,105253.0,44.65,LP3,slightly_moved
+3.4567,Tier 2: Moderate Abnormality (Binding / Displacement),87.97,103304.0,112.52,LP3,slightly_moved
+2.3981,Tier 1: Low Abnormality (Minor Contact Friction),89.72,101952.0,59.41,LP3,slightly_moved
+3.0799,Tier 2: Moderate Abnormality (Binding / Displacement),97.45,106516.0,89.56,LP3,slightly_moved
+2.9365,Tier 2: Moderate Abnormality (Binding / Displacement),98.05,103607.0,83.06,LP3,moved
+3.9835,Tier 2: Moderate Abnormality (Binding / Displacement),102.4,109298.0,132.25,LP3,slightly_moved
+4.5338,Tier 2: Moderate Abnormality (Binding / Displacement),99.53,112898.0,159.64,LP3,moved
+4.5338,Tier 2: Moderate Abnormality (Binding / Displacement),99.53,112898.0,159.64,LP3,moved
+14.5275,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),149.8,157124.0,629.3,LP3,moved
+14.5275,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),149.8,157124.0,629.3,LP3,moved
+5.612,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),123.79,91583.0,211.86,LP3,lost
+2.4461,Tier 1: Low Abnormality (Minor Contact Friction),97.09,108344.0,57.44,LP3,moved
+3.7566,Tier 2: Moderate Abnormality (Binding / Displacement),97.09,109252.0,122.69,LP3,moved
+3.9439,Tier 2: Moderate Abnormality (Binding / Displacement),94.94,111796.0,132.01,LP3,moved
+6.6075,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),179.83,137396.0,229.21,LP3,moved
+8.2724,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),199.66,208269.0,284.59,LP3,moved
+8.8003,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),186.03,133277.0,338.02,LP3,lost
+3.1938,Tier 2: Moderate Abnormality (Binding / Displacement),94.24,104451.0,96.94,LP3,moved
+7.9854,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),195.8,134643.0,293.61,LP3,lost
+2.4695,Tier 1: Low Abnormality (Minor Contact Friction),111.47,104342.0,55.02,LP3,slightly_moved
+2.4695,Tier 1: Low Abnormality (Minor Contact Friction),111.47,104342.0,55.02,LP3,slightly_moved
+7.5098,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),144.81,119910.0,291.25,LP3,moved
+0.4567,Tier 0: Nominal Execution,29.14,6329.0,11.22,LP4,normal
+0.4644,Tier 0: Nominal Execution,28.16,6956.0,11.75,LP4,normal
+0.5094,Tier 0: Nominal Execution,41.1,8691.0,9.17,LP4,normal
+0.4986,Tier 0: Nominal Execution,32.25,6578.0,12.21,LP4,normal
+0.6208,Tier 0: Nominal Execution,38.54,7100.0,16.06,LP4,normal
+0.4516,Tier 0: Nominal Execution,32.28,6066.0,10.0,LP4,normal
+0.5263,Tier 0: Nominal Execution,36.01,5538.0,12.65,LP4,normal
+0.4654,Tier 0: Nominal Execution,33.06,6520.0,10.3,LP4,normal
+0.4735,Tier 0: Nominal Execution,32.06,6476.0,11.05,LP4,normal
+0.4091,Tier 0: Nominal Execution,32.08,5050.0,8.25,LP4,normal
+0.3795,Tier 0: Nominal Execution,28.07,4569.0,8.25,LP4,normal
+0.3849,Tier 0: Nominal Execution,28.07,5472.0,8.25,LP4,normal
+0.3714,Tier 0: Nominal Execution,27.07,4328.0,8.25,LP4,normal
+0.4027,Tier 0: Nominal Execution,27.07,4209.0,9.85,LP4,normal
+0.4014,Tier 0: Nominal Execution,27.07,3984.0,9.85,LP4,normal
+0.4706,Tier 0: Nominal Execution,29.22,5415.0,12.17,LP4,normal
+0.4554,Tier 0: Nominal Execution,26.1,5543.0,12.41,LP4,normal
+0.4548,Tier 0: Nominal Execution,29.03,6579.0,11.09,LP4,normal
+0.373,Tier 0: Nominal Execution,22.23,1874.0,10.68,LP4,normal
+0.2703,Tier 0: Nominal Execution,18.49,1162.0,7.0,LP4,normal
+0.2872,Tier 0: Nominal Execution,17.06,1218.0,8.31,LP4,normal
+0.2611,Tier 0: Nominal Execution,15.23,983.0,7.68,LP4,normal
+0.2745,Tier 0: Nominal Execution,16.52,1138.0,7.87,LP4,normal
+0.2752,Tier 0: Nominal Execution,17.46,1302.0,7.55,LP4,normal
+2.9612,Tier 2: Moderate Abnormality (Binding / Displacement),125.85,23207.0,99.15,LP4,collision
+3.6323,Tier 2: Moderate Abnormality (Binding / Displacement),100.06,35494.0,137.61,LP4,collision
+1.678,Tier 1: Low Abnormality (Minor Contact Friction),51.79,7512.0,64.38,LP4,collision
+0.713,Tier 0: Nominal Execution,28.37,4704.0,24.78,LP4,collision
+1.7469,Tier 1: Low Abnormality (Minor Contact Friction),49.25,4137.0,69.69,LP4,collision
+0.7485,Tier 0: Nominal Execution,23.87,3416.0,28.44,LP4,collision
+2.3763,Tier 1: Low Abnormality (Minor Contact Friction),43.68,3343.0,103.25,LP4,collision
+0.8405,Tier 0: Nominal Execution,28.81,3518.0,31.37,LP4,collision
+0.8904,Tier 0: Nominal Execution,29.88,5048.0,33.05,LP4,collision
+4.5605,Tier 2: Moderate Abnormality (Binding / Displacement),75.05,23844.0,195.85,LP4,collision
+6.3999,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),240.48,163369.0,190.82,LP4,collision
+6.0919,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),119.86,20719.0,258.43,LP4,collision
+1.8656,Tier 1: Low Abnormality (Minor Contact Friction),38.38,6547.0,78.52,LP4,collision
+6.0337,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),69.57,21626.0,272.01,LP4,collision
+2.1889,Tier 1: Low Abnormality (Minor Contact Friction),32.3,3389.0,97.66,LP4,collision
+24.3963,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),282.32,98653.0,1096.11,LP4,collision
+0.8869,Tier 0: Nominal Execution,33.26,6139.0,31.42,LP4,collision
+0.6869,Tier 0: Nominal Execution,24.41,6673.0,24.21,LP4,collision
+3.814,Tier 2: Moderate Abnormality (Binding / Displacement),165.29,92862.0,107.75,LP4,collision
+2.1476,Tier 1: Low Abnormality (Minor Contact Friction),49.05,10937.0,87.75,LP4,collision
+2.9612,Tier 2: Moderate Abnormality (Binding / Displacement),125.85,23207.0,99.15,LP4,collision
+3.0154,Tier 2: Moderate Abnormality (Binding / Displacement),83.14,25080.0,115.53,LP4,collision
+0.5763,Tier 0: Nominal Execution,20.42,1478.0,21.56,LP4,collision
+1.1822,Tier 0: Nominal Execution,38.54,6457.0,44.33,LP4,collision
+2.0372,Tier 1: Low Abnormality (Minor Contact Friction),58.32,12721.0,78.61,LP4,collision
+5.2554,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),96.96,29030.0,221.74,LP4,collision
+1.2144,Tier 1: Low Abnormality (Minor Contact Friction),35.94,5651.0,47.04,LP4,collision
+7.6623,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),192.64,88387.0,292.39,LP4,collision
+5.2665,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),132.8,37313.0,207.87,LP4,collision
+561.2546,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2986.3,88854797.0,410.86,LP4,obstruction
+24.4528,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1178.81,1610848.0,346.45,LP4,collision
+233.7867,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3215.37,33890343.0,450.44,LP4,obstruction
+97.1521,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2245.86,12363330.0,399.99,LP4,obstruction
+136.6284,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1384.49,17574475.0,1097.58,LP4,obstruction
+619.4532,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2979.03,99394475.0,161.31,LP4,obstruction
+47.5602,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2117.03,4808669.0,229.73,LP4,collision
+34.811,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1387.74,2711089.0,464.64,LP4,collision
+17.8241,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),666.33,1220884.0,302.83,LP4,collision
+360.5923,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3386.4,54896452.0,431.88,LP4,obstruction
+191.3673,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2320.51,27355235.0,588.29,LP4,obstruction
+206.7872,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3563.19,28974370.0,459.32,LP4,obstruction
+178.4934,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3638.11,24114814.0,477.52,LP4,obstruction
+2.1114,Tier 1: Low Abnormality (Minor Contact Friction),170.84,55305.0,32.03,LP4,obstruction
+7.7831,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),406.51,536498.0,92.7,LP4,collision
+265.0894,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3267.6,37916145.0,790.42,LP4,obstruction
+1.7524,Tier 1: Low Abnormality (Minor Contact Friction),57.95,18005.0,62.9,LP4,collision
+248.8362,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2785.79,36764838.0,483.76,LP4,obstruction
+5.3644,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),201.2,421941.0,74.57,LP4,collision
+172.1025,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3571.65,22994449.0,516.24,LP4,obstruction
+8.6774,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),527.19,429364.0,129.33,LP4,obstruction
+1.655,Tier 1: Low Abnormality (Minor Contact Friction),127.22,52013.0,24.74,LP4,collision
+295.1551,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3309.77,43522558.0,597.73,LP4,obstruction
+0.5019,Tier 0: Nominal Execution,19.65,1355.0,18.14,LP4,collision
+193.5576,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2359.32,27705741.0,579.72,LP4,obstruction
+1.6298,Tier 1: Low Abnormality (Minor Contact Friction),73.85,6614.0,54.89,LP4,collision
+281.3396,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3047.0,42631567.0,261.84,LP4,obstruction
+18.0028,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),936.05,1482236.0,143.45,LP4,collision
+11.1801,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),702.8,604291.0,143.45,LP4,collision
+2.8857,Tier 2: Moderate Abnormality (Binding / Displacement),191.59,184940.0,24.94,LP4,collision
+1.7581,Tier 1: Low Abnormality (Minor Contact Friction),144.9,46251.0,25.73,LP4,collision
+53.7003,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2323.3,5461882.0,272.02,LP4,obstruction
+97.8366,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2468.97,11686856.0,562.78,LP4,obstruction
+181.5242,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2976.84,25673839.0,381.78,LP4,obstruction
+1.1697,Tier 0: Nominal Execution,58.42,15188.0,34.45,LP4,collision
+2.5661,Tier 2: Moderate Abnormality (Binding / Displacement),83.95,15225.0,95.75,LP4,collision
+2.8618,Tier 2: Moderate Abnormality (Binding / Displacement),141.37,139884.0,54.0,LP4,collision
+1.0409,Tier 0: Nominal Execution,45.22,9517.0,34.12,LP4,collision
+2.4397,Tier 1: Low Abnormality (Minor Contact Friction),185.71,114705.0,25.67,LP4,collision
+0.682,Tier 0: Nominal Execution,46.37,8296.0,16.16,LP4,collision
+2.2227,Tier 1: Low Abnormality (Minor Contact Friction),139.1,91835.0,37.22,LP4,collision
+1.2242,Tier 1: Low Abnormality (Minor Contact Friction),49.25,13453.0,40.76,LP4,collision
+2.9283,Tier 2: Moderate Abnormality (Binding / Displacement),58.97,24789.0,119.32,LP4,collision
+69.027,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1637.24,8869408.0,244.78,LP4,obstruction
+0.5862,Tier 0: Nominal Execution,40.01,6449.0,14.04,LP4,collision
+14.075,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),515.5,1350488.0,126.77,LP4,collision
+7.045,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),183.03,171692.0,239.73,LP4,collision
+0.405,Tier 0: Nominal Execution,27.15,4164.0,9.95,LP4,collision
+2.2512,Tier 1: Low Abnormality (Minor Contact Friction),64.69,14547.0,86.63,LP4,collision
+0.7695,Tier 0: Nominal Execution,22.16,1970.0,30.5,LP4,collision
+0.262,Tier 0: Nominal Execution,17.06,1142.0,7.07,LP4,collision
+4.3502,Tier 2: Moderate Abnormality (Binding / Displacement),126.34,46875.0,161.33,LP4,collision
+0.5878,Tier 0: Nominal Execution,18.76,2131.0,22.49,LP4,collision
+3.7418,Tier 2: Moderate Abnormality (Binding / Displacement),69.75,6364.0,161.93,LP4,collision
+3.6286,Tier 2: Moderate Abnormality (Binding / Displacement),60.93,15084.0,156.59,LP4,collision
+0.7568,Tier 0: Nominal Execution,25.08,2870.0,28.62,LP4,collision
+5.3543,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),167.78,50147.0,196.74,LP4,collision
+1.4933,Tier 1: Low Abnormality (Minor Contact Friction),37.91,4855.0,60.57,LP4,collision
+5.111,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),163.55,56073.0,184.21,LP4,collision
+2.5929,Tier 2: Moderate Abnormality (Binding / Displacement),45.5,3137.0,113.54,LP4,collision
+1.3792,Tier 1: Low Abnormality (Minor Contact Friction),40.9,5630.0,53.64,LP4,collision
+0.5882,Tier 0: Nominal Execution,21.02,1877.0,21.84,LP4,collision
+1.61,Tier 1: Low Abnormality (Minor Contact Friction),46.34,5354.0,63.45,LP4,collision
+0.507,Tier 0: Nominal Execution,17.38,1163.0,19.21,LP4,collision
+1.214,Tier 1: Low Abnormality (Minor Contact Friction),81.03,94975.0,5.2,LP5,normal
+2.2811,Tier 1: Low Abnormality (Minor Contact Friction),94.63,97306.0,53.32,LP5,normal
+1.6335,Tier 1: Low Abnormality (Minor Contact Friction),87.47,93827.0,24.37,LP5,normal
+1.9042,Tier 1: Low Abnormality (Minor Contact Friction),92.44,99706.0,34.48,LP5,normal
+1.8183,Tier 1: Low Abnormality (Minor Contact Friction),90.69,94119.0,32.45,LP5,normal
+1.8509,Tier 1: Low Abnormality (Minor Contact Friction),86.27,93827.0,35.64,LP5,normal
+1.8834,Tier 1: Low Abnormality (Minor Contact Friction),84.47,94383.0,37.7,LP5,normal
+1.9954,Tier 1: Low Abnormality (Minor Contact Friction),81.36,92761.0,44.82,LP5,normal
+1.9555,Tier 1: Low Abnormality (Minor Contact Friction),84.06,94835.0,41.3,LP5,normal
+1.9505,Tier 1: Low Abnormality (Minor Contact Friction),85.5,97203.0,39.86,LP5,normal
+2.9454,Tier 2: Moderate Abnormality (Binding / Displacement),94.51,99360.0,85.96,LP5,normal
+1.6029,Tier 1: Low Abnormality (Minor Contact Friction),87.14,97903.0,21.73,LP5,normal
+1.747,Tier 1: Low Abnormality (Minor Contact Friction),87.1,92949.0,30.43,LP5,normal
+1.8275,Tier 1: Low Abnormality (Minor Contact Friction),91.95,97110.0,31.59,LP5,normal
+1.829,Tier 1: Low Abnormality (Minor Contact Friction),89.77,93691.0,33.42,LP5,normal
+1.8576,Tier 1: Low Abnormality (Minor Contact Friction),85.36,93052.0,36.51,LP5,normal
+1.994,Tier 1: Low Abnormality (Minor Contact Friction),85.59,94211.0,42.91,LP5,normal
+1.9892,Tier 1: Low Abnormality (Minor Contact Friction),82.12,94797.0,43.65,LP5,normal
+2.1149,Tier 1: Low Abnormality (Minor Contact Friction),82.1,94893.0,49.91,LP5,normal
+2.05,Tier 1: Low Abnormality (Minor Contact Friction),90.12,94949.0,43.98,LP5,normal
+8.1704,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),205.47,193252.0,282.06,LP5,collision_in_tool
+21.4305,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),372.21,242036.0,874.84,LP5,collision_in_tool
+9.6454,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),209.78,146631.0,368.36,LP5,collision_in_tool
+9.347,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),178.15,143919.0,364.79,LP5,collision_in_tool
+5.8358,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),143.55,126005.0,206.14,LP5,collision_in_tool
+2.157,Tier 1: Low Abnormality (Minor Contact Friction),94.85,105253.0,44.65,LP5,collision_in_tool
+3.4567,Tier 2: Moderate Abnormality (Binding / Displacement),87.97,103304.0,112.52,LP5,collision_in_tool
+2.3981,Tier 1: Low Abnormality (Minor Contact Friction),89.72,101952.0,59.41,LP5,collision_in_tool
+3.0799,Tier 2: Moderate Abnormality (Binding / Displacement),97.45,106516.0,89.56,LP5,collision_in_tool
+2.9365,Tier 2: Moderate Abnormality (Binding / Displacement),98.05,103607.0,83.06,LP5,collision_in_part
+3.9835,Tier 2: Moderate Abnormality (Binding / Displacement),102.4,109298.0,132.25,LP5,collision_in_tool
+4.5338,Tier 2: Moderate Abnormality (Binding / Displacement),99.53,112898.0,159.64,LP5,collision_in_tool
+4.5338,Tier 2: Moderate Abnormality (Binding / Displacement),99.53,112898.0,159.64,LP5,collision_in_part
+14.5275,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),149.8,157124.0,629.3,LP5,collision_in_tool
+14.5275,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),149.8,157124.0,629.3,LP5,collision_in_part
+5.612,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),123.79,91583.0,211.86,LP5,collision_in_part
+2.4561,Tier 1: Low Abnormality (Minor Contact Friction),97.09,110016.0,57.44,LP5,collision_in_part
+3.7566,Tier 2: Moderate Abnormality (Binding / Displacement),97.09,109252.0,122.69,LP5,collision_in_part
+3.9439,Tier 2: Moderate Abnormality (Binding / Displacement),94.94,111796.0,132.01,LP5,collision_in_part
+6.6075,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),179.83,137396.0,229.21,LP5,collision_in_part
+8.2724,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),199.66,208269.0,284.59,LP5,collision_in_part
+8.8003,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),186.03,133277.0,338.02,LP5,collision_in_part
+3.1938,Tier 2: Moderate Abnormality (Binding / Displacement),94.24,104451.0,96.94,LP5,collision_in_part
+7.9854,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),195.8,134643.0,293.61,LP5,collision_in_part
+7.5098,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),144.81,119910.0,291.25,LP5,collision_in_part
+0.4567,Tier 0: Nominal Execution,29.14,6329.0,11.22,LP5,normal
+0.4644,Tier 0: Nominal Execution,28.16,6956.0,11.75,LP5,normal
+0.5094,Tier 0: Nominal Execution,41.1,8691.0,9.17,LP5,normal
+0.4986,Tier 0: Nominal Execution,32.25,6578.0,12.21,LP5,normal
+0.6208,Tier 0: Nominal Execution,38.54,7100.0,16.06,LP5,normal
+0.4516,Tier 0: Nominal Execution,32.28,6066.0,10.0,LP5,normal
+0.5263,Tier 0: Nominal Execution,36.01,5538.0,12.65,LP5,normal
+0.4654,Tier 0: Nominal Execution,33.06,6520.0,10.3,LP5,normal
+0.4735,Tier 0: Nominal Execution,32.06,6476.0,11.05,LP5,normal
+0.4091,Tier 0: Nominal Execution,32.08,5050.0,8.25,LP5,normal
+0.3795,Tier 0: Nominal Execution,28.07,4569.0,8.25,LP5,normal
+0.3849,Tier 0: Nominal Execution,28.07,5472.0,8.25,LP5,normal
+0.3714,Tier 0: Nominal Execution,27.07,4328.0,8.25,LP5,normal
+0.4027,Tier 0: Nominal Execution,27.07,4209.0,9.85,LP5,normal
+0.4014,Tier 0: Nominal Execution,27.07,3984.0,9.85,LP5,normal
+0.4706,Tier 0: Nominal Execution,29.22,5415.0,12.17,LP5,normal
+0.4554,Tier 0: Nominal Execution,26.1,5543.0,12.41,LP5,normal
+0.4548,Tier 0: Nominal Execution,29.03,6579.0,11.09,LP5,normal
+0.373,Tier 0: Nominal Execution,22.23,1874.0,10.68,LP5,normal
+0.2703,Tier 0: Nominal Execution,18.49,1162.0,7.0,LP5,normal
+0.2872,Tier 0: Nominal Execution,17.06,1218.0,8.31,LP5,normal
+0.2611,Tier 0: Nominal Execution,15.23,983.0,7.68,LP5,normal
+0.2745,Tier 0: Nominal Execution,16.52,1138.0,7.87,LP5,normal
+0.2752,Tier 0: Nominal Execution,17.46,1302.0,7.55,LP5,normal
+2.9612,Tier 2: Moderate Abnormality (Binding / Displacement),125.85,23207.0,99.15,LP5,collision_in_part
+3.6323,Tier 2: Moderate Abnormality (Binding / Displacement),100.06,35494.0,137.61,LP5,collision_in_part
+1.678,Tier 1: Low Abnormality (Minor Contact Friction),51.79,7512.0,64.38,LP5,collision_in_part
+0.713,Tier 0: Nominal Execution,28.37,4704.0,24.78,LP5,collision_in_part
+1.7469,Tier 1: Low Abnormality (Minor Contact Friction),49.25,4137.0,69.69,LP5,collision_in_part
+0.7485,Tier 0: Nominal Execution,23.87,3416.0,28.44,LP5,collision_in_part
+2.3763,Tier 1: Low Abnormality (Minor Contact Friction),43.68,3343.0,103.25,LP5,collision_in_part
+0.8405,Tier 0: Nominal Execution,28.81,3518.0,31.37,LP5,collision_in_part
+0.8904,Tier 0: Nominal Execution,29.88,5048.0,33.05,LP5,collision_in_part
+4.5605,Tier 2: Moderate Abnormality (Binding / Displacement),75.05,23844.0,195.85,LP5,collision_in_part
+6.3999,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),240.48,163369.0,190.82,LP5,collision_in_part
+6.0919,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),119.86,20719.0,258.43,LP5,collision_in_part
+1.8656,Tier 1: Low Abnormality (Minor Contact Friction),38.38,6547.0,78.52,LP5,collision_in_part
+6.0337,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),69.57,21626.0,272.01,LP5,collision_in_part
+2.1889,Tier 1: Low Abnormality (Minor Contact Friction),32.3,3389.0,97.66,LP5,collision_in_part
+24.3963,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),282.32,98653.0,1096.11,LP5,collision_in_part
+0.8869,Tier 0: Nominal Execution,33.26,6139.0,31.42,LP5,collision_in_part
+0.6869,Tier 0: Nominal Execution,24.41,6673.0,24.21,LP5,collision_in_part
+3.814,Tier 2: Moderate Abnormality (Binding / Displacement),165.29,92862.0,107.75,LP5,collision_in_part
+2.1476,Tier 1: Low Abnormality (Minor Contact Friction),49.05,10937.0,87.75,LP5,collision_in_part
+2.9612,Tier 2: Moderate Abnormality (Binding / Displacement),125.85,23207.0,99.15,LP5,collision_in_part
+3.0154,Tier 2: Moderate Abnormality (Binding / Displacement),83.14,25080.0,115.53,LP5,collision_in_tool
+0.5763,Tier 0: Nominal Execution,20.42,1478.0,21.56,LP5,collision_in_tool
+1.1822,Tier 0: Nominal Execution,38.54,6457.0,44.33,LP5,collision_in_tool
+2.0372,Tier 1: Low Abnormality (Minor Contact Friction),58.32,12721.0,78.61,LP5,collision_in_tool
+5.2554,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),96.96,29030.0,221.74,LP5,collision_in_tool
+1.2144,Tier 1: Low Abnormality (Minor Contact Friction),35.94,5651.0,47.04,LP5,collision_in_tool
+7.6623,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),192.64,88387.0,292.39,LP5,collision_in_tool
+5.2665,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),132.8,37313.0,207.87,LP5,collision_in_tool
+561.2546,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2986.3,88854797.0,410.86,LP5,bottom_obstruction
+24.4528,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1178.81,1610848.0,346.45,LP5,bottom_collision
+233.7867,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3215.37,33890343.0,450.44,LP5,bottom_obstruction
+97.1521,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2245.86,12363330.0,399.99,LP5,bottom_obstruction
+136.6284,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1384.49,17574475.0,1097.58,LP5,bottom_obstruction
+619.4532,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2979.03,99394475.0,161.31,LP5,bottom_obstruction
+47.5602,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2117.03,4808669.0,229.73,LP5,bottom_collision
+34.811,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1387.74,2711089.0,464.64,LP5,bottom_collision
+17.8241,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),666.33,1220884.0,302.83,LP5,bottom_collision
+360.5923,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3386.4,54896452.0,431.88,LP5,bottom_obstruction
+191.3673,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2320.51,27355235.0,588.29,LP5,bottom_obstruction
+206.7872,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3563.19,28974370.0,459.32,LP5,bottom_obstruction
+178.4934,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3638.11,24114814.0,477.52,LP5,bottom_obstruction
+2.1114,Tier 1: Low Abnormality (Minor Contact Friction),170.84,55305.0,32.03,LP5,bottom_obstruction
+7.7831,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),406.51,536498.0,92.7,LP5,bottom_collision
+265.0894,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3267.6,37916145.0,790.42,LP5,bottom_obstruction
+1.7524,Tier 1: Low Abnormality (Minor Contact Friction),57.95,18005.0,62.9,LP5,bottom_collision
+248.8362,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2785.79,36764838.0,483.76,LP5,bottom_obstruction
+5.3644,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),201.2,421941.0,74.57,LP5,bottom_collision
+172.1025,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3571.65,22994449.0,516.24,LP5,bottom_obstruction
+8.6774,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),527.19,429364.0,129.33,LP5,bottom_obstruction
+1.655,Tier 1: Low Abnormality (Minor Contact Friction),127.22,52013.0,24.74,LP5,bottom_collision
+295.1551,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3309.77,43522558.0,597.73,LP5,bottom_obstruction
+0.5019,Tier 0: Nominal Execution,19.65,1355.0,18.14,LP5,bottom_collision
+193.5576,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2359.32,27705741.0,579.72,LP5,bottom_obstruction
+1.6298,Tier 1: Low Abnormality (Minor Contact Friction),73.85,6614.0,54.89,LP5,bottom_collision
+281.3396,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),3047.0,42631567.0,261.84,LP5,bottom_obstruction
+18.0028,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),936.05,1482236.0,143.45,LP5,bottom_collision
+11.1801,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),702.8,604291.0,143.45,LP5,bottom_collision
+2.8857,Tier 2: Moderate Abnormality (Binding / Displacement),191.59,184940.0,24.94,LP5,bottom_collision
+1.7581,Tier 1: Low Abnormality (Minor Contact Friction),144.9,46251.0,25.73,LP5,bottom_collision
+53.7003,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2323.3,5461882.0,272.02,LP5,bottom_obstruction
+97.8366,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2468.97,11686856.0,562.78,LP5,bottom_obstruction
+181.5242,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),2976.84,25673839.0,381.78,LP5,bottom_obstruction
+1.1697,Tier 0: Nominal Execution,58.42,15188.0,34.45,LP5,bottom_collision
+2.5661,Tier 2: Moderate Abnormality (Binding / Displacement),83.95,15225.0,95.75,LP5,bottom_collision
+2.8618,Tier 2: Moderate Abnormality (Binding / Displacement),141.37,139884.0,54.0,LP5,bottom_collision
+1.0409,Tier 0: Nominal Execution,45.22,9517.0,34.12,LP5,bottom_collision
+2.4397,Tier 1: Low Abnormality (Minor Contact Friction),185.71,114705.0,25.67,LP5,bottom_collision
+0.682,Tier 0: Nominal Execution,46.37,8296.0,16.16,LP5,bottom_collision
+2.2227,Tier 1: Low Abnormality (Minor Contact Friction),139.1,91835.0,37.22,LP5,bottom_collision
+1.2242,Tier 1: Low Abnormality (Minor Contact Friction),49.25,13453.0,40.76,LP5,bottom_collision
+2.9283,Tier 2: Moderate Abnormality (Binding / Displacement),58.97,24789.0,119.32,LP5,bottom_collision
+69.027,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),1637.24,8869408.0,244.78,LP5,bottom_obstruction
+0.5862,Tier 0: Nominal Execution,40.01,6449.0,14.04,LP5,bottom_collision
+14.075,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),515.5,1350488.0,126.77,LP5,bottom_collision
+7.045,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),183.03,171692.0,239.73,LP5,bottom_collision
+0.405,Tier 0: Nominal Execution,27.15,4164.0,9.95,LP5,collision_in_part
+2.2512,Tier 1: Low Abnormality (Minor Contact Friction),64.69,14547.0,86.63,LP5,collision_in_part
+0.7695,Tier 0: Nominal Execution,22.16,1970.0,30.5,LP5,collision_in_part
+0.262,Tier 0: Nominal Execution,17.06,1142.0,7.07,LP5,collision_in_part
+4.3502,Tier 2: Moderate Abnormality (Binding / Displacement),126.34,46875.0,161.33,LP5,collision_in_part
+0.5878,Tier 0: Nominal Execution,18.76,2131.0,22.49,LP5,collision_in_part
+3.7418,Tier 2: Moderate Abnormality (Binding / Displacement),69.75,6364.0,161.93,LP5,collision_in_part
+3.6286,Tier 2: Moderate Abnormality (Binding / Displacement),60.93,15084.0,156.59,LP5,collision_in_part
+0.7568,Tier 0: Nominal Execution,25.08,2870.0,28.62,LP5,collision_in_part
+5.3543,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),167.78,50147.0,196.74,LP5,collision_in_part
+1.4933,Tier 1: Low Abnormality (Minor Contact Friction),37.91,4855.0,60.57,LP5,collision_in_part
+5.111,Tier 3: High Abnormality (Severe Impact / Catastrophic Collision),163.55,56073.0,184.21,LP5,collision_in_part
+2.5929,Tier 2: Moderate Abnormality (Binding / Displacement),45.5,3137.0,113.54,LP5,collision_in_tool
+1.3792,Tier 1: Low Abnormality (Minor Contact Friction),40.9,5630.0,53.64,LP5,collision_in_tool
+0.5882,Tier 0: Nominal Execution,21.02,1877.0,21.84,LP5,collision_in_tool
+1.61,Tier 1: Low Abnormality (Minor Contact Friction),46.34,5354.0,63.45,LP5,collision_in_tool
+0.507,Tier 0: Nominal Execution,17.38,1163.0,19.21,LP5,collision_in_tool

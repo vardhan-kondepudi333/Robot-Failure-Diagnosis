@@ -1,0 +1,4 @@
+# Phase 11 extra dependency (only for Experiment B: python -m phase11.uci_minirocket).
+# Installing aeon may change numpy/pandas versions; use a separate virtual environment
+# if you want to keep the tested dashboard environment (reports/phase10_tools/requirements_tested.txt).
+aeon==1.6.0

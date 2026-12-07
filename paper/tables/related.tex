@@ -1,0 +1,10 @@
+\begin{table*}[!t]\centering\caption{Prior work on the same data or problem, and what the leakage-aware re-evaluation adds.}\label{tab:related}
+\footnotesize\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}p{2.3cm}p{3.6cm}p{2.3cm}p{8.6cm}@{}}\toprule Work & Method / reported result & Protocol & This study\\\midrule
+S. Thoduka \cite{r3} & Handover video baselines & Official split & Wrench-only HGB 0.487; cross-robot loss 0.15--0.40 (Sec.~V-B) \\
+J. T. Brockmann \cite{r4} & MVT-Flow, AUROC & Official split & Diagnosis 0.975$\rightarrow$0.300 when settings held out \\
+Z. Zhang \cite{r7} & Supervised + Bayesian, 99.6\% acc. & Online experiments & KUKA 0.989 macro F1 (no session IDs; may be optimistic) \\
+B. Leporowski \cite{r5} & Dataset report & -- & 964 recordings in duplicate pairs; 0.538$\rightarrow$0.494 after removal \\
+Giacomuzzo \cite{r9} & Dataset, 7 tasks & Official tasks & Unseen operations 0.067--0.612; 2--10 healthy cycles restore 0.705--1.000 \\
+N. Grambow \cite{r13} & Autoencoders & Cross-task & Consistent: shift across operations is the hard case \\
+D. Park \cite{r11} & LSTM-VAE, AUC 0.871 & AUC vs baselines & Threshold fixed on normal validation data before testing \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table*}

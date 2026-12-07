@@ -1,0 +1,6 @@
+Dataset,Samples,Original_Raw_Dim,Statistical_Dim,Physics_Informed_Dim,Time_Series_Dim,Total_Combined_Dim
+LP1,88,90,90,13,19,122
+LP2,47,90,90,13,19,122
+LP3,47,90,90,13,19,122
+LP4,117,90,90,13,19,122
+LP5,162,90,90,13,19,122

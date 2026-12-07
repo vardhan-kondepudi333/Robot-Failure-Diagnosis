@@ -1,0 +1,35 @@
+{
+  "dataset_id": "handover_failure_detection",
+  "source": "sample_training_set.tar.gz (training partition)",
+  "time_column": "timestamp_s",
+  "time_unit": "s (recorded timestamps)",
+  "channels": [
+    "Fx",
+    "Fy",
+    "Fz",
+    "Tx",
+    "Ty",
+    "Tz"
+  ],
+  "units": "Wrench units are not stated in the datasheet (WU).",
+  "samples": [
+    {
+      "sample_id": "trial0000",
+      "file": "trial0000.csv",
+      "partition": "training",
+      "robot": "Kinova Gen3",
+      "task": "human to robot handover",
+      "label": "drop",
+      "rows": 1142
+    },
+    {
+      "sample_id": "trial0002",
+      "file": "trial0002.csv",
+      "partition": "training",
+      "robot": "Toyota HSR",
+      "task": "robot to human handover",
+      "label": "no approach",
+      "rows": 2327
+    }
+  ]
+}

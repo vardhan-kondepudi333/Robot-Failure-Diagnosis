@@ -1,0 +1,6 @@
+Dataset,Total_Records,Time_Samples_Per_Channel,Channels,Total_Input_Features,Unique_Classes,Class_Names,Missing_Values,Duplicate_Records,Duplicate_Sensor_Sequences,Constant_Features,Force_Mean,Force_Std,Force_Min,Force_Max,Force_RMS,Torque_Mean,Torque_Std,Torque_Min,Torque_Max,Torque_RMS
+LP1,88,15,6,90,4,collision; fr_collision; normal; obstruction,0,0,0,0,-40.549,213.242,-1547,342,217.063,-14.226,105.295,-672,686,106.251
+LP2,47,15,6,90,5,back_col; front_col; left_col; normal; right_col,0,1,1,0,26.157,43.206,-136,361,50.507,-8.993,40.065,-423,756,41.062
+LP3,47,15,6,90,4,lost; moved; ok; slightly_moved,0,1,1,0,26.157,43.206,-136,361,50.507,-8.993,40.065,-423,756,41.062
+LP4,117,15,6,90,3,collision; normal; obstruction,0,1,1,0,-56.632,351.64,-3617,462,356.172,0.246,62.932,-824,1016,62.933
+LP5,164,15,6,90,5,bottom_collision; bottom_obstruction; collision_in_part; collision_in_tool; normal,0,1,2,0,-32.904,300.252,-3617,462,302.049,-2.405,57.475,-824,1016,57.525

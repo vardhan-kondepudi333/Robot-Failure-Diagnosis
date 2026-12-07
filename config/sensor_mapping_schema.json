@@ -1,0 +1,73 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RobotHealthSensorMappingSchema",
+  "description": "Standardized schema and configuration mappings for multi-robot sensor streams",
+  "standard_fields": {
+    "robot_id": "string (unique platform name)",
+    "sensor_id": "string (sensor instance identifier)",
+    "sensor_type": "string (wrench, joint_encoder, imu, motor_current, camera)",
+    "channel_name": "string (standardized canonical channel)",
+    "timestamp_sec": "float (seconds from epoch or trial start)",
+    "value": "float (calibrated or raw sensor reading)",
+    "unit": "string (N, Nm, rad, rad/s, A, ADC_counts)",
+    "sampling_rate_hz": "float (nominal acquisition frequency)",
+    "trial_id": "string (unique trial/run identifier)"
+  },
+  "canonical_channels": {
+    "wrench": ["Fx", "Fy", "Fz", "Tx", "Ty", "Tz"],
+    "joint_state": ["position", "velocity", "effort"],
+    "summary_metrics": ["resultant_force", "resultant_torque", "kinetic_energy"]
+  },
+  "platform_mappings": {
+    "Unimation_PUMA_UCI": {
+      "platform_type": "Industrial Assembly Robot",
+      "wrench_source": "Wrist Force/Torque Sensor (ADC)",
+      "sampling_rate_hz": 47.62,
+      "calibration_status": "Uncalibrated (raw counts)",
+      "channel_mapping": {
+        "col_0": {"canonical": "Fx", "unit": "ADC_counts", "scale": 1.0, "offset": 0.0},
+        "col_1": {"canonical": "Fy", "unit": "ADC_counts", "scale": 1.0, "offset": 0.0},
+        "col_2": {"canonical": "Fz", "unit": "ADC_counts", "scale": 1.0, "offset": 0.0},
+        "col_3": {"canonical": "Tx", "unit": "ADC_counts", "scale": 1.0, "offset": 0.0},
+        "col_4": {"canonical": "Ty", "unit": "ADC_counts", "scale": 1.0, "offset": 0.0},
+        "col_5": {"canonical": "Tz", "unit": "ADC_counts", "scale": 1.0, "offset": 0.0}
+      }
+    },
+    "Toyota_HSR": {
+      "platform_type": "Mobile Healthcare Support Robot",
+      "wrench_source": "Hardware Wrist 6-Axis Load Cell",
+      "sampling_rate_hz": 100.0,
+      "calibration_status": "Calibrated SI Units",
+      "channel_mapping": {
+        "col_0": {"canonical": "Fx", "unit": "N", "scale": 1.0, "offset": 0.0},
+        "col_1": {"canonical": "Fy", "unit": "N", "scale": 1.0, "offset": 0.0},
+        "col_2": {"canonical": "Fz", "unit": "N", "scale": 1.0, "offset": 0.0},
+        "col_3": {"canonical": "Tx", "unit": "Nm", "scale": 1.0, "offset": 0.0},
+        "col_4": {"canonical": "Ty", "unit": "Nm", "scale": 1.0, "offset": 0.0},
+        "col_5": {"canonical": "Tz", "unit": "Nm", "scale": 1.0, "offset": 0.0}
+      },
+      "baseline_stats": {
+        "mean": [-1.25419446, -0.7862496, -1.10035391, 0.03331848, -0.05064726, 0.01761552],
+        "std": [1.68095075, 1.13360849, 2.20447873, 0.14580259, 0.15119719, 0.02237288]
+      }
+    },
+    "Kinova_Gen3": {
+      "platform_type": "7-DOF Articulated Manipulator",
+      "wrench_source": "Simulated Wrist Wrench via Joint Torque Inverse Dynamics",
+      "sampling_rate_hz": 100.0,
+      "calibration_status": "Estimated SI Units (Dynamic)",
+      "channel_mapping": {
+        "col_0": {"canonical": "Fx", "unit": "N", "scale": 1.0, "offset": 0.0},
+        "col_1": {"canonical": "Fy", "unit": "N", "scale": 1.0, "offset": 0.0},
+        "col_2": {"canonical": "Fz", "unit": "N", "scale": 1.0, "offset": 0.0},
+        "col_3": {"canonical": "Tx", "unit": "Nm", "scale": 1.0, "offset": 0.0},
+        "col_4": {"canonical": "Ty", "unit": "Nm", "scale": 1.0, "offset": 0.0},
+        "col_5": {"canonical": "Tz", "unit": "Nm", "scale": 1.0, "offset": 0.0}
+      },
+      "baseline_stats": {
+        "mean": [-0.08781468, 2.87523477, -2.56780679, 1.38751343, -0.05561264, -0.42809193],
+        "std": [2.27947243, 2.93016502, 3.43945677, 0.45721481, 0.35253484, 0.40728118]
+      }
+    }
+  }
+}

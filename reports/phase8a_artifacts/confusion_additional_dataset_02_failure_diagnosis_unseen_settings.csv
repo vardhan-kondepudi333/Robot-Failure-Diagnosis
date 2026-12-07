@@ -1,0 +1,11 @@
+,predicted: axis_friction,predicted: axis_weight,predicted: can_weight,predicted: collision_cable,predicted: collision_carton,predicted: collision_foam,predicted: lose_can,predicted: motor_commutation,predicted: normal_operation,predicted: wobbling_station
+true: axis_friction,20,0,0,0,0,0,0,0,19,0
+true: axis_weight,0,18,0,3,0,0,12,0,0,0
+true: can_weight,0,0,0,0,0,0,0,0,12,0
+true: collision_cable,3,0,0,0,0,4,0,0,0,0
+true: collision_carton,0,0,0,0,0,8,0,0,1,0
+true: collision_foam,11,0,0,0,0,0,0,0,8,0
+true: lose_can,0,0,0,0,0,0,18,0,0,0
+true: motor_commutation,0,0,0,0,0,0,0,14,0,0
+true: normal_operation,0,0,0,1,0,18,0,0,0,0
+true: wobbling_station,0,0,0,0,5,15,0,0,0,0

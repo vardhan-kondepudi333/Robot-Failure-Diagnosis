@@ -1,0 +1,17 @@
+{
+  "dataset_name": "LP1",
+  "original_records": 88,
+  "clean_records": 88,
+  "quarantined_records_count": 0,
+  "missing_values": 0,
+  "infinite_values": 0,
+  "constant_features_count": 0,
+  "constant_feature_indices": [],
+  "unique_classes": 4,
+  "classes": [
+    "collision",
+    "fr_collision",
+    "normal",
+    "obstruction"
+  ]
+}

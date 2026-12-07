@@ -1,0 +1,7 @@
+Dataset,Model,Nominal_Train_Pool,Anomaly_Test_Pool,Mean_Precision,Mean_Recall,Mean_FPR,Mean_FNR,Mean_ROC_AUC
+LP1,Isolation_Forest,21,67,0.9857,0.9846,0.04,0.0154,1.0
+LP1,One_Class_SVM,21,67,0.7795,1.0,0.91,0.0,1.0
+LP4,Isolation_Forest,24,93,0.981,0.9895,0.08,0.0105,1.0
+LP4,One_Class_SVM,24,93,0.8184,1.0,0.88,0.0,1.0
+LP5,Isolation_Forest,44,118,0.9763,0.9489,0.0667,0.0511,0.9878
+LP5,One_Class_SVM,44,118,0.8039,1.0,0.6639,0.0,0.9906

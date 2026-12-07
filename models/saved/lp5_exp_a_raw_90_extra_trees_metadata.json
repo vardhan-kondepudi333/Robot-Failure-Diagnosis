@@ -1,0 +1,22 @@
+{
+  "model_name": "Extra_Trees",
+  "dataset_name": "LP5",
+  "feature_set_name": "Exp_A_Raw_90",
+  "feature_count": 90,
+  "classes": [
+    "bottom_collision",
+    "bottom_obstruction",
+    "collision_in_part",
+    "collision_in_tool",
+    "normal"
+  ],
+  "metrics": {
+    "model_name": "Extra_Trees",
+    "feature_set": "Exp_A_Raw_90",
+    "feature_file": "features_raw.npy",
+    "f1_macro": 0.7412535751142563,
+    "balanced_acc": 0.7584444444444445,
+    "accuracy": 0.7893939393939393
+  },
+  "file_path": "models/saved\\lp5_exp_a_raw_90_extra_trees.joblib"
+}

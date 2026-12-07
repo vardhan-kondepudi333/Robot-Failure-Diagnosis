@@ -1,0 +1,18 @@
+{
+  "dataset_name": "LP2",
+  "original_records": 47,
+  "clean_records": 47,
+  "quarantined_records_count": 0,
+  "missing_values": 0,
+  "infinite_values": 0,
+  "constant_features_count": 0,
+  "constant_feature_indices": [],
+  "unique_classes": 5,
+  "classes": [
+    "back_col",
+    "front_col",
+    "left_col",
+    "normal",
+    "right_col"
+  ]
+}

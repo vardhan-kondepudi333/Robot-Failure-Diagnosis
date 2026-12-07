@@ -1,0 +1,5 @@
+true_label,collision,fr_collision,normal,obstruction
+collision,85,0,0,0
+fr_collision,0,75,0,5
+normal,1,0,104,0
+obstruction,0,7,1,162

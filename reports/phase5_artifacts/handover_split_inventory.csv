@@ -1,0 +1,4 @@
+split,sensor_archive,label_files,trials_with_sensor_files,labels_with_sensor_files,labels_missing_sensor_files,sensor_trials_missing_labels,trials_missing_required_streams
+training,sample_training_set.tar.gz,337,2,2,335,0,0
+val,val_set.tar.gz,101,101,101,0,0,0
+test,test_set.tar.gz,151,151,151,0,0,0

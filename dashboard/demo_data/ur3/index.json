@@ -1,0 +1,1368 @@
+{
+  "dataset_id": "additional_dataset_01",
+  "source": "ur3_cobotops.zip, training and validation cycles",
+  "time_column": "time_s",
+  "time_unit": "s from the first cached row (source timestamps, about 1 Hz)",
+  "channels": [
+    "Current_J0",
+    "Current_J1",
+    "Current_J2",
+    "Current_J3",
+    "Current_J4",
+    "Current_J5",
+    "Speed_J0",
+    "Speed_J1",
+    "Speed_J2",
+    "Speed_J3",
+    "Speed_J4",
+    "Speed_J5",
+    "Tool_current"
+  ],
+  "units": "Units are not documented by the source.",
+  "samples": [
+    {
+      "sample_id": "cycle_1",
+      "cycle": 1,
+      "partition": "train",
+      "rows": 39,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_2",
+      "cycle": 2,
+      "partition": "train",
+      "rows": 46,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_3",
+      "cycle": 3,
+      "partition": "train",
+      "rows": 26,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_4",
+      "cycle": 4,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_5",
+      "cycle": 5,
+      "partition": "train",
+      "rows": 27,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_6",
+      "cycle": 6,
+      "partition": "train",
+      "rows": 39,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_7",
+      "cycle": 7,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_8",
+      "cycle": 8,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_9",
+      "cycle": 9,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_10",
+      "cycle": 10,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_11",
+      "cycle": 11,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_12",
+      "cycle": 12,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_13",
+      "cycle": 13,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_14",
+      "cycle": 14,
+      "partition": "train",
+      "rows": 28,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_15",
+      "cycle": 15,
+      "partition": "train",
+      "rows": 23,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_16",
+      "cycle": 16,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_17",
+      "cycle": 17,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_18",
+      "cycle": 18,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_19",
+      "cycle": 19,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_20",
+      "cycle": 20,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_21",
+      "cycle": 21,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_22",
+      "cycle": 22,
+      "partition": "train",
+      "rows": 36,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_23",
+      "cycle": 23,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_24",
+      "cycle": 24,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_25",
+      "cycle": 25,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_26",
+      "cycle": 26,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_27",
+      "cycle": 27,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_28",
+      "cycle": 28,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_29",
+      "cycle": 29,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_30",
+      "cycle": 30,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_31",
+      "cycle": 31,
+      "partition": "train",
+      "rows": 23,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_32",
+      "cycle": 32,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_33",
+      "cycle": 33,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_34",
+      "cycle": 34,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_35",
+      "cycle": 35,
+      "partition": "train",
+      "rows": 29,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_36",
+      "cycle": 36,
+      "partition": "train",
+      "rows": 33,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_37",
+      "cycle": 37,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_38",
+      "cycle": 38,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_39",
+      "cycle": 39,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_40",
+      "cycle": 40,
+      "partition": "train",
+      "rows": 29,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_41",
+      "cycle": 41,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_42",
+      "cycle": 42,
+      "partition": "train",
+      "rows": 80,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_43",
+      "cycle": 43,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_44",
+      "cycle": 44,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_45",
+      "cycle": 45,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_46",
+      "cycle": 46,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_47",
+      "cycle": 47,
+      "partition": "train",
+      "rows": 23,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_48",
+      "cycle": 48,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_49",
+      "cycle": 49,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_50",
+      "cycle": 50,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_51",
+      "cycle": 51,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_52",
+      "cycle": 52,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_53",
+      "cycle": 53,
+      "partition": "train",
+      "rows": 52,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_54",
+      "cycle": 54,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_55",
+      "cycle": 55,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_56",
+      "cycle": 56,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_57",
+      "cycle": 57,
+      "partition": "train",
+      "rows": 49,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_58",
+      "cycle": 58,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_59",
+      "cycle": 59,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_60",
+      "cycle": 60,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_61",
+      "cycle": 61,
+      "partition": "train",
+      "rows": 22,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_62",
+      "cycle": 62,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_63",
+      "cycle": 63,
+      "partition": "train",
+      "rows": 40,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_64",
+      "cycle": 64,
+      "partition": "train",
+      "rows": 25,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_65",
+      "cycle": 65,
+      "partition": "train",
+      "rows": 22,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_66",
+      "cycle": 66,
+      "partition": "train",
+      "rows": 26,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_67",
+      "cycle": 67,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_68",
+      "cycle": 68,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_69",
+      "cycle": 69,
+      "partition": "train",
+      "rows": 33,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_70",
+      "cycle": 70,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_71",
+      "cycle": 71,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_72",
+      "cycle": 72,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_73",
+      "cycle": 73,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_75",
+      "cycle": 75,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_76",
+      "cycle": 76,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_77",
+      "cycle": 77,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_78",
+      "cycle": 78,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_79",
+      "cycle": 79,
+      "partition": "train",
+      "rows": 41,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_80",
+      "cycle": 80,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_81",
+      "cycle": 81,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_82",
+      "cycle": 82,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_83",
+      "cycle": 83,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_84",
+      "cycle": 84,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_85",
+      "cycle": 85,
+      "partition": "train",
+      "rows": 41,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_86",
+      "cycle": 86,
+      "partition": "train",
+      "rows": 29,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_87",
+      "cycle": 87,
+      "partition": "train",
+      "rows": 29,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_88",
+      "cycle": 88,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_89",
+      "cycle": 89,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_90",
+      "cycle": 90,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_91",
+      "cycle": 91,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_92",
+      "cycle": 92,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_93",
+      "cycle": 93,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_94",
+      "cycle": 94,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_95",
+      "cycle": 95,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_96",
+      "cycle": 96,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_97",
+      "cycle": 97,
+      "partition": "train",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_98",
+      "cycle": 98,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_99",
+      "cycle": 99,
+      "partition": "train",
+      "rows": 101,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_100",
+      "cycle": 100,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_101",
+      "cycle": 101,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_102",
+      "cycle": 102,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_103",
+      "cycle": 103,
+      "partition": "train",
+      "rows": 66,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_104",
+      "cycle": 104,
+      "partition": "train",
+      "rows": 11,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_105",
+      "cycle": 105,
+      "partition": "train",
+      "rows": 23,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_106",
+      "cycle": 106,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_107",
+      "cycle": 107,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_108",
+      "cycle": 108,
+      "partition": "train",
+      "rows": 56,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_109",
+      "cycle": 109,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_110",
+      "cycle": 110,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_111",
+      "cycle": 111,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_112",
+      "cycle": 112,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_113",
+      "cycle": 113,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_114",
+      "cycle": 114,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_115",
+      "cycle": 115,
+      "partition": "train",
+      "rows": 52,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_116",
+      "cycle": 116,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_117",
+      "cycle": 117,
+      "partition": "train",
+      "rows": 28,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_118",
+      "cycle": 118,
+      "partition": "train",
+      "rows": 39,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_119",
+      "cycle": 119,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_120",
+      "cycle": 120,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_121",
+      "cycle": 121,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_122",
+      "cycle": 122,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_123",
+      "cycle": 123,
+      "partition": "train",
+      "rows": 23,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_124",
+      "cycle": 124,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_125",
+      "cycle": 125,
+      "partition": "train",
+      "rows": 23,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_126",
+      "cycle": 126,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_127",
+      "cycle": 127,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_128",
+      "cycle": 128,
+      "partition": "train",
+      "rows": 28,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_150",
+      "cycle": 150,
+      "partition": "train",
+      "rows": 78,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_151",
+      "cycle": 151,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_152",
+      "cycle": 152,
+      "partition": "train",
+      "rows": 30,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_153",
+      "cycle": 153,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_154",
+      "cycle": 154,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_155",
+      "cycle": 155,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_156",
+      "cycle": 156,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_157",
+      "cycle": 157,
+      "partition": "train",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_158",
+      "cycle": 158,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_159",
+      "cycle": 159,
+      "partition": "train",
+      "rows": 32,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_160",
+      "cycle": 160,
+      "partition": "train",
+      "rows": 25,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_161",
+      "cycle": 161,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_162",
+      "cycle": 162,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_163",
+      "cycle": 163,
+      "partition": "train",
+      "rows": 53,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_164",
+      "cycle": 164,
+      "partition": "train",
+      "rows": 30,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_165",
+      "cycle": 165,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_166",
+      "cycle": 166,
+      "partition": "train",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_167",
+      "cycle": 167,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_168",
+      "cycle": 168,
+      "partition": "val",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_169",
+      "cycle": 169,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_170",
+      "cycle": 170,
+      "partition": "val",
+      "rows": 56,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_171",
+      "cycle": 171,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_172",
+      "cycle": 172,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_173",
+      "cycle": 173,
+      "partition": "val",
+      "rows": 30,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_174",
+      "cycle": 174,
+      "partition": "val",
+      "rows": 28,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_175",
+      "cycle": 175,
+      "partition": "val",
+      "rows": 44,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_176",
+      "cycle": 176,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_177",
+      "cycle": 177,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_178",
+      "cycle": 178,
+      "partition": "val",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_179",
+      "cycle": 179,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_180",
+      "cycle": 180,
+      "partition": "val",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_181",
+      "cycle": 181,
+      "partition": "val",
+      "rows": 23,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_182",
+      "cycle": 182,
+      "partition": "val",
+      "rows": 27,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_183",
+      "cycle": 183,
+      "partition": "val",
+      "rows": 47,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_184",
+      "cycle": 184,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_185",
+      "cycle": 185,
+      "partition": "val",
+      "rows": 53,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_186",
+      "cycle": 186,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_188",
+      "cycle": 188,
+      "partition": "val",
+      "rows": 49,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_189",
+      "cycle": 189,
+      "partition": "val",
+      "rows": 23,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_190",
+      "cycle": 190,
+      "partition": "val",
+      "rows": 27,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_191",
+      "cycle": 191,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_192",
+      "cycle": 192,
+      "partition": "val",
+      "rows": 29,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_193",
+      "cycle": 193,
+      "partition": "val",
+      "rows": 27,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_194",
+      "cycle": 194,
+      "partition": "val",
+      "rows": 29,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_195",
+      "cycle": 195,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_196",
+      "cycle": 196,
+      "partition": "val",
+      "rows": 28,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_197",
+      "cycle": 197,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_198",
+      "cycle": 198,
+      "partition": "val",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_199",
+      "cycle": 199,
+      "partition": "val",
+      "rows": 27,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_200",
+      "cycle": 200,
+      "partition": "val",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_201",
+      "cycle": 201,
+      "partition": "val",
+      "rows": 39,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_202",
+      "cycle": 202,
+      "partition": "val",
+      "rows": 24,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_203",
+      "cycle": 203,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_204",
+      "cycle": 204,
+      "partition": "val",
+      "rows": 47,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_205",
+      "cycle": 205,
+      "partition": "val",
+      "rows": 25,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_206",
+      "cycle": 206,
+      "partition": "val",
+      "rows": 27,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_207",
+      "cycle": 207,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_208",
+      "cycle": 208,
+      "partition": "val",
+      "rows": 23,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_209",
+      "cycle": 209,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_210",
+      "cycle": 210,
+      "partition": "val",
+      "rows": 58,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_211",
+      "cycle": 211,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_212",
+      "cycle": 212,
+      "partition": "val",
+      "rows": 28,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_213",
+      "cycle": 213,
+      "partition": "val",
+      "rows": 24,
+      "label": "no event flag in cycle"
+    },
+    {
+      "sample_id": "cycle_214",
+      "cycle": 214,
+      "partition": "val",
+      "rows": 49,
+      "label": "event in cycle"
+    },
+    {
+      "sample_id": "cycle_215",
+      "cycle": 215,
+      "partition": "val",
+      "rows": 40,
+      "label": "event in cycle"
+    }
+  ]
+}

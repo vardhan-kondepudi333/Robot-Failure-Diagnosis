@@ -1,0 +1,54 @@
+{
+  "dataset_id": "additional_dataset_05",
+  "source": "ME-AD.zip operation 1050, cleaned with me_ad.clean_recording",
+  "time_column": "sample_index",
+  "time_unit": "sample index after cleaning (about 281 Hz; removed read-error samples make time irregular)",
+  "channels": [
+    "tau_1",
+    "tau_2",
+    "tau_3",
+    "tau_4",
+    "tau_5",
+    "tau_6",
+    "dq_1",
+    "dq_2",
+    "dq_3",
+    "dq_4",
+    "dq_5",
+    "dq_6",
+    "ddq_1",
+    "ddq_2",
+    "ddq_3",
+    "ddq_4",
+    "ddq_5",
+    "ddq_6"
+  ],
+  "units": "tau in Nm (direction-corrected), dq in rad/s, ddq in rad/s2, as documented by the source.",
+  "note": "Faulty cycles are part of every official test split and are not cached.",
+  "samples": [
+    {
+      "sample_id": "1050_cycle_0",
+      "partition": "train",
+      "label": "healthy",
+      "rows": 1323
+    },
+    {
+      "sample_id": "1050_cycle_10",
+      "partition": "train",
+      "label": "healthy",
+      "rows": 1323
+    },
+    {
+      "sample_id": "1050_cycle_19",
+      "partition": "train",
+      "label": "healthy",
+      "rows": 1323
+    },
+    {
+      "sample_id": "1050_cycle_25",
+      "partition": "val",
+      "label": "healthy",
+      "rows": 1323
+    }
+  ]
+}

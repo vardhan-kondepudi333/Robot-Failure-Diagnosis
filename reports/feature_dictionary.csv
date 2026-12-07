@@ -1,0 +1,123 @@
+feature_name,group,channel,formula,physical_meaning,calculation_method,units,reason_for_inclusion
+Fx_mean,Statistical,Fx,mu = sum(x) / 15,Fx Central sensor tendency,Arithmetic mean of 15 samples,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_std,Statistical,Fx,sigma = sqrt(sum(x - mu)^2 / 15),Fx Signal dispersion / noise level,Standard deviation,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_var,Statistical,Fx,sigma^2,Fx Second central moment / dynamic spread,Signal variance,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_min,Statistical,Fx,min(x),Fx Peak negative shock excursion,Minimum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_max,Statistical,Fx,max(x),Fx Peak positive impact excursion,Maximum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_median,Statistical,Fx,median(x),Fx Robust central tendency,Median value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_range,Statistical,Fx,max(x) - min(x),Fx Total dynamic excursion breadth,Peak-to-peak range,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_rms,Statistical,Fx,sqrt(mean(x^2)),Fx Quadratic signal power,Root mean square,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_p2p,Statistical,Fx,max(x) - min(x),Fx Transient swing magnitude,Peak-to-peak amplitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_skew,Statistical,Fx,E[(x - mu)^3] / sigma^3,Fx Asymmetry of force distribution,Sample skewness,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_kurt,Statistical,Fx,E[(x - mu)^4] / sigma^4 - 3,Fx Tailedness / impulsive outlier presence,Sample excess kurtosis,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_energy,Statistical,Fx,sum(x^2),Fx Cumulative work / energy proxy,Total discrete signal energy,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_diff_mean,Statistical,Fx,mean(x[t] - x[t-1]),Fx Average directional rate of change,Mean of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_diff_std,Statistical,Fx,std(x[t] - x[t-1]),Fx Jerkiness / high-frequency vibration,Std of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fx_max_abs,Statistical,Fx,max(|x|),Fx Maximum shock magnitude regardless of sign,Maximum absolute magnitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_mean,Statistical,Fy,mu = sum(x) / 15,Fy Central sensor tendency,Arithmetic mean of 15 samples,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_std,Statistical,Fy,sigma = sqrt(sum(x - mu)^2 / 15),Fy Signal dispersion / noise level,Standard deviation,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_var,Statistical,Fy,sigma^2,Fy Second central moment / dynamic spread,Signal variance,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_min,Statistical,Fy,min(x),Fy Peak negative shock excursion,Minimum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_max,Statistical,Fy,max(x),Fy Peak positive impact excursion,Maximum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_median,Statistical,Fy,median(x),Fy Robust central tendency,Median value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_range,Statistical,Fy,max(x) - min(x),Fy Total dynamic excursion breadth,Peak-to-peak range,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_rms,Statistical,Fy,sqrt(mean(x^2)),Fy Quadratic signal power,Root mean square,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_p2p,Statistical,Fy,max(x) - min(x),Fy Transient swing magnitude,Peak-to-peak amplitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_skew,Statistical,Fy,E[(x - mu)^3] / sigma^3,Fy Asymmetry of force distribution,Sample skewness,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_kurt,Statistical,Fy,E[(x - mu)^4] / sigma^4 - 3,Fy Tailedness / impulsive outlier presence,Sample excess kurtosis,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_energy,Statistical,Fy,sum(x^2),Fy Cumulative work / energy proxy,Total discrete signal energy,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_diff_mean,Statistical,Fy,mean(x[t] - x[t-1]),Fy Average directional rate of change,Mean of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_diff_std,Statistical,Fy,std(x[t] - x[t-1]),Fy Jerkiness / high-frequency vibration,Std of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fy_max_abs,Statistical,Fy,max(|x|),Fy Maximum shock magnitude regardless of sign,Maximum absolute magnitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_mean,Statistical,Fz,mu = sum(x) / 15,Fz Central sensor tendency,Arithmetic mean of 15 samples,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_std,Statistical,Fz,sigma = sqrt(sum(x - mu)^2 / 15),Fz Signal dispersion / noise level,Standard deviation,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_var,Statistical,Fz,sigma^2,Fz Second central moment / dynamic spread,Signal variance,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_min,Statistical,Fz,min(x),Fz Peak negative shock excursion,Minimum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_max,Statistical,Fz,max(x),Fz Peak positive impact excursion,Maximum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_median,Statistical,Fz,median(x),Fz Robust central tendency,Median value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_range,Statistical,Fz,max(x) - min(x),Fz Total dynamic excursion breadth,Peak-to-peak range,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_rms,Statistical,Fz,sqrt(mean(x^2)),Fz Quadratic signal power,Root mean square,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_p2p,Statistical,Fz,max(x) - min(x),Fz Transient swing magnitude,Peak-to-peak amplitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_skew,Statistical,Fz,E[(x - mu)^3] / sigma^3,Fz Asymmetry of force distribution,Sample skewness,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_kurt,Statistical,Fz,E[(x - mu)^4] / sigma^4 - 3,Fz Tailedness / impulsive outlier presence,Sample excess kurtosis,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_energy,Statistical,Fz,sum(x^2),Fz Cumulative work / energy proxy,Total discrete signal energy,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_diff_mean,Statistical,Fz,mean(x[t] - x[t-1]),Fz Average directional rate of change,Mean of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_diff_std,Statistical,Fz,std(x[t] - x[t-1]),Fz Jerkiness / high-frequency vibration,Std of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Fz_max_abs,Statistical,Fz,max(|x|),Fz Maximum shock magnitude regardless of sign,Maximum absolute magnitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_mean,Statistical,Tx,mu = sum(x) / 15,Tx Central sensor tendency,Arithmetic mean of 15 samples,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_std,Statistical,Tx,sigma = sqrt(sum(x - mu)^2 / 15),Tx Signal dispersion / noise level,Standard deviation,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_var,Statistical,Tx,sigma^2,Tx Second central moment / dynamic spread,Signal variance,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_min,Statistical,Tx,min(x),Tx Peak negative shock excursion,Minimum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_max,Statistical,Tx,max(x),Tx Peak positive impact excursion,Maximum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_median,Statistical,Tx,median(x),Tx Robust central tendency,Median value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_range,Statistical,Tx,max(x) - min(x),Tx Total dynamic excursion breadth,Peak-to-peak range,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_rms,Statistical,Tx,sqrt(mean(x^2)),Tx Quadratic signal power,Root mean square,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_p2p,Statistical,Tx,max(x) - min(x),Tx Transient swing magnitude,Peak-to-peak amplitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_skew,Statistical,Tx,E[(x - mu)^3] / sigma^3,Tx Asymmetry of force distribution,Sample skewness,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_kurt,Statistical,Tx,E[(x - mu)^4] / sigma^4 - 3,Tx Tailedness / impulsive outlier presence,Sample excess kurtosis,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_energy,Statistical,Tx,sum(x^2),Tx Cumulative work / energy proxy,Total discrete signal energy,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_diff_mean,Statistical,Tx,mean(x[t] - x[t-1]),Tx Average directional rate of change,Mean of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_diff_std,Statistical,Tx,std(x[t] - x[t-1]),Tx Jerkiness / high-frequency vibration,Std of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tx_max_abs,Statistical,Tx,max(|x|),Tx Maximum shock magnitude regardless of sign,Maximum absolute magnitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_mean,Statistical,Ty,mu = sum(x) / 15,Ty Central sensor tendency,Arithmetic mean of 15 samples,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_std,Statistical,Ty,sigma = sqrt(sum(x - mu)^2 / 15),Ty Signal dispersion / noise level,Standard deviation,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_var,Statistical,Ty,sigma^2,Ty Second central moment / dynamic spread,Signal variance,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_min,Statistical,Ty,min(x),Ty Peak negative shock excursion,Minimum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_max,Statistical,Ty,max(x),Ty Peak positive impact excursion,Maximum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_median,Statistical,Ty,median(x),Ty Robust central tendency,Median value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_range,Statistical,Ty,max(x) - min(x),Ty Total dynamic excursion breadth,Peak-to-peak range,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_rms,Statistical,Ty,sqrt(mean(x^2)),Ty Quadratic signal power,Root mean square,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_p2p,Statistical,Ty,max(x) - min(x),Ty Transient swing magnitude,Peak-to-peak amplitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_skew,Statistical,Ty,E[(x - mu)^3] / sigma^3,Ty Asymmetry of force distribution,Sample skewness,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_kurt,Statistical,Ty,E[(x - mu)^4] / sigma^4 - 3,Ty Tailedness / impulsive outlier presence,Sample excess kurtosis,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_energy,Statistical,Ty,sum(x^2),Ty Cumulative work / energy proxy,Total discrete signal energy,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_diff_mean,Statistical,Ty,mean(x[t] - x[t-1]),Ty Average directional rate of change,Mean of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_diff_std,Statistical,Ty,std(x[t] - x[t-1]),Ty Jerkiness / high-frequency vibration,Std of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Ty_max_abs,Statistical,Ty,max(|x|),Ty Maximum shock magnitude regardless of sign,Maximum absolute magnitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_mean,Statistical,Tz,mu = sum(x) / 15,Tz Central sensor tendency,Arithmetic mean of 15 samples,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_std,Statistical,Tz,sigma = sqrt(sum(x - mu)^2 / 15),Tz Signal dispersion / noise level,Standard deviation,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_var,Statistical,Tz,sigma^2,Tz Second central moment / dynamic spread,Signal variance,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_min,Statistical,Tz,min(x),Tz Peak negative shock excursion,Minimum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_max,Statistical,Tz,max(x),Tz Peak positive impact excursion,Maximum recorded value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_median,Statistical,Tz,median(x),Tz Robust central tendency,Median value,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_range,Statistical,Tz,max(x) - min(x),Tz Total dynamic excursion breadth,Peak-to-peak range,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_rms,Statistical,Tz,sqrt(mean(x^2)),Tz Quadratic signal power,Root mean square,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_p2p,Statistical,Tz,max(x) - min(x),Tz Transient swing magnitude,Peak-to-peak amplitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_skew,Statistical,Tz,E[(x - mu)^3] / sigma^3,Tz Asymmetry of force distribution,Sample skewness,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_kurt,Statistical,Tz,E[(x - mu)^4] / sigma^4 - 3,Tz Tailedness / impulsive outlier presence,Sample excess kurtosis,Dimensionless,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_energy,Statistical,Tz,sum(x^2),Tz Cumulative work / energy proxy,Total discrete signal energy,Counts^2,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_diff_mean,Statistical,Tz,mean(x[t] - x[t-1]),Tz Average directional rate of change,Mean of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_diff_std,Statistical,Tz,std(x[t] - x[t-1]),Tz Jerkiness / high-frequency vibration,Std of first differences,Counts/sample,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+Tz_max_abs,Statistical,Tz,max(|x|),Tz Maximum shock magnitude regardless of sign,Maximum absolute magnitude,Sensor counts,"Captures non-linear amplitude, dispersion, and impulse dynamics per channel"
+F_resultant_max,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",max_t sqrt(Fx^2 + Fy^2 + Fz^2),Peak 3D resultant force magnitude,Peak 3D resultant force magnitude,Sensor counts (invariant norm),Dimension-invariant mechanical shock peak
+F_resultant_mean,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",mean_t sqrt(Fx^2 + Fy^2 + Fz^2),Average 3D resultant force magnitude,Average 3D resultant force magnitude,Sensor counts (invariant norm),Baseline kinetic loading throughout observation
+F_resultant_std,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",std_t sqrt(Fx^2 + Fy^2 + Fz^2),Variation in resultant force,Variation in resultant force,Sensor counts (invariant norm),Fluctuation and instability of contact
+T_resultant_max,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",max_t sqrt(Tx^2 + Ty^2 + Tz^2),Peak 3D resultant torque magnitude,Peak 3D resultant torque magnitude,Sensor counts (invariant norm),Peak rotational moment shock
+T_resultant_mean,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",mean_t sqrt(Tx^2 + Ty^2 + Tz^2),Average 3D resultant torque,Average 3D resultant torque,Sensor counts (invariant norm),Baseline rotational resistance
+T_resultant_std,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",std_t sqrt(Tx^2 + Ty^2 + Tz^2),Variation in resultant torque,Variation in resultant torque,Sensor counts (invariant norm),Rotational vibration and binding instability
+F_kinetic_energy,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",sum_t (Fx^2 + Fy^2 + Fz^2),Total resultant force energy proxy,Total resultant force energy proxy,Sensor counts (invariant norm),Cumulative kinetic impact severity
+T_rotational_energy,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",sum_t (Tx^2 + Ty^2 + Tz^2),Total resultant torque energy proxy,Total resultant torque energy proxy,Sensor counts (invariant norm),Cumulative torsional stress energy
+peak_impact_magnitude,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",max_t |F_res[t] - F_res[t-1]|,Maximum single-step force change,Maximum single-step force change,Sensor counts (invariant norm),Discrete contact impulse / collision jerk
+cross_channel_moment_coupling,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",sum_t (Fx*Ty - Fy*Tx),Shear-moment cross product,Shear-moment cross product,Sensor counts (invariant norm),Mechanical levering cross-talk between shear forces and pitch moments
+vertical_force_dominance_ratio,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",sum(Fz^2) / sum(Fx^2 + Fy^2 + eps),Axial to lateral force ratio,Axial to lateral force ratio,Sensor counts (invariant norm),Indicates whether collision was strictly axial or lateral shear
+torsional_torque_ratio,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",sum(Tz^2) / sum(Tx^2 + Ty^2 + eps),Torsional yaw to bending ratio,Torsional yaw to bending ratio,Sensor counts (invariant norm),Indicates pure twisting vs wrist bending moments
+lateral_force_mean,Physics-Informed,"Spatial Invariant (Fx,Fy,Fz,Tx,Ty,Tz)",mean_t sqrt(Fx^2 + Fy^2),Average lateral shear force,Average lateral shear force,Sensor counts (invariant norm),Measures lateral misalignment resistance
+Fx_temporal_slope,Time-Series,Fx,"polyfit(t, ch, 1)[0]",Linear force/torque drift rate along Fx,First-order polynomial fit over 15 sample steps,Counts/sample,Detects sustained force build-up (obstruction) vs instantaneous pulse (collision)
+Fx_early_late_delta,Time-Series,Fx,mean(ch[10:]) - mean(ch[:5]),Post-impact relaxation or force escalation in Fx,Difference between final 5 steps and initial 5 steps,Sensor counts,Separates elastic bounce from locked binding
+Fx_zero_crossings,Time-Series,Fx,sum(sign_change),Oscillation count across zero baseline for Fx,Count of discrete sign inversions,Count,Quantifies high-frequency mechanical ringing
+Fy_temporal_slope,Time-Series,Fy,"polyfit(t, ch, 1)[0]",Linear force/torque drift rate along Fy,First-order polynomial fit over 15 sample steps,Counts/sample,Detects sustained force build-up (obstruction) vs instantaneous pulse (collision)
+Fy_early_late_delta,Time-Series,Fy,mean(ch[10:]) - mean(ch[:5]),Post-impact relaxation or force escalation in Fy,Difference between final 5 steps and initial 5 steps,Sensor counts,Separates elastic bounce from locked binding
+Fy_zero_crossings,Time-Series,Fy,sum(sign_change),Oscillation count across zero baseline for Fy,Count of discrete sign inversions,Count,Quantifies high-frequency mechanical ringing
+Fz_temporal_slope,Time-Series,Fz,"polyfit(t, ch, 1)[0]",Linear force/torque drift rate along Fz,First-order polynomial fit over 15 sample steps,Counts/sample,Detects sustained force build-up (obstruction) vs instantaneous pulse (collision)
+Fz_early_late_delta,Time-Series,Fz,mean(ch[10:]) - mean(ch[:5]),Post-impact relaxation or force escalation in Fz,Difference between final 5 steps and initial 5 steps,Sensor counts,Separates elastic bounce from locked binding
+Fz_zero_crossings,Time-Series,Fz,sum(sign_change),Oscillation count across zero baseline for Fz,Count of discrete sign inversions,Count,Quantifies high-frequency mechanical ringing
+Tx_temporal_slope,Time-Series,Tx,"polyfit(t, ch, 1)[0]",Linear force/torque drift rate along Tx,First-order polynomial fit over 15 sample steps,Counts/sample,Detects sustained force build-up (obstruction) vs instantaneous pulse (collision)
+Tx_early_late_delta,Time-Series,Tx,mean(ch[10:]) - mean(ch[:5]),Post-impact relaxation or force escalation in Tx,Difference between final 5 steps and initial 5 steps,Sensor counts,Separates elastic bounce from locked binding
+Tx_zero_crossings,Time-Series,Tx,sum(sign_change),Oscillation count across zero baseline for Tx,Count of discrete sign inversions,Count,Quantifies high-frequency mechanical ringing
+Ty_temporal_slope,Time-Series,Ty,"polyfit(t, ch, 1)[0]",Linear force/torque drift rate along Ty,First-order polynomial fit over 15 sample steps,Counts/sample,Detects sustained force build-up (obstruction) vs instantaneous pulse (collision)
+Ty_early_late_delta,Time-Series,Ty,mean(ch[10:]) - mean(ch[:5]),Post-impact relaxation or force escalation in Ty,Difference between final 5 steps and initial 5 steps,Sensor counts,Separates elastic bounce from locked binding
+Ty_zero_crossings,Time-Series,Ty,sum(sign_change),Oscillation count across zero baseline for Ty,Count of discrete sign inversions,Count,Quantifies high-frequency mechanical ringing
+Tz_temporal_slope,Time-Series,Tz,"polyfit(t, ch, 1)[0]",Linear force/torque drift rate along Tz,First-order polynomial fit over 15 sample steps,Counts/sample,Detects sustained force build-up (obstruction) vs instantaneous pulse (collision)
+Tz_early_late_delta,Time-Series,Tz,mean(ch[10:]) - mean(ch[:5]),Post-impact relaxation or force escalation in Tz,Difference between final 5 steps and initial 5 steps,Sensor counts,Separates elastic bounce from locked binding
+Tz_zero_crossings,Time-Series,Tz,sum(sign_change),Oscillation count across zero baseline for Tz,Count of discrete sign inversions,Count,Quantifies high-frequency mechanical ringing
+F_resultant_temporal_slope,Time-Series,F_res,"polyfit(t, F_res, 1)[0]",Rate of total contact force escalation or decay,Linear slope of resultant force vector,Counts/sample,Identifies whether total contact force is intensifying

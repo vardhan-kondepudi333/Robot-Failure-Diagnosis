@@ -1,0 +1,14 @@
+dataset_id,task,algorithm,params,val_macro_f1,val_balanced_accuracy
+additional_dataset_01,grip_lost,Random_Forest,"{""min_samples_leaf"": 5}",0.7531260302086187,0.7226065391894537
+additional_dataset_01,grip_lost,Gradient_Boosting,"{""learning_rate"": 0.1}",0.7383289356703431,0.7726049076551589
+additional_dataset_01,grip_lost,Extra_Trees,"{""min_samples_leaf"": 5}",0.7281638549244183,0.7711691574756901
+additional_dataset_01,grip_lost,Extra_Trees,"{""min_samples_leaf"": 1}",0.7276474769012082,0.6583730340011748
+additional_dataset_01,grip_lost,Random_Forest,"{""min_samples_leaf"": 1}",0.7236425728322251,0.6580140964563075
+additional_dataset_01,grip_lost,Gradient_Boosting,"{""learning_rate"": 0.05}",0.7201312292039841,0.8314543496704301
+additional_dataset_01,grip_lost,SVM_RBF,"{""C"": 10.0}",0.7154648863827787,0.7998760033935913
+additional_dataset_01,grip_lost,KNN,"{""n_neighbors"": 5}",0.7014626513373381,0.6860030672844744
+additional_dataset_01,grip_lost,KNN,"{""n_neighbors"": 15}",0.6279555649215763,0.5883965280950205
+additional_dataset_01,grip_lost,SVM_RBF,"{""C"": 1.0}",0.6168702773595287,0.8608709130065915
+additional_dataset_01,grip_lost,Logistic_Regression,"{""C"": 10.0}",0.5152467566556003,0.7874110813809306
+additional_dataset_01,grip_lost,Logistic_Regression,"{""C"": 1.0}",0.5109099489467588,0.7838217059322587
+additional_dataset_01,grip_lost,Logistic_Regression,"{""C"": 0.1}",0.5098654209765321,0.801882790576258

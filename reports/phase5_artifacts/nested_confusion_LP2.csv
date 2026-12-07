@@ -1,0 +1,6 @@
+true_label,back_col,front_col,left_col,normal,right_col
+back_col,11,11,10,1,2
+front_col,8,8,11,0,3
+left_col,5,8,20,9,3
+normal,0,1,6,92,1
+right_col,0,3,8,2,12

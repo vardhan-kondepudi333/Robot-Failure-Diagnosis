@@ -1,0 +1,14 @@
+\begin{table*}[!t]\centering\caption{RQ1: served classifiers under the leakage-aware protocol (frozen). 95\% bootstrap CIs over test trials or groups; UCI values are pooled nested-CV.}\label{tab:baseline}
+\small\setlength{\tabcolsep}{6pt}\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}llllcc@{}}\toprule Data & Task & Model & Eval. & Macro F1 & 95\% CI\\\midrule
+UCI & LP1 & Extra Trees & nested CV & 0.968 & [0.924, 0.998] \\
+UCI & LP2 & Grad. Boosting & nested CV & 0.486 & [0.343, 0.576] \\
+UCI & LP3 & Grad. Boosting & nested CV & 0.667 & [0.494, 0.778] \\
+UCI & LP4 & Extra Trees & nested CV & 0.948 & [0.900, 0.982] \\
+UCI & LP5 & Random Forest & nested CV & 0.733 & [0.684, 0.772] \\
+Handover & outcome & Hist. GB & test & 0.487 & [0.402, 0.565] \\
+UR3 CobotOps & grip lost & Random Forest & test & 0.597 & [0.513, 0.688] \\
+UR3 CobotOps & protective stop & Grad. Boosting & test & 0.756 & [0.711, 0.802] \\
+voraus-AD & failure diagnosis & Random Forest & test, unseen settings & 0.300 & [0.119, 0.337] \\
+KUKA LWR4+ & contact classification & Random Forest & test & 0.989 & [0.984, 0.993] \\
+AURSAD & screw failure diagnosis & Logistic Reg. & test & 0.494 & [0.376, 0.553] \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table*}

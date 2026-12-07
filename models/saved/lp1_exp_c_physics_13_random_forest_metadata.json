@@ -1,0 +1,21 @@
+{
+  "model_name": "Random_Forest",
+  "dataset_name": "LP1",
+  "feature_set_name": "Exp_C_Physics_13",
+  "feature_count": 13,
+  "classes": [
+    "collision",
+    "fr_collision",
+    "normal",
+    "obstruction"
+  ],
+  "metrics": {
+    "model_name": "Random_Forest",
+    "feature_set": "Exp_C_Physics_13",
+    "feature_file": "features_physics.npy",
+    "f1_macro": 0.9642857142857142,
+    "balanced_acc": 0.9678571428571429,
+    "accuracy": 0.9666666666666668
+  },
+  "file_path": "models/saved\\lp1_exp_c_physics_13_random_forest.joblib"
+}

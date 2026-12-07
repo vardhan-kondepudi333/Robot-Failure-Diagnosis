@@ -1,0 +1,4 @@
+partition,sensor_archive,archive_read_status,label_records,sensor_recordings,valid_sensor_records,labels_without_sensors,sensors_without_labels,records_with_errors,records_with_warnings
+training,training_set.tar.gz,COMPLETE,337,337,327,0,0,10,1
+val,val_set.tar.gz,COMPLETE,101,101,100,0,0,1,1
+test,test_set.tar.gz,COMPLETE,151,151,148,0,0,3,10

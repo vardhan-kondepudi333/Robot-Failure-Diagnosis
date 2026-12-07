@@ -1,0 +1,6 @@
+task,algorithm,representation,heldout_permutation_importance,tree_importance,shap,top_feature,top_feature_drop
+LP1,Extra_Trees,combined_122,Evaluated on 5 held-out group folds,Evaluated on the final fitted model.,TreeSHAP on training records of the final model (descriptive).,Fz_median,0.010989010989010995
+LP2,Gradient_Boosting,combined_122,Evaluated on 5 held-out group folds,Evaluated on the final fitted model.,NOT EVALUATED: TreeSHAP is not applied to GradientBoostingClassifier in this project.,lateral_force_mean,0.16019285991785992
+LP3,Gradient_Boosting,combined_122,Evaluated on 5 held-out group folds,Evaluated on the final fitted model.,NOT EVALUATED: TreeSHAP is not applied to GradientBoostingClassifier in this project.,lateral_force_mean,0.14401256613756616
+LP4,Extra_Trees,statistical_90,Evaluated on 5 held-out group folds,Evaluated on the final fitted model.,TreeSHAP on training records of the final model (descriptive).,Fz_p2p,0.009923195084485404
+LP5,Random_Forest,combined_122,Evaluated on 5 held-out group folds,Evaluated on the final fitted model.,TreeSHAP on training records of the final model (descriptive).,Fy_diff_mean,0.022430766756463317

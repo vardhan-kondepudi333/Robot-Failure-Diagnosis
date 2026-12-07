@@ -1,0 +1,7 @@
+task,method,reproduced_recall,reported_recall,reproduced_fpr,reported_fpr,reproduced_roc_auc,reported_roc_auc,reproduced_within_0_0001
+LP1,Isolation_Forest,0.9846153846153847,0.9846,0.04,0.04,1.0,1.0,True
+LP1,One_Class_SVM,1.0,1.0,0.9099999999999999,0.91,1.0,1.0,True
+LP4,Isolation_Forest,0.9894736842105264,0.9895,0.08,0.08,1.0,1.0,True
+LP4,One_Class_SVM,1.0,1.0,0.8800000000000001,0.88,1.0,1.0,True
+LP5,Isolation_Forest,0.9489130434782609,0.9489,0.06666666666666667,0.0667,0.987842190016103,0.9878,True
+LP5,One_Class_SVM,1.0,1.0,0.663888888888889,0.6639,0.9906199677938808,0.9906,True

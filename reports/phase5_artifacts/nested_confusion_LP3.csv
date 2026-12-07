@@ -1,0 +1,5 @@
+true_label,lost,moved,ok,slightly_moved
+lost,8,4,2,1
+moved,3,57,3,12
+ok,0,1,93,6
+slightly_moved,0,20,6,19

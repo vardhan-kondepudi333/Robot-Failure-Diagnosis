@@ -1,0 +1,7 @@
+dataset_id,task,signals,clean_macro_f1,worst_signal,worst_drop,median_drop,signals_with_drop_over_0_05
+additional_dataset_01,grip_lost,13,0.5971506646551479,Current_J1,0.10454512553172762,0.01342831117816179,3
+additional_dataset_01,protective_stop,13,0.755642442698347,Current_J2,0.23458455677811152,0.014352571405677805,2
+additional_dataset_02,failure_diagnosis_known_settings,130,0.9746882061190826,supply_voltage_6,0.16308761811143635,0.0,5
+additional_dataset_02,failure_diagnosis_unseen_settings,130,0.30038275584206287,supply_voltage_6,0.081106463506947,0.0,3
+additional_dataset_03,contact_classification,7,0.9888790200248337,joint7,0.11426037339033368,-0.00016315094530416907,1
+additional_dataset_04,screw_failure_diagnosis,21,0.49436487800443796,actual_TCP_force_2,0.2719898673941332,0.010230051025288511,3

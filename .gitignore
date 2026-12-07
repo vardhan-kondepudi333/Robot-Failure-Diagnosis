@@ -1,0 +1,22 @@
+# Large data: download from the public sources listed in the report; verify with data/metadata/checksums.json
+data/raw/
+data/processed/
+*.tar.gz
+*.zip
+*.h5
+*.parquet
+!dashboard/demo_data/**/*.parquet
+robot+execution+failures/
+robot_health_intelligence_inspection/
+# Local, temporary and environment files
+scratch/
+backups/
+_incoming/
+logs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+submission/

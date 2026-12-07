@@ -1,0 +1,14 @@
+dataset_id,task,algorithm,params,val_macro_f1,val_balanced_accuracy
+additional_dataset_02,failure_diagnosis_unseen_settings,Random_Forest,"{""min_samples_leaf"": 1}",0.5428073769838601,0.6002005653519988
+additional_dataset_02,failure_diagnosis_unseen_settings,Extra_Trees,"{""min_samples_leaf"": 1}",0.5424495723752291,0.5919616652501946
+additional_dataset_02,failure_diagnosis_unseen_settings,Extra_Trees,"{""min_samples_leaf"": 5}",0.5400863061878637,0.5893186359144743
+additional_dataset_02,failure_diagnosis_unseen_settings,Random_Forest,"{""min_samples_leaf"": 5}",0.516863989512047,0.5702005653519989
+additional_dataset_02,failure_diagnosis_unseen_settings,Gradient_Boosting,"{""learning_rate"": 0.1}",0.4944565758041562,0.5286883138875984
+additional_dataset_02,failure_diagnosis_unseen_settings,Gradient_Boosting,"{""learning_rate"": 0.05}",0.48764214813606993,0.5228059609464218
+additional_dataset_02,failure_diagnosis_unseen_settings,Logistic_Regression,"{""C"": 10.0}",0.4119300820876215,0.44916255409469674
+additional_dataset_02,failure_diagnosis_unseen_settings,Logistic_Regression,"{""C"": 0.1}",0.39297635291537725,0.4548249656868995
+additional_dataset_02,failure_diagnosis_unseen_settings,Logistic_Regression,"{""C"": 1.0}",0.3700600940804925,0.41750825014437754
+additional_dataset_02,failure_diagnosis_unseen_settings,SVM_RBF,"{""C"": 1.0}",0.3239549875247052,0.3909405263276319
+additional_dataset_02,failure_diagnosis_unseen_settings,SVM_RBF,"{""C"": 10.0}",0.3139990830477898,0.37362731709647024
+additional_dataset_02,failure_diagnosis_unseen_settings,KNN,"{""n_neighbors"": 5}",0.2586728630846277,0.26846322310640436
+additional_dataset_02,failure_diagnosis_unseen_settings,KNN,"{""n_neighbors"": 15}",0.1667948717948718,0.18222761398324472

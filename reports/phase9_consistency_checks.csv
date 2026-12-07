@@ -1,0 +1,77 @@
+check,source_value,documents_containing_value,status
+UCI LP1 nested macro F1,0.968,9,PASS
+UCI LP1 CI low,0.924,3,PASS
+UCI LP1 CI high,0.998,8,PASS
+UCI LP2 nested macro F1,0.486,8,PASS
+UCI LP2 CI low,0.343,3,PASS
+UCI LP2 CI high,0.576,3,PASS
+UCI LP3 nested macro F1,0.667,4,PASS
+UCI LP3 CI low,0.494,11,PASS
+UCI LP3 CI high,0.778,3,PASS
+UCI LP4 nested macro F1,0.948,6,PASS
+UCI LP4 CI low,0.900,3,PASS
+UCI LP4 CI high,0.982,3,PASS
+UCI LP5 nested macro F1,0.733,4,PASS
+UCI LP5 CI low,0.684,2,PASS
+UCI LP5 CI high,0.772,2,PASS
+Handover test macro F1,0.487,8,PASS
+Handover test accuracy,0.500,6,PASS
+Handover usable test trials,148,7,PASS
+Handover within_HSR macro F1,0.518,2,PASS
+Handover within_Kinova macro F1,0.529,2,PASS
+Handover cross_HSR_to_Kinova_no_adaptation macro F1,0.134,1,PASS
+Handover cross_Kinova_to_HSR_target_normalised macro F1,0.371,1,PASS
+cross-robot diff cross_HSR_to_Kinova_no_adaptation,-0.395,5,PASS
+cross-robot diff cross_HSR_to_Kinova_target_normalised,-0.399,10,PASS
+cross-robot diff cross_Kinova_to_HSR_no_adaptation,-0.241,6,PASS
+cross-robot diff cross_Kinova_to_HSR_target_normalised,-0.147,8,PASS
+grip_lost test macro F1,0.597,8,PASS
+grip_lost CI low,0.513,5,PASS
+grip_lost validation macro F1,0.753,2,PASS
+protective_stop test macro F1,0.756,5,PASS
+protective_stop CI low,0.711,4,PASS
+protective_stop validation macro F1,0.782,1,PASS
+failure_diagnosis_unseen_settings test macro F1,0.300,13,PASS
+failure_diagnosis_unseen_settings CI low,0.119,8,PASS
+failure_diagnosis_unseen_settings validation macro F1,0.543,1,PASS
+failure_diagnosis_known_settings test macro F1,0.975,11,PASS
+failure_diagnosis_known_settings CI low,0.825,2,PASS
+failure_diagnosis_known_settings validation macro F1,0.946,1,PASS
+contact_classification test macro F1,0.989,9,PASS
+contact_classification CI low,0.984,6,PASS
+contact_classification validation macro F1,0.992,1,PASS
+screw_failure_diagnosis test macro F1,0.494,11,PASS
+screw_failure_diagnosis CI low,0.376,4,PASS
+screw_failure_diagnosis validation macro F1,0.519,2,PASS
+additional_dataset_01 abnormal_state IF ROC-AUC,0.583,6,PASS
+additional_dataset_01 abnormal_state IF recall,0.106,4,PASS
+additional_dataset_02 anomaly_detection IF ROC-AUC,0.720,5,PASS
+additional_dataset_02 anomaly_detection IF recall,0.674,3,PASS
+additional_dataset_04 anomaly_detection IF ROC-AUC,0.660,6,PASS
+additional_dataset_04 anomaly_detection IF recall,0.049,7,PASS
+additional_dataset_05 official_task_1 IF ROC-AUC,1.000,7,PASS
+additional_dataset_05 official_task_1 IF recall,1.000,7,PASS
+additional_dataset_05 official_task_2 IF ROC-AUC,0.067,7,PASS
+additional_dataset_05 official_task_2 IF recall,1.000,7,PASS
+additional_dataset_05 official_task_3 IF ROC-AUC,0.719,5,PASS
+additional_dataset_05 official_task_3 IF recall,0.020,4,PASS
+additional_dataset_05 official_task_4 IF ROC-AUC,0.612,7,PASS
+additional_dataset_05 official_task_4 IF recall,0.920,1,PASS
+additional_dataset_05 official_task_5 IF ROC-AUC,0.433,2,PASS
+additional_dataset_05 official_task_5 IF recall,1.000,7,PASS
+additional_dataset_05 official_task_6 IF ROC-AUC,0.162,2,PASS
+additional_dataset_05 official_task_6 IF recall,1.000,7,PASS
+additional_dataset_05 official_task_7 IF ROC-AUC,0.822,4,PASS
+additional_dataset_05 official_task_7 IF recall,0.220,3,PASS
+UCI LP1 anomaly FPR,0.038,3,PASS
+UCI LP1 anomaly ROC-AUC,1.000,7,PASS
+UCI LP2 anomaly FPR,0.080,5,PASS
+UCI LP2 anomaly ROC-AUC,0.990,2,PASS
+UCI LP4 anomaly FPR,0.075,2,PASS
+UCI LP4 anomaly ROC-AUC,0.998,8,PASS
+UCI LP5 anomaly FPR,0.045,2,PASS
+UCI LP5 anomaly ROC-AUC,0.984,6,PASS
+UR3/UR3e domain ROC-AUC,0.998,8,PASS
+screw_failure_diagnosis top signal actual_TCP_force,0.287,5,PASS
+failure_diagnosis_unseen_settings top signal supply_voltage,0.186,5,PASS
+Handover top signal T_magnitude,0.194,5,PASS

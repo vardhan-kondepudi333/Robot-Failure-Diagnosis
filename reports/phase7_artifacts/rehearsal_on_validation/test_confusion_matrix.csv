@@ -1,0 +1,5 @@
+,predicted: success,predicted: no approach,predicted: no grasp or release,predicted: drop
+true: success,8,0,4,13
+true: no approach,0,14,11,1
+true: no grasp or release,0,5,20,0
+true: drop,2,5,0,17

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Comparative Machine Learning-Based Robot Failure Diagnosis Across Heterogeneous Robotic Datasets: A Leakage-Aware Evaluation"
+type: software
+authors:
+  - family-names: "SURNAME"
+    given-names: "GIVEN NAMES"
+    affiliation: "COLLEGE / DEPARTMENT"
+version: "11.0"
+date-released: "2026-12-02"
+keywords:
+  - robot failure diagnosis
+  - anomaly detection
+  - data leakage
+  - domain adaptation
+  - conformal prediction
+abstract: "Leakage-aware evaluation of classical machine learning for diagnosing recorded robot execution failures on seven public datasets, with cross-robot adaptation, calibration and conformal prediction sets, and a Streamlit dashboard. Diagnosis of recorded data only; no failure prognosis or live robot monitoring."

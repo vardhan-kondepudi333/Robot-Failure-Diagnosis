@@ -1,0 +1,6 @@
+Dataset,Original_Records,Clean_Records,Quarantined_Records,Features,Classes_Count,Classes,Unique_Sensor_Groups,Status
+LP1,88,88,0,90,4,collision; fr_collision; normal; obstruction,88,Verified & Clean
+LP2,47,47,0,90,5,back_col; front_col; left_col; normal; right_col,46,Verified & Clean
+LP3,47,47,0,90,4,lost; moved; ok; slightly_moved,46,Verified & Clean
+LP4,117,117,0,90,3,collision; normal; obstruction,116,Verified & Clean
+LP5,164,162,2,90,5,bottom_collision; bottom_obstruction; collision_in_part; collision_in_tool; normal,161,Verified & Clean

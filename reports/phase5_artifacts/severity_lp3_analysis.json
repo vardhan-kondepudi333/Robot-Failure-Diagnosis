@@ -1,0 +1,103 @@
+{
+  "ordinal_tests": {
+    "displaced_only_n_groups": 23,
+    "displaced_only_spearman_rho": 0.4514469490716345,
+    "displaced_only_permutation_p_one_sided": 0.014799260036998151,
+    "unit_of_analysis": "overlap group (group mean)",
+    "n_groups": 43,
+    "groups_per_class": {
+      "ok": 20,
+      "slightly_moved": 8,
+      "moved": 12,
+      "lost": 3
+    },
+    "spearman_rho": 0.8537795479578187,
+    "spearman_ci95": [
+      0.7727567091187927,
+      0.8958775386791145
+    ],
+    "spearman_permutation_p_one_sided": 4.999750012499375e-05,
+    "kendall_tau_b": 0.6999004484218947,
+    "jonckheere_J": 569.0,
+    "jonckheere_permutation_p_one_sided": 0.0001999600079984003,
+    "group_means_in_order": {
+      "ok": 1.9222050486957012,
+      "slightly_moved": 4.12825762106719,
+      "moved": 7.7978696752172825,
+      "lost": 7.4659089481385505
+    },
+    "group_medians_in_order": {
+      "ok": 1.8937787505545087,
+      "slightly_moved": 3.2683348087511233,
+      "moved": 7.058615078796064,
+      "lost": 7.985386145621317
+    },
+    "observed_means_strictly_increasing": false,
+    "observed_medians_strictly_increasing": true,
+    "bootstrap_samples_with_all_classes": 4753,
+    "bootstrap_probability_means_strictly_increasing": 0.42730906795707974,
+    "lost_minus_moved_mean_difference": -0.3319607270787319,
+    "lost_minus_moved_ci95": [
+      -4.26234709923698,
+      2.8024191264268015
+    ]
+  },
+  "lost_vs_moved": {
+    "moved_records": 15,
+    "lost_records": 3,
+    "moved_mean": 7.715800154478235,
+    "lost_mean": 7.4659089481385505,
+    "moved_median": 6.607479689104945,
+    "lost_median": 7.985386145621317,
+    "moved_sd": 5.3888199781805275,
+    "lost_sd": 1.6564314746521178,
+    "lost_values": [
+      5.612,
+      7.9854,
+      8.8003
+    ],
+    "moved_top_values": [
+      21.4305,
+      14.5275,
+      14.5275,
+      9.347
+    ],
+    "moved_top_records": [
+      "LP3_021",
+      "LP3_033",
+      "LP3_034",
+      "LP3_023"
+    ],
+    "moved_records_above_lost_max": 4,
+    "moved_mean_without_top_1": 6.736180394320383,
+    "moved_mean_without_top_2": 6.136850766750693,
+    "moved_mean_without_top_3": 5.437632867919386,
+    "moved_term_means": {
+      "force_term": 1.0045429220396802,
+      "squared_force_term": 0.8489103999999998,
+      "torque_term": 5.862346832438553
+    },
+    "lost_term_means": {
+      "force_term": 1.1236100482198863,
+      "squared_force_term": 0.7190059999999999,
+      "torque_term": 5.623292899918664
+    },
+    "moved_term_share_of_index": {
+      "force_term": 0.13019296792655335,
+      "squared_force_term": 0.11002234155939017,
+      "torque_term": 0.7597846905140563
+    },
+    "lost_term_share_of_index": {
+      "force_term": 0.15049876123925032,
+      "squared_force_term": 0.09630521949765639,
+      "torque_term": 0.7531960192630933
+    }
+  },
+  "constant_sensitivity": {
+    "draws": 2000,
+    "spearman_rho_median": 0.8567724274722137,
+    "spearman_rho_p05": 0.8515146661631414,
+    "spearman_rho_p95": 0.8617996561700421,
+    "fraction_draws_means_strictly_increasing": 0.0505
+  }
+}

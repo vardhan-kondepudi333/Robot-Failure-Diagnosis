@@ -1,0 +1,30 @@
+\begin{table*}[!t]\centering\caption{Pre-declared family of 27 paired tests (5000 bootstrap resamples each). Estimate = system A $-$ system B (macro F1, ECE or ROC-AUC). Holm--Bonferroni adjustment over the whole family, $\alpha=0.05$.}\label{tab:tests}
+\scriptsize\setlength{\tabcolsep}{2.5pt}\resizebox{\textwidth}{!}{\begin{tabular}{@{}lp{9.2cm}cccccc@{}}\toprule ID & Comparison & Est. & 95\% CI & $p$ & $p_{\text{Holm}}$ & Sig.\\\midrule
+A1 & HSR$\rightarrow$Kinova: 32 labelled Kinova trials (pooled) vs zero-label pooled transfer & +0.358 & [+0.249, +0.452] & 0.0004 & 0.0108 & \textbf{yes} \\
+A2 & Kinova$\rightarrow$HSR: 8 labelled HSR trials (per-robot scaling) vs zero-label & +0.086 & [+0.007, +0.158] & 0.0328 & 0.2951 & no \\
+A3 & HSR$\rightarrow$Kinova, zero labels: CORAL vs no alignment & +0.103 & [+0.017, +0.196] & 0.0200 & 0.2496 & no \\
+A4 & HSR$\rightarrow$Kinova: all Kinova trials + HSR data vs Phase 7 within-Kinova model & +0.043 & [-0.103, +0.175] & 0.5527 & 1.0000 & no \\
+A5 & HSR$\rightarrow$Kinova: 32 labelled Kinova trials (pooled) vs Phase 7 within-Kinova model & -0.037 & [-0.151, +0.066] & 0.4803 & 1.0000 & no \\
+B-LP1-MiniRocket & UCI LP1: MiniRocket vs Phase 5 feature-based nested CV & -0.050 & [-0.103, -0.010] & 0.0076 & 0.1140 & no \\
+B-LP1-MultiRocket & UCI LP1: MultiRocket vs Phase 5 feature-based nested CV & -0.030 & [-0.079, +0.014] & 0.1840 & 1.0000 & no \\
+B-LP2-MiniRocket & UCI LP2: MiniRocket vs Phase 5 feature-based nested CV & +0.053 & [-0.058, +0.154] & 0.3519 & 1.0000 & no \\
+B-LP2-MultiRocket & UCI LP2: MultiRocket vs Phase 5 feature-based nested CV & +0.002 & [-0.103, +0.118] & 0.9350 & 1.0000 & no \\
+B-LP3-MiniRocket & UCI LP3: MiniRocket vs Phase 5 feature-based nested CV & -0.206 & [-0.315, -0.043] & 0.0044 & 0.0704 & no \\
+B-LP3-MultiRocket & UCI LP3: MultiRocket vs Phase 5 feature-based nested CV & -0.216 & [-0.362, -0.083] & 0.0004 & 0.0108 & \textbf{yes} \\
+B-LP4-MiniRocket & UCI LP4: MiniRocket vs Phase 5 feature-based nested CV & -0.032 & [-0.079, +0.003] & 0.0784 & 0.6271 & no \\
+B-LP4-MultiRocket & UCI LP4: MultiRocket vs Phase 5 feature-based nested CV & -0.066 & [-0.131, -0.010] & 0.0192 & 0.2496 & no \\
+B-LP5-MiniRocket & UCI LP5: MiniRocket vs Phase 5 feature-based nested CV & -0.061 & [-0.115, -0.010] & 0.0148 & 0.2072 & no \\
+B-LP5-MultiRocket & UCI LP5: MultiRocket vs Phase 5 feature-based nested CV & -0.058 & [-0.111, -0.009] & 0.0240 & 0.2496 & no \\
+C-outcome & handover:outcome: ECE after temperature scaling vs raw (negative = better) & -0.152 & [-0.162, -0.054] & 0.0024 & 0.0408 & \textbf{yes} \\
+C-grip\_lost & additional\_dataset\_01:grip\_lost: ECE after temperature scaling vs raw (negative = better) & -0.010 & [-0.022, -0.002] & 0.0220 & 0.2496 & no \\
+C-protective\_stop & additional\_dataset\_01:protective\_stop: ECE after temperature scaling vs raw (negative = better) & -0.015 & [-0.018, -0.012] & 0.0004 & 0.0108 & \textbf{yes} \\
+C-failure\_diagnosis\_unseen\_settings & additional\_dataset\_02:failure\_diagnosis\_unseen\_settings: ECE after temperature scaling vs raw (negative = better) & +0.082 & [-0.025, +0.162] & 0.1384 & 0.9686 & no \\
+C-contact\_classification & additional\_dataset\_03:contact\_classification: ECE after temperature scaling vs raw (negative = better) & -0.069 & [-0.071, -0.067] & 0.0004 & 0.0108 & \textbf{yes} \\
+C-screw\_failure\_diagnosis & additional\_dataset\_04:screw\_failure\_diagnosis: ECE after temperature scaling vs raw (negative = better) & -0.186 & [-0.221, -0.100] & 0.0004 & 0.0108 & \textbf{yes} \\
+F-k1 & voraus-AD: 1 labelled sample(s) per class from the new settings vs frozen model & +0.082 & [+0.067, +0.095] & 0.0004 & 0.0108 & \textbf{yes} \\
+F-k5 & voraus-AD: 5 labelled sample(s) per class from the new settings vs frozen model & +0.466 & [+0.440, +0.480] & 0.0004 & 0.0108 & \textbf{yes} \\
+G-task2 & ME-AD task 2: frozen detector re-standardised with 10 healthy new-operation cycles vs unchanged (ROC-AUC) & +0.975 & [+0.941, +0.997] & 0.0004 & 0.0108 & \textbf{yes} \\
+G-task4 & ME-AD task 4: frozen detector re-standardised with 10 healthy new-operation cycles vs unchanged (ROC-AUC) & +0.104 & [-0.045, +0.255] & 0.1764 & 1.0000 & no \\
+G-task5 & ME-AD task 5: frozen detector re-standardised with 10 healthy new-operation cycles vs unchanged (ROC-AUC) & +0.358 & [+0.181, +0.531] & 0.0008 & 0.0144 & \textbf{yes} \\
+G-task6 & ME-AD task 6: frozen detector re-standardised with 10 healthy new-operation cycles vs unchanged (ROC-AUC) & +0.599 & [+0.472, +0.721] & 0.0004 & 0.0108 & \textbf{yes} \\
+\bottomrule\end{tabular}}\end{table*}

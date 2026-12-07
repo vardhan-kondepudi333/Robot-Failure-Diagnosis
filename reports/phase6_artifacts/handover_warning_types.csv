@@ -1,0 +1,4 @@
+partition,warning,trials
+test,wrench and video end times differ,10
+training,wrench_ts.npy,1
+val,undocumented stream i3d_kinetics_flow_old.npy,1

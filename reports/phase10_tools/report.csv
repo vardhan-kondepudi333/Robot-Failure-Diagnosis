@@ -1,0 +1,17 @@
+item,value
+Prediction ID,99f21229b2
+Timestamp,2026-11-21T18:25:25+00:00
+Status,NORMAL
+1. Project,Intelligent Robot Health Monitoring and Failure Prognosis Using Machine Learning
+2. Dataset,UCI Robot Execution Failures (uci_robot_execution_failures)
+3. Robot platform,Not named in documentation
+4. Task,LP1 - LP1 - failures in approach to grasp position
+5. Input validation,"VALID (Demonstration sample: LP1_000 (Phase 5 training record, recorded label: normal)). Checks: Dataset identifier: PASS; Task: PASS; Robot platform: PASS; Sensor dimensions: PASS; Feature order: PASS; Missing values: PASS"
+6. Predicted failure category,normal
+7. Prediction confidence,1.0000 - classifier probability (not calibrated). Nested-CV recall for this class: 0.990.
+8. Anomaly result,"NORMAL: score 0.5325, threshold 0.5435 (Isolation_Forest (Phase 5, combined_122 features); validation false-positive rate 0.038)"
+9. Severity index,0.8422 (EXPERIMENTAL; Within normal reference range; 5th percentile of normal reference)
+10. Important sensor features,Fx_diff_std (+0.005); Fy_diff_std (+0.005); Fy_range (+0.005); Fy_std (+0.005); Fy_kurt (+0.005) Method: Occlusion: change in the predicted-class probability when one feature is replaced by the normal-training median (Phase 5 engine).
+11. Model information,LP1-Extra_Trees-combined_122-6e8c9092965f | algorithm Extra_Trees | preprocessing feature_engineering.corrected_features.extract_features (inside the Phase 5 RobotHealthEngine)
+12. Interpretation,"The Extra_Trees model assigned this recorded window to 'normal' with an uncalibrated confidence of 1.000. The Isolation_Forest (Phase 5, combined_122 features) anomaly score was 0.5325 against a threshold of 0.5435, so the input is labelled NORMAL. The experimental abnormality severity index was 0.842 (within normal reference range; 5th percentile of the task's normal reference records). It is a dimensionless index, not a measure of physical damage. Overall status: NORMAL. Classifier and validated anomaly detector agree that the window is normal. This result describes a recorded execution and does not predict future failures."
+13. Limitations,"Small dataset. Post-failure windows only. Uncalibrated sensor counts. This software analyses recorded robot sensor data. It is not connected to a live robot, does not stream telemetry and does not predict future failures or remaining useful life. Feature importance shows model dependence, not physical causation."

@@ -1,0 +1,183 @@
+{
+  "note": "Phase 11 post-hoc calibrators. Frozen models are unchanged; apply temperature to log-probabilities, then include class c when 1 - p_c <= mondrian_qhat[c] (class-conditional, served) or <= conformal_qhat (marginal, reported only).",
+  "models": {
+    "handover_failure_detection:outcome_classification": {
+      "temperature": 1.8531828803863324,
+      "conformal_alpha": 0.1,
+      "conformal_qhat": 0.8896938532399917,
+      "mondrian_qhat": [
+        0.9726097269448217,
+        0.9196021226037959,
+        0.8534029029093142,
+        0.8896938532399917
+      ],
+      "classes": [
+        "success",
+        "no approach",
+        "no grasp or release",
+        "drop"
+      ],
+      "per_class_coverage": {
+        "success": 0.7804878048780488,
+        "no approach": 0.9117647058823529,
+        "no grasp or release": 0.8,
+        "drop": 1.0
+      },
+      "mondrian_per_class_coverage": {
+        "success": 1.0,
+        "no approach": 0.9705882352941176,
+        "no grasp or release": 0.7714285714285715,
+        "drop": 1.0
+      }
+    },
+    "additional_dataset_01:grip_lost": {
+      "temperature": 0.4695139949220811,
+      "conformal_alpha": 0.1,
+      "conformal_qhat": 0.08127305995282041,
+      "mondrian_qhat": [
+        0.056521417773988,
+        0.99695662596817
+      ],
+      "classes": [
+        "0",
+        "1"
+      ],
+      "per_class_coverage": {
+        "0": 0.9241266375545851,
+        "1": 0.05454545454545454
+      },
+      "mondrian_per_class_coverage": {
+        "0": 0.9088427947598253,
+        "1": 0.6727272727272727
+      }
+    },
+    "additional_dataset_01:protective_stop": {
+      "temperature": 1.6996201988163435,
+      "conformal_alpha": 0.1,
+      "conformal_qhat": 0.04284442730378424,
+      "mondrian_qhat": [
+        0.02811384996509947,
+        0.9630627628943741
+      ],
+      "classes": [
+        "0",
+        "1"
+      ],
+      "per_class_coverage": {
+        "0": 0.9139966273187183,
+        "1": 0.027777777777777776
+      },
+      "mondrian_per_class_coverage": {
+        "0": 0.8724002248454188,
+        "1": 0.8333333333333334
+      }
+    },
+    "additional_dataset_02:failure_diagnosis_unseen_settings": {
+      "temperature": 10.940673993289698,
+      "conformal_alpha": 0.1,
+      "conformal_qhat": 0.9729516217458405,
+      "mondrian_qhat": [
+        0.8638571828363304,
+        0.8909145290526107,
+        0.8877863682553236,
+        0.8865541628839594,
+        0.8983000147563729,
+        0.8875496562650614,
+        0.8972627031148517,
+        0.8208016003521335,
+        0.9819794066375559,
+        0.8823103614785961
+      ],
+      "classes": [
+        "axis_friction",
+        "axis_weight",
+        "can_weight",
+        "collision_cable",
+        "collision_carton",
+        "collision_foam",
+        "lose_can",
+        "motor_commutation",
+        "normal_operation",
+        "wobbling_station"
+      ],
+      "per_class_coverage": {
+        "axis_friction": 1.0,
+        "axis_weight": 1.0,
+        "can_weight": 1.0,
+        "collision_cable": 1.0,
+        "collision_carton": 1.0,
+        "collision_foam": 1.0,
+        "lose_can": 1.0,
+        "motor_commutation": 1.0,
+        "normal_operation": 1.0,
+        "wobbling_station": 1.0
+      },
+      "mondrian_per_class_coverage": {
+        "axis_friction": 0.46153846153846156,
+        "axis_weight": 0.8787878787878788,
+        "can_weight": 1.0,
+        "collision_cable": 0.14285714285714285,
+        "collision_carton": 1.0,
+        "collision_foam": 1.0,
+        "lose_can": 1.0,
+        "motor_commutation": 1.0,
+        "normal_operation": 1.0,
+        "wobbling_station": 0.0
+      }
+    },
+    "additional_dataset_03:contact_classification": {
+      "temperature": 0.4490567363643073,
+      "conformal_alpha": 0.1,
+      "conformal_qhat": 0.02691093506552067,
+      "mondrian_qhat": [
+        0.005753305982111767,
+        0.057022907215926066,
+        0.0002496651193918398
+      ],
+      "classes": [
+        "accidental_collision",
+        "free_motion",
+        "intentional_contact"
+      ],
+      "per_class_coverage": {
+        "accidental_collision": 0.9639705882352941,
+        "free_motion": 0.6439606741573034,
+        "intentional_contact": 0.9856490541422048
+      },
+      "mondrian_per_class_coverage": {
+        "accidental_collision": 0.8875,
+        "free_motion": 0.7777387640449438,
+        "intentional_contact": 0.9282452707110241
+      }
+    },
+    "additional_dataset_04:screw_failure_diagnosis": {
+      "temperature": 3.360122747935417,
+      "conformal_alpha": 0.1,
+      "conformal_qhat": 0.8207310438156128,
+      "mondrian_qhat": [
+        0.8962126970291138,
+        0.9743585586547852,
+        0.42072242498397827,
+        0.7718979716300964
+      ],
+      "classes": [
+        "damaged_screw",
+        "extra_component",
+        "missing_screw",
+        "normal"
+      ],
+      "per_class_coverage": {
+        "damaged_screw": 0.7692307692307693,
+        "extra_component": 0.7,
+        "missing_screw": 0.9428571428571428,
+        "normal": 0.9223744292237442
+      },
+      "mondrian_per_class_coverage": {
+        "damaged_screw": 0.9230769230769231,
+        "extra_component": 1.0,
+        "missing_screw": 0.9428571428571428,
+        "normal": 0.8584474885844748
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+﻿python : D:\robot+execution+failures (2)\additional_datasets\voraus_ad.py:59: PerformanceWarning: DataFrame is highly 
+fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider 
+joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = 
+frame.copy()`
+At line:1 char:302
++ ... catch {} } }; python -m additional_datasets.verification 2>&1 | Out-F ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\robot+execut...= frame.copy()`:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  table = pd.concat([table, info], axis=1).reset_index().copy()
+              dataset_id                                             stage  seconds  peak_python_memory_mb  rows_saved  rows_rebuilt  features  features_reproduced
+0  additional_dataset_01                  load, clean and extract features     5.34                  19.45        7355          7355        39                 True
+1  additional_dataset_02                         load and extract features    27.20                  97.79        2122          2122       650                 True
+2  additional_dataset_03            load, deduplicate and extract features   160.02                  17.06       28641         28641        56                 True
+3  additional_dataset_04            load, deduplicate and extract features    11.95                 624.50        1500          1500       105                 True
+4  additional_dataset_05  parse, clean and extract Task 1 (480 recordings)     5.57                  55.43         120           120        48                 True
+               dataset_id                               task               kind  reported_macro_f1  recomputed_macro_f1  reproduced refit_predictions_identical  reported_roc_auc  recomputed_roc_auc
+0   additional_dataset_01                          grip_lost     classification              0.597                0.597        True                        True               NaN                 NaN
+1   additional_dataset_01                    protective_stop     classification              0.756                0.756        True                        True               NaN                 NaN
+2   additional_dataset_02  failure_diagnosis_unseen_settings     classification              0.300                0.300        True                        True               NaN                 NaN
+3   additional_dataset_02   failure_diagnosis_known_settings     classification              0.975                0.975        True                        True               NaN                 NaN
+4   additional_dataset_03             contact_classification     classification              0.989                0.989        True                        True               NaN                 NaN
+5   additional_dataset_04            screw_failure_diagnosis     classification              0.494                0.494        True                        True               NaN                 NaN
+6   additional_dataset_01                     abnormal_state  anomaly_detection                NaN                  NaN        True                         NaN             0.583               0.583
+7   additional_dataset_02                  anomaly_detection  anomaly_detection                NaN                  NaN        True                         NaN             0.720               0.720
+8   additional_dataset_04                  anomaly_detection  anomaly_detection                NaN                  NaN        True                         NaN             0.660               0.660
+9   additional_dataset_05                    official_task_1  anomaly_detection                NaN                  NaN        True                         NaN             1.000               1.000
+10  additional_dataset_05                    official_task_2  anomaly_detection                NaN                  NaN        True                         NaN             0.067               0.067
+11  additional_dataset_05                    official_task_3  anomaly_detection                NaN                  NaN        True                         NaN             0.719               0.719
+12  additional_dataset_05                    official_task_4  anomaly_detection                NaN                  NaN        True                         NaN             0.612               0.612
+13  additional_dataset_05                    official_task_5  anomaly_detection                NaN                  NaN        True                         NaN             0.433               0.433
+14  additional_dataset_05                    official_task_6  anomaly_detection                NaN                  NaN        True                         NaN             0.162               0.162
+15  additional_dataset_05                    official_task_7  anomaly_detection                NaN                  NaN        True                         NaN             0.822               0.822
+{
+  "kuka_window_overlap": {
+    "consecutive_pairs_checked": 28638,
+    "pairs_sharing_an_exact_32_sample_sequence": 1,
+    "overlapping_pairs_crossing_partitions": 0
+  },
+  "test_rows_matching_a_training_row": {
+    "additional_dataset_02": 0,
+    "additional_dataset_03": 0,
+    "additional_dataset_04": 0,
+    "additional_dataset_05": 0
+  },
+  "imputer_fitted_on_training_rows_only": {
+    "additional_dataset_01/grip_lost": true,
+    "additional_dataset_01/protective_stop": true,
+    "additional_dataset_02/failure_diagnosis_unseen_settings": true,
+    "additional_dataset_02/failure_diagnosis_known_settings": true,
+    "additional_dataset_03/contact_classification": true,
+    "additional_dataset_04/screw_failure_diagnosis": true
+  }
+}
+               dataset_id                               task                     signal  macro_f1_drop     sd
+1   additional_dataset_01                          grip_lost                 Current_J1          0.154  0.028
+2   additional_dataset_01                          grip_lost                 Current_J2          0.120  0.037
+11  additional_dataset_01                          grip_lost                   Speed_J5          0.103  0.026
+15  additional_dataset_01                    protective_stop                 Current_J2          0.131  0.029
+24  additional_dataset_01                    protective_stop                   Speed_J5          0.098  0.018
+18  additional_dataset_01                    protective_stop                 Current_J5          0.057  0.017
+43  additional_dataset_02  failure_diagnosis_unseen_settings             supply_voltage          0.186  0.019
+50  additional_dataset_02  failure_diagnosis_unseen_settings            torque_sensor_b          0.079  0.021
+49  additional_dataset_02  failure_diagnosis_unseen_settings            torque_sensor_a          0.073  0.004
+54  additional_dataset_03             contact_classification                     joint4          0.132  0.004
+57  additional_dataset_03             contact_classification                     joint7          0.131  0.005
+53  additional_dataset_03             contact_classification                     joint3          0.060  0.004
+58  additional_dataset_04            screw_failure_diagnosis           actual_TCP_force          0.287  0.008
+59  additional_dataset_04            screw_failure_diagnosis             actual_current          0.098  0.008
+61  additional_dataset_04            screw_failure_diagnosis  actual_tool_accelerometer          0.051  0.013

@@ -1,0 +1,6 @@
+task,raw_records,clean_records,quarantined_records,raw_exact_conflict_sequences,clean_exact_conflict_sequences,exact_hash_groups,overlap_groups,overlap_groups_with_mixed_labels
+LP1,88,88,0,0,0,88,81,0
+LP2,47,47,0,0,0,46,43,1
+LP3,47,47,0,0,0,46,43,0
+LP4,117,117,0,0,0,116,93,3
+LP5,164,162,2,1,0,161,135,5

@@ -1,0 +1,90 @@
+{
+  "dataset_id": "additional_dataset_03",
+  "source": "cls/ctc/fre joint CSV files, training partition windows",
+  "time_column": "time_ms",
+  "time_unit": "ms (1 kHz, as documented by the source)",
+  "channels": [
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "joint7"
+  ],
+  "units": "External joint torque in Nm, as documented by the source.",
+  "samples": [
+    {
+      "sample_id": "fre_0",
+      "partition": "train",
+      "label": "free_motion",
+      "rows": 1024
+    },
+    {
+      "sample_id": "fre_1",
+      "partition": "train",
+      "label": "free_motion",
+      "rows": 1024
+    },
+    {
+      "sample_id": "fre_2",
+      "partition": "train",
+      "label": "free_motion",
+      "rows": 1024
+    },
+    {
+      "sample_id": "fre_3",
+      "partition": "train",
+      "label": "free_motion",
+      "rows": 1024
+    },
+    {
+      "sample_id": "cls_0",
+      "partition": "train",
+      "label": "accidental_collision",
+      "rows": 1024
+    },
+    {
+      "sample_id": "cls_1",
+      "partition": "train",
+      "label": "accidental_collision",
+      "rows": 1024
+    },
+    {
+      "sample_id": "cls_2",
+      "partition": "train",
+      "label": "accidental_collision",
+      "rows": 1024
+    },
+    {
+      "sample_id": "cls_3",
+      "partition": "train",
+      "label": "accidental_collision",
+      "rows": 1024
+    },
+    {
+      "sample_id": "ctc_0",
+      "partition": "train",
+      "label": "intentional_contact",
+      "rows": 1024
+    },
+    {
+      "sample_id": "ctc_1",
+      "partition": "train",
+      "label": "intentional_contact",
+      "rows": 1024
+    },
+    {
+      "sample_id": "ctc_2",
+      "partition": "train",
+      "label": "intentional_contact",
+      "rows": 1024
+    },
+    {
+      "sample_id": "ctc_3",
+      "partition": "train",
+      "label": "intentional_contact",
+      "rows": 1024
+    }
+  ]
+}

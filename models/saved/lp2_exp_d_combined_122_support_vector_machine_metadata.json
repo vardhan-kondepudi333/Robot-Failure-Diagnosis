@@ -1,0 +1,22 @@
+{
+  "model_name": "Support_Vector_Machine",
+  "dataset_name": "LP2",
+  "feature_set_name": "Exp_D_Combined_122",
+  "feature_count": 122,
+  "classes": [
+    "back_col",
+    "front_col",
+    "left_col",
+    "normal",
+    "right_col"
+  ],
+  "metrics": {
+    "model_name": "Support_Vector_Machine",
+    "feature_set": "Exp_D_Combined_122",
+    "feature_file": "features_combined.npy",
+    "f1_macro": 0.4853737373737374,
+    "balanced_acc": 0.5399999999999999,
+    "accuracy": 0.6377777777777778
+  },
+  "file_path": "models/saved\\lp2_exp_d_combined_122_support_vector_machine.joblib"
+}

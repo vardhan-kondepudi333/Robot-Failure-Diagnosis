@@ -1,0 +1,7 @@
+experiment,status,reason
+Same-robot cross-dataset performance,NOT SUPPORTED,"No two datasets use the same robot. UR3 and UR3e are related models, and their failure labels do not match."
+Different-robot failure transfer,NOT SUPPORTED,No failure category is shared between any two robots across these datasets.
+"Sensor-domain difference, UR3 and UR3e joint current",COMPLETED,"Measured on normal operation only, using one instantaneous sample per second."
+Failure-category compatibility,COMPLETED,Reviewed across all datasets. No category has a matching definition.
+Feature distribution shift,COMPLETED,Measured for the only pair with a shared signal type.
+Performance degradation across platforms,NOT SUPPORTED,"This needs one failure task with labels on at least two platforms. Handover is the only such task, and Phase 7 already reports that result."

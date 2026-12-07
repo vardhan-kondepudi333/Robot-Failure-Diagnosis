@@ -1,0 +1,223 @@
+{
+  "models": [
+    {
+      "dataset_id": "additional_dataset_01",
+      "task": "grip_lost",
+      "dataset_version": "4fd5f34f266a",
+      "model_path": "models/saved/phase8a/additional_dataset_01_grip_lost.joblib",
+      "model_sha256": "48b4164f8c40a95bb777d572dd83969582d81b5352bcb5956d72db31883b1852",
+      "model_id": "additional_dataset_01:grip_lost:48b4164f8c40",
+      "model_version": "48b4164f8c40",
+      "feature_schema_version": "2c7185910aa3",
+      "preprocessing_version": "4758c5599efd",
+      "trained_at": "2026-11-18 22:02:22",
+      "training_configuration": {
+        "algorithm": "Random_Forest",
+        "params": {
+          "min_samples_leaf": 5
+        }
+      },
+      "feature_count": 39,
+      "validation_method": "Chronological block split of whole cycles (60/20/20); selection on validation; one test evaluation",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_01",
+      "task": "protective_stop",
+      "dataset_version": "4fd5f34f266a",
+      "model_path": "models/saved/phase8a/additional_dataset_01_protective_stop.joblib",
+      "model_sha256": "b5575a2e41da6422568d58d8a1ba3239ea47a53c74d06672c14ab681faa85ea4",
+      "model_id": "additional_dataset_01:protective_stop:b5575a2e41da",
+      "model_version": "b5575a2e41da",
+      "feature_schema_version": "2c7185910aa3",
+      "preprocessing_version": "4758c5599efd",
+      "trained_at": "2026-11-18 22:02:45",
+      "training_configuration": {
+        "algorithm": "Gradient_Boosting",
+        "params": {
+          "learning_rate": 0.1
+        }
+      },
+      "feature_count": 39,
+      "validation_method": "Chronological block split of whole cycles (60/20/20); selection on validation; one test evaluation",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_01",
+      "task": "abnormal_state",
+      "dataset_version": "4fd5f34f266a",
+      "model_path": "models/saved/phase8a/additional_dataset_01_abnormal_state.joblib",
+      "model_sha256": "bc88f82351abb3ed28b4b5613b1c7d5545e4b9385cdc140d46195c8b3cbfabab",
+      "model_id": "additional_dataset_01:abnormal_state:bc88f82351ab",
+      "model_version": "bc88f82351ab",
+      "feature_schema_version": "2c7185910aa3",
+      "preprocessing_version": "4758c5599efd",
+      "trained_at": "2026-11-18 22:02:47",
+      "training_configuration": {
+        "algorithm": "Isolation_Forest",
+        "params": {}
+      },
+      "feature_count": 39,
+      "validation_method": "Chronological block split of whole cycles (60/20/20); selection on validation; one test evaluation",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_02",
+      "task": "failure_diagnosis_unseen_settings",
+      "dataset_version": "8493f96fb379",
+      "model_path": "models/saved/phase8a/additional_dataset_02_failure_diagnosis_unseen_settings.joblib",
+      "model_sha256": "d1b64974e0bfeeaa13cf15fd021b0ac35d2cd56ca36ebe3206dc7d31c9392631",
+      "model_id": "additional_dataset_02:failure_diagnosis_unseen_settings:d1b64974e0bf",
+      "model_version": "d1b64974e0bf",
+      "feature_schema_version": "6e93759ccde6",
+      "preprocessing_version": "831c3925c7c7",
+      "trained_at": "2026-11-18 22:15:21",
+      "training_configuration": {
+        "algorithm": "Random_Forest",
+        "params": {
+          "min_samples_leaf": 1
+        }
+      },
+      "feature_count": 650,
+      "validation_method": "Whole recording settings held out per class; selection on validation; one test evaluation",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_02",
+      "task": "anomaly_detection",
+      "dataset_version": "8493f96fb379",
+      "model_path": "models/saved/phase8a/additional_dataset_02_anomaly_detection.joblib",
+      "model_sha256": "fc3f71038921b36893a52b8b0fec7b1261aa7a808079c1ba448723f3db314b3a",
+      "model_id": "additional_dataset_02:anomaly_detection:fc3f71038921",
+      "model_version": "fc3f71038921",
+      "feature_schema_version": "6e93759ccde6",
+      "preprocessing_version": "831c3925c7c7",
+      "trained_at": "2026-11-18 22:12:30",
+      "training_configuration": {
+        "algorithm": "Isolation_Forest",
+        "params": {}
+      },
+      "feature_count": 650,
+      "validation_method": "Official voraus-AD split: normal setting 72 trains (last 20% sets the threshold), all other samples test",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_03",
+      "task": "contact_classification",
+      "dataset_version": "42f0e794dee3",
+      "model_path": "models/saved/phase8a/additional_dataset_03_contact_classification.joblib",
+      "model_sha256": "026833cb01e9df506cddea946269bd839846b9290be910119ddfdc92c6a5b732",
+      "model_id": "additional_dataset_03:contact_classification:026833cb01e9",
+      "model_version": "026833cb01e9",
+      "feature_schema_version": "e031e7102aa5",
+      "preprocessing_version": "f7668a69a851",
+      "trained_at": "2026-11-18 23:30:11",
+      "training_configuration": {
+        "algorithm": "Random_Forest",
+        "params": {
+          "min_samples_leaf": 1
+        }
+      },
+      "feature_count": 56,
+      "validation_method": "File-order blocks of 50 windows (60/20/20 per class); selection on validation; one test evaluation",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_04",
+      "task": "screw_failure_diagnosis",
+      "dataset_version": "db5daec9def8",
+      "model_path": "models/saved/phase8a/additional_dataset_04_screw_failure_diagnosis.joblib",
+      "model_sha256": "10dacdb464e9455e1e550c89d70312c3eaa7d1dc71ffe831b82450f1a8b23cce",
+      "model_id": "additional_dataset_04:screw_failure_diagnosis:10dacdb464e9",
+      "model_version": "10dacdb464e9",
+      "feature_schema_version": "609638243eb0",
+      "preprocessing_version": "c0656bf3304f",
+      "trained_at": "2026-11-18 23:34:02",
+      "training_configuration": {
+        "algorithm": "Logistic_Regression",
+        "params": {
+          "C": 10.0
+        }
+      },
+      "feature_count": 105,
+      "validation_method": "Chronological blocks of 10 consecutive samples per class (60/20/20); selection on validation; one test evaluation",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_04",
+      "task": "anomaly_detection",
+      "dataset_version": "db5daec9def8",
+      "model_path": "models/saved/phase8a/additional_dataset_04_anomaly_detection.joblib",
+      "model_sha256": "53c5bf2c78d88ae84585e6b32833b655ba6ca77ff7887c9558e18c8412ca1c44",
+      "model_id": "additional_dataset_04:anomaly_detection:53c5bf2c78d8",
+      "model_version": "53c5bf2c78d8",
+      "feature_schema_version": "609638243eb0",
+      "preprocessing_version": "c0656bf3304f",
+      "trained_at": "2026-11-18 23:34:03",
+      "training_configuration": {
+        "algorithm": "Isolation_Forest",
+        "params": {}
+      },
+      "feature_count": 105,
+      "validation_method": "Chronological blocks of 10 consecutive samples per class (60/20/20); selection on validation; one test evaluation",
+      "evaluation_report": "reports/phase8a_model_results.md"
+    },
+    {
+      "dataset_id": "additional_dataset_05",
+      "task": "official_task_1",
+      "dataset_version": "985b5b189bd3",
+      "model_path": "models/saved/phase8a/additional_dataset_05_official_task_1.joblib",
+      "model_sha256": "f60dc4a2287567f35c9b90f2153839d725469a3e3e1bf85962554d1a20c2871a",
+      "model_id": "additional_dataset_05:official_task_1:f60dc4a22875",
+      "model_version": "f60dc4a22875",
+      "feature_schema_version": "ea324013d7d1",
+      "preprocessing_version": "32338b869e5b",
+      "trained_at": "2026-11-19 01:04:45",
+      "training_configuration": {
+        "algorithm": "Isolation_Forest",
+        "params": {}
+      },
+      "feature_count": 48,
+      "validation_method": "Official task operations and labels: train on cycles 1-20, threshold on cycles 21-30 of training operations, test on healthy cycles 31-70 and the last 50 faulty cycles",
+      "evaluation_report": "reports/phase8a_me_ad_evaluation.md"
+    },
+    {
+      "dataset_id": "additional_dataset_05",
+      "task": "official_task_3",
+      "dataset_version": "985b5b189bd3",
+      "model_path": "models/saved/phase8a/additional_dataset_05_official_task_3.joblib",
+      "model_sha256": "dbbaa50223fb336e359fa0428279e21d756c6736c044dfe55228cf9ff95ef838",
+      "model_id": "additional_dataset_05:official_task_3:dbbaa50223fb",
+      "model_version": "dbbaa50223fb",
+      "feature_schema_version": "ea324013d7d1",
+      "preprocessing_version": "32338b869e5b",
+      "trained_at": "2026-11-19 01:04:57",
+      "training_configuration": {
+        "algorithm": "Isolation_Forest",
+        "params": {}
+      },
+      "feature_count": 48,
+      "validation_method": "Official task operations and labels: train on cycles 1-20, threshold on cycles 21-30 of training operations, test on healthy cycles 31-70 and the last 50 faulty cycles",
+      "evaluation_report": "reports/phase8a_me_ad_evaluation.md"
+    },
+    {
+      "dataset_id": "additional_dataset_05",
+      "task": "official_task_7",
+      "dataset_version": "985b5b189bd3",
+      "model_path": "models/saved/phase8a/additional_dataset_05_official_task_7.joblib",
+      "model_sha256": "b7631af6754e36d596302d44f605fec46e980419a5c1b0d1826890b1546aaf2d",
+      "model_id": "additional_dataset_05:official_task_7:b7631af6754e",
+      "model_version": "b7631af6754e",
+      "feature_schema_version": "ea324013d7d1",
+      "preprocessing_version": "32338b869e5b",
+      "trained_at": "2026-11-19 01:05:13",
+      "training_configuration": {
+        "algorithm": "Isolation_Forest",
+        "params": {}
+      },
+      "feature_count": 48,
+      "validation_method": "Official task operations and labels: train on cycles 1-20, threshold on cycles 21-30 of training operations, test on healthy cycles 31-70 and the last 50 faulty cycles",
+      "evaluation_report": "reports/phase8a_me_ad_evaluation.md"
+    }
+  ]
+}

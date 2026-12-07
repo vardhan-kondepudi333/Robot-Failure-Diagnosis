@@ -1,0 +1,319 @@
+{
+  "LP1": {
+    "record_id": "LP1_018",
+    "true_label": "collision",
+    "predicted_label": "collision",
+    "note": "Illustrative only: this record was used to fit the final model.",
+    "explanation": [
+      {
+        "feature": "Ty_kurt",
+        "sensor_channels": [
+          "Ty"
+        ],
+        "value": 2.1344725134041456,
+        "normal_median": -0.8749628418549342,
+        "effect_on_predicted_class_score": 0.05500000000000005
+      },
+      {
+        "feature": "Fx_diff_std",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 21.442495476154313,
+        "normal_median": 1.3014905113063282,
+        "effect_on_predicted_class_score": 0.050000000000000044
+      },
+      {
+        "feature": "Ty_diff_std",
+        "sensor_channels": [
+          "Ty"
+        ],
+        "value": 26.28377322025659,
+        "normal_median": 2.951996902824546,
+        "effect_on_predicted_class_score": 0.04500000000000004
+      },
+      {
+        "feature": "Fx_zero_crossings",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 7.0,
+        "normal_median": 2.0,
+        "effect_on_predicted_class_score": 0.040000000000000036
+      },
+      {
+        "feature": "Ty_p2p",
+        "sensor_channels": [
+          "Ty"
+        ],
+        "value": 127.0,
+        "normal_median": 7.0,
+        "effect_on_predicted_class_score": 0.03500000000000003
+      },
+      {
+        "feature": "Tx_zero_crossings",
+        "sensor_channels": [
+          "Tx"
+        ],
+        "value": 2.0,
+        "normal_median": 0.0,
+        "effect_on_predicted_class_score": 0.03500000000000003
+      }
+    ]
+  },
+  "LP2": {
+    "record_id": "LP2_020",
+    "true_label": "back_col",
+    "predicted_label": "back_col",
+    "note": "Illustrative only: this record was used to fit the final model.",
+    "explanation": [
+      {
+        "feature": "lateral_force_mean",
+        "sensor_channels": [
+          "Fx",
+          "Fy"
+        ],
+        "value": 52.501002071884535,
+        "normal_median": 6.1117240291184,
+        "effect_on_predicted_class_score": 0.8415469353761521
+      },
+      {
+        "feature": "axial_force_fraction",
+        "sensor_channels": [
+          "Fx",
+          "Fy",
+          "Fz"
+        ],
+        "value": 0.596604433589303,
+        "normal_median": 0.9925765273909724,
+        "effect_on_predicted_class_score": 0.03818597818789715
+      },
+      {
+        "feature": "Fx_rms",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 71.39421078304132,
+        "normal_median": 3.7192946385142287,
+        "effect_on_predicted_class_score": 0.003634853482842204
+      },
+      {
+        "feature": "Fx_std",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 67.16765094398741,
+        "normal_median": 2.4997777679003566,
+        "effect_on_predicted_class_score": 0.0017445150667939613
+      },
+      {
+        "feature": "Fx_sum_squares",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 76457.0,
+        "normal_median": 207.5,
+        "effect_on_predicted_class_score": 0.0009751961957150668
+      },
+      {
+        "feature": "Fx_var",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 4511.493333333333,
+        "normal_median": 6.248888888888889,
+        "effect_on_predicted_class_score": 0.0009531298916404252
+      }
+    ]
+  },
+  "LP3": {
+    "record_id": "LP3_020",
+    "true_label": "moved",
+    "predicted_label": "moved",
+    "note": "Illustrative only: this record was used to fit the final model.",
+    "explanation": [
+      {
+        "feature": "lateral_force_mean",
+        "sensor_channels": [
+          "Fx",
+          "Fy"
+        ],
+        "value": 52.501002071884535,
+        "normal_median": 6.1117240291184,
+        "effect_on_predicted_class_score": 0.5339739189585666
+      },
+      {
+        "feature": "Ty_diff_std",
+        "sensor_channels": [
+          "Ty"
+        ],
+        "value": 41.34727244662591,
+        "normal_median": 7.8826817103613624,
+        "effect_on_predicted_class_score": 0.01744208937021363
+      },
+      {
+        "feature": "Fz_mean",
+        "sensor_channels": [
+          "Fz"
+        ],
+        "value": 86.46666666666667,
+        "normal_median": 79.2,
+        "effect_on_predicted_class_score": 0.011319956899596306
+      },
+      {
+        "feature": "Fz_sum_squares",
+        "sensor_channels": [
+          "Fz"
+        ],
+        "value": 115295.0,
+        "normal_median": 94144.0,
+        "effect_on_predicted_class_score": 6.940019742551762e-06
+      },
+      {
+        "feature": "Fz_rms",
+        "sensor_channels": [
+          "Fz"
+        ],
+        "value": 87.67173622857787,
+        "normal_median": 79.22289230997902,
+        "effect_on_predicted_class_score": 6.207105103128718e-06
+      },
+      {
+        "feature": "Fx_max",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 184.0,
+        "normal_median": 2.0,
+        "effect_on_predicted_class_score": 4.6344556603461484e-07
+      }
+    ]
+  },
+  "LP4": {
+    "record_id": "LP4_024",
+    "true_label": "collision",
+    "predicted_label": "collision",
+    "note": "Illustrative only: this record was used to fit the final model.",
+    "explanation": [
+      {
+        "feature": "Tx_median",
+        "sensor_channels": [
+          "Tx"
+        ],
+        "value": 1.0,
+        "normal_median": 4.0,
+        "effect_on_predicted_class_score": 0.010000000000000009
+      },
+      {
+        "feature": "Tx_kurt",
+        "sensor_channels": [
+          "Tx"
+        ],
+        "value": 8.159485343209742,
+        "normal_median": 0.5335720188252981,
+        "effect_on_predicted_class_score": 0.010000000000000009
+      },
+      {
+        "feature": "Fx_std",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 10.651238842918174,
+        "normal_median": 1.024152766382481,
+        "effect_on_predicted_class_score": 0.0050000000000000044
+      },
+      {
+        "feature": "Fx_var",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 113.44888888888889,
+        "normal_median": 1.048888888888889,
+        "effect_on_predicted_class_score": 0.0050000000000000044
+      },
+      {
+        "feature": "Fy_range",
+        "sensor_channels": [
+          "Fy"
+        ],
+        "value": 36.0,
+        "normal_median": 3.0,
+        "effect_on_predicted_class_score": 0.0050000000000000044
+      },
+      {
+        "feature": "Tx_std",
+        "sensor_channels": [
+          "Tx"
+        ],
+        "value": 26.138604910489523,
+        "normal_median": 1.6825651958973769,
+        "effect_on_predicted_class_score": 0.0050000000000000044
+      }
+    ]
+  },
+  "LP5": {
+    "record_id": "LP5_020",
+    "true_label": "collision_in_tool",
+    "predicted_label": "collision_in_tool",
+    "note": "Illustrative only: this record was used to fit the final model.",
+    "explanation": [
+      {
+        "feature": "Fx_std",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 67.16765094398741,
+        "normal_median": 1.3281795171087916,
+        "effect_on_predicted_class_score": 0.08499999999999996
+      },
+      {
+        "feature": "FxTy_minus_FyTx_sum",
+        "sensor_channels": [
+          "Fx",
+          "Fy",
+          "Tx",
+          "Ty"
+        ],
+        "value": 117634.0,
+        "normal_median": 191.5,
+        "effect_on_predicted_class_score": 0.08499999999999996
+      },
+      {
+        "feature": "Fx_var",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 4511.493333333333,
+        "normal_median": 1.7777777777777777,
+        "effect_on_predicted_class_score": 0.07999999999999996
+      },
+      {
+        "feature": "Ty_var",
+        "sensor_channels": [
+          "Ty"
+        ],
+        "value": 11310.293333333331,
+        "normal_median": 6.377777777777777,
+        "effect_on_predicted_class_score": 0.06499999999999995
+      },
+      {
+        "feature": "Fy_var",
+        "sensor_channels": [
+          "Fy"
+        ],
+        "value": 98.86222222222223,
+        "normal_median": 1.08,
+        "effect_on_predicted_class_score": 0.05999999999999994
+      },
+      {
+        "feature": "Fx_max_abs",
+        "sensor_channels": [
+          "Fx"
+        ],
+        "value": 184.0,
+        "normal_median": 6.0,
+        "effect_on_predicted_class_score": 0.05999999999999994
+      }
+    ]
+  }
+}

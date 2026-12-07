@@ -1,0 +1,17 @@
+dataset_id,task,algorithm,training_seconds,inference_ms_per_observation,model_mb,train_rows
+additional_dataset_01,grip_lost,Random_Forest,0.9007819999969797,0.044924748275060336,1.257618,4031
+additional_dataset_01,protective_stop,Gradient_Boosting,4.516062599999714,0.005935294121537391,0.134036,4031
+additional_dataset_02,failure_diagnosis_unseen_settings,Random_Forest,0.9005653999920469,0.39772842106973066,1.09619,743
+additional_dataset_02,failure_diagnosis_known_settings,Gradient_Boosting,78.67596599999524,0.12113276597835679,1.107105,704
+additional_dataset_03,contact_classification,Random_Forest,3.841908800008241,0.01708014283162645,5.574372,17200
+additional_dataset_04,screw_failure_diagnosis,Logistic_Regression,0.26459190000605304,0.010494666688221816,0.00624,890
+additional_dataset_01,abnormal_state,Isolation_Forest,0.446927400000277,0.016493375732876344,0.909317,3768
+additional_dataset_02,anomaly_detection,Isolation_Forest,0.3849326000054134,0.03345357751193356,1.065395,758
+additional_dataset_04,anomaly_detection,Isolation_Forest,0.37665029999334365,0.07344099998590536,0.905336,640
+additional_dataset_05,official_task_1,Isolation_Forest,0.3469496000034269,0.1533088888714297,0.15809,20
+additional_dataset_05,official_task_2,Isolation_Forest,0.35326289999648,0.14142222223906883,0.15809,20
+additional_dataset_05,official_task_3,Isolation_Forest,0.3620435000048019,0.17071222229990074,0.14945,20
+additional_dataset_05,official_task_4,Isolation_Forest,0.37239920000138227,0.18516555557855302,0.14945,20
+additional_dataset_05,official_task_5,Isolation_Forest,0.3673474000097485,0.1486111112171784,0.15809,20
+additional_dataset_05,official_task_6,Isolation_Forest,0.37972810000064783,0.2180811111530703,0.15809,20
+additional_dataset_05,official_task_7,Isolation_Forest,0.3704911999957403,0.200254444401556,0.152442,20

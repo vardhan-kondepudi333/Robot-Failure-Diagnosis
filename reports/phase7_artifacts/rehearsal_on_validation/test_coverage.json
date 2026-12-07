@@ -1,0 +1,8 @@
+{
+  "labelled_trials": 101,
+  "scored_trials": 100,
+  "excluded_trials": 1,
+  "correct": 59,
+  "accuracy_on_scored_trials": 0.59,
+  "accuracy_counting_excluded_as_wrong": 0.5841584158415841
+}

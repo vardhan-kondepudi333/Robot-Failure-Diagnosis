@@ -1,0 +1,27 @@
+{
+ "unsupported dataset": {
+  "prediction_status": "REJECTED",
+  "predicted_class": null,
+  "message": "Unsupported dataset 'not_a_dataset'. Registered datasets: additional_dataset_01, additional_dataset_02, additional_dataset_03, additional_da"
+ },
+ "unsupported task": {
+  "prediction_status": "REJECTED",
+  "predicted_class": null,
+  "message": "Task 'anomaly_detection' is not supported for additional_dataset_03. Supported tasks: contact_classification."
+ },
+ "unsupported model id (UCI)": {
+  "prediction_status": "REJECTED",
+  "predicted_class": null,
+  "message": "Unknown model 'fake_model' for LP1. Available model: LP1-Extra_Trees-combined_122-6e8c9092965f."
+ },
+ "unsupported model id (KUKA)": {
+  "prediction_status": "REJECTED",
+  "predicted_class": null,
+  "message": "Unknown model 'fake_model'. Registered model: additional_dataset_03:contact_classification:026833cb01e9."
+ },
+ "valid UCI LP1 request (control)": {
+  "prediction_status": "COMPLETED",
+  "predicted_class": "normal",
+  "message": ""
+ }
+}

@@ -1,0 +1,11 @@
+detector,reference,n_reference,threshold_percentile,test_median_pct_normal,test_median_pct_anomalous,test_auc_of_percentile,test_auc_of_raw_score
+additional_dataset_01:abnormal_state,normal validation,1342,95.0,54.588795247634806,65.31498568243782,0.5833689200926462,0.5833707295888825
+additional_dataset_02:anomaly_detection,normal validation,190,95.0,89.45030996505302,98.52874068752205,0.7164551360065751,0.720444451469124
+additional_dataset_04:anomaly_detection,normal validation,220,95.0,32.51493876417237,67.35194061324782,0.660014656970517,0.660014656970517
+additional_dataset_05:official_task_1,normal validation,10,95.0,74.58366584591693,100.0,0.9375,1.0
+additional_dataset_05:official_task_3,normal validation,10,95.0,29.632800300354575,66.2480213167222,0.7195,0.7194999999999999
+additional_dataset_05:official_task_7,normal validation,10,94.99999999999997,35.504036072163956,80.92542435214406,0.8220000000000001,0.8220000000000001
+uci_robot_execution_failures:LP1,out-of-fold normal,105,93.1902191480543,50.0,100.0,0.9952380952380953,1.0
+uci_robot_execution_failures:LP2,out-of-fold normal,100,100.0,49.99990958055808,100.0,0.9852222222222222,0.9897037037037038
+uci_robot_execution_failures:LP4,out-of-fold normal,120,98.02511837410798,52.0,100.0,0.9934946236559141,0.9974372759856631
+uci_robot_execution_failures:LP5,out-of-fold normal,220,93.65917982596012,49.92236813448447,100.0,0.9816872110939907,0.9832049306625577

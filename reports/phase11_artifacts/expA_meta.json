@@ -1,0 +1,12 @@
+{
+  "reference_within_Kinova": 0.5294117647058824,
+  "reference_within_HSR": 0.5179875398435236,
+  "reference_cross_HSR_to_Kinova_no_adaptation": 0.1341991341991342,
+  "reference_cross_Kinova_to_HSR_no_adaptation": 0.2772067491895078,
+  "candidates": {
+    "HSR": "Hist_Gradient_Boosting|global|learning_rate=0.1,max_depth=2",
+    "Kinova": "Random_Forest|global|min_samples_leaf=3"
+  },
+  "seeds": 10,
+  "bootstrap": 1000
+}

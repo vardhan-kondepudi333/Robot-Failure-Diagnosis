@@ -1,0 +1,7 @@
+{
+  "domain_auc_mean":0.9981829133,
+  "domain_auc_sd":0.000519808,
+  "folds":5.0,
+  "ur3_rows":6837.0,
+  "aursad_rows":17322.0
+}

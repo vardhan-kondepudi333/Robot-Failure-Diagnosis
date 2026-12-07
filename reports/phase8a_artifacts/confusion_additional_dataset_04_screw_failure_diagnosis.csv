@@ -1,0 +1,5 @@
+,predicted: damaged_screw,predicted: extra_component,predicted: missing_screw,predicted: normal
+true: damaged_screw,3,3,1,19
+true: extra_component,0,10,1,9
+true: missing_screw,0,1,33,1
+true: normal,68,24,3,124
